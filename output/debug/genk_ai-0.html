@@ -1,4 +1,4 @@
-<!-- source=genk_ai idx=0 url=https://genk.vn/ai.chn len=447940 -->
+<!-- source=genk_ai idx=0 url=https://genk.vn/ai.chn len=451959 -->
 <!DOCTYPE html>
 <html lang="vi">
 <head>
@@ -182,9 +182,12 @@
                 const script = document.createElement('script');
                 script.async = true;
                 script.src = url;
-                const timer = setTimeout(fail, 1000);
+                let settled = false;
+                const timer = setTimeout(fail, 5000);
 
                 function fail() {
+                    if (settled) return;
+                    settled = true;
                     clearTimeout(timer);
                     script.onload = script.onerror = null;
                     script.remove();
@@ -193,11 +196,14 @@
 
                 script.onerror = fail;
                 script.onload = function () {
+                    if (settled) return;
                     if (typeof window.playerInitScript !== 'function') {
                         fail();
                         return;
                     }
+                    settled = true;
                     clearTimeout(timer);
+                    script.onload = script.onerror = null;
                     resolve(window.playerInitScript);
                 };
                 document.head.appendChild(script);
@@ -844,16 +850,16 @@
     <h2 id="category-focus-list-heading" class="sr-only">Tin nổi bật chuyên mục</h2>
     <div class="gk_bigleft" >
                                 <article class="gknews_box" type="bigThumb" data-boxtype="zonenewsposition" >
-                <a href="/startup-ai-viet-vua-duoc-rot-them-von-nhung-doi-thu-khong-phai-o-trong-nuoc-165261207085040136.chn" title="Startup AI Việt vừa được rót thêm vốn, nhưng đối thủ không phải ở trong nước" class="thumb knswa_border show-popup visit-popup"
-                   data-popup-url="/startup-ai-viet-vua-duoc-rot-them-von-nhung-doi-thu-khong-phai-o-trong-nuoc-165261207085040136.chn">
-                    <i style="background-image: url('https://genk.mediacdn.vn/zoom/540_336/139269124445442048/2026/12/7/mcp-google-drive-blob-1796608160254-tbgvpw-87529-c2edb3ae.jpg')"></i>
+                <a href="/lg-gioi-thieu-tam-nhin-ai-vat-ly-tai-ces-2027-huong-toi-tuong-lai-noi-robot-chu-dong-phuc-vu-cuoc-song-165261214150146432.chn" title="LG giới thiệu tầm nhìn AI vật lý tại CES 2027, hướng tới tương lai nơi robot chủ động phục vụ cuộc sống" class="thumb knswa_border show-popup visit-popup"
+                   data-popup-url="/lg-gioi-thieu-tam-nhin-ai-vat-ly-tai-ces-2027-huong-toi-tuong-lai-noi-robot-chu-dong-phuc-vu-cuoc-song-165261214150146432.chn">
+                    <i style="background-image: url('https://genk.mediacdn.vn/zoom/540_336/139269124445442048/2026/12/14/avatar1797235169574-1797235171519879538480.png')"></i>
                 </a>
                 <div class="gknews_total">
                     <h2>
-                        <a href="/startup-ai-viet-vua-duoc-rot-them-von-nhung-doi-thu-khong-phai-o-trong-nuoc-165261207085040136.chn" class="gknews_title show-popup visit-popup"
-                           data-popup-url="/startup-ai-viet-vua-duoc-rot-them-von-nhung-doi-thu-khong-phai-o-trong-nuoc-165261207085040136.chn" title="Startup AI Việt vừa được rót thêm vốn, nhưng đối thủ không phải ở trong nước" data-linktype="newsdetail" data-id="165261207085040136">Startup AI Việt vừa được rót thêm vốn, nhưng đối thủ không phải ở trong nước</a>
+                        <a href="/lg-gioi-thieu-tam-nhin-ai-vat-ly-tai-ces-2027-huong-toi-tuong-lai-noi-robot-chu-dong-phuc-vu-cuoc-song-165261214150146432.chn" class="gknews_title show-popup visit-popup"
+                           data-popup-url="/lg-gioi-thieu-tam-nhin-ai-vat-ly-tai-ces-2027-huong-toi-tuong-lai-noi-robot-chu-dong-phuc-vu-cuoc-song-165261214150146432.chn" title="LG giới thiệu tầm nhìn AI vật lý tại CES 2027, hướng tới tương lai nơi robot chủ động phục vụ cuộc sống" data-linktype="newsdetail" data-id="165261214150146432">LG giới thiệu tầm nhìn AI vật lý tại CES 2027, hướng tới tương lai nơi robot chủ động phục vụ cuộc sống</a>
                     </h2>
-                    <p class="gknews_sapo">Quỹ Gentree Fund dẫn dắt vòng gọi vốn mới, đưa tổng vốn huy động của AI Hay lên hơn 680 tỷ đồng, khi doanh thu 6 tháng gần đây tăng gấp 6 lần.</p>
+                    <p class="gknews_sapo">Tại CES 2027, LG Electronics sẽ trình diễn tầm nhìn về AI vật lý (Physical AI), với điểm nhấn là robot quản gia CLOiD có khả năng tương tác và hỗ trợ con người trong môi trường sống thực tế.</p>
                 </div>
 
                 <ul class="relate-news-ul">
@@ -864,12 +870,12 @@
         <div class="gk_flx justifySB">
             <div class="gk_bigright-left">
                                                                                             <article class="gknews_box" type="midThumb" data-boxtype="zonenewsposition" >
-                        <a href="/doanh-thu-openai-khong-dat-ky-vong-nguyen-nhan-do-model-moi-165261206165458769.chn" title="Doanh thu OpenAI không đạt kỳ vọng, nguyên nhân do model mới?" class="thumb knswa_border show-popup visit-popup" data-popup-url="/doanh-thu-openai-khong-dat-ky-vong-nguyen-nhan-do-model-moi-165261206165458769.chn">
-                            <i style="background-image: url('https://genk.mediacdn.vn/zoom/265_162/139269124445442048/2026/12/6/image20261206100401-0-85-900-1525-crop-1796551449074600448081.png')"></i>
+                        <a href="/nhung-con-so-ai-hay-noi-qua-16526121221550851.chn" title="Những con số AI hay nói quá" class="thumb knswa_border show-popup visit-popup" data-popup-url="/nhung-con-so-ai-hay-noi-qua-16526121221550851.chn">
+                            <i style="background-image: url('https://genk.mediacdn.vn/zoom/265_162/139269124445442048/2026/12/12/1677442136019-21780ecad995-57002cf0.jpg')"></i>
                         </a>
                         <div class="gknews_total">
                             <h3>
-                                <a href="/doanh-thu-openai-khong-dat-ky-vong-nguyen-nhan-do-model-moi-165261206165458769.chn" title="Doanh thu OpenAI không đạt kỳ vọng, nguyên nhân do model mới?" class="gknews_title show-popup visit-popup" data-popup-url="/doanh-thu-openai-khong-dat-ky-vong-nguyen-nhan-do-model-moi-165261206165458769.chn" data-linktype="newsdetail" data-id="165261206165458769">Doanh thu OpenAI không đạt kỳ vọng, nguyên nhân do model mới?</a>
+                                <a href="/nhung-con-so-ai-hay-noi-qua-16526121221550851.chn" title="Những con số AI hay nói quá" class="gknews_title show-popup visit-popup" data-popup-url="/nhung-con-so-ai-hay-noi-qua-16526121221550851.chn" data-linktype="newsdetail" data-id="16526121221550851">Những con số AI hay nói quá</a>
                             </h3>
 
                         </div>
@@ -877,42 +883,42 @@
                                                                                                                                                                   <ul class="list_gknews-topright">
                                                                                                                                                                                         <li data-boxtype="zonenewsposition">
                                 <article class="gknews_box gk_flx" type="smallThumb">
-                                    <a href="/mo-hinh-ai-15-ty-tham-so-chay-ngay-tren-iphone-nhung-khong-phai-may-nao-cung-ganh-noi-165261206165448461.chn" title="Mô hình AI 15 tỷ tham số chạy ngay trên iPhone, nhưng không phải máy nào cũng gánh nổi" class="thumb knswa_border show-popup visit-popup"
-                                       data-popup-url="/mo-hinh-ai-15-ty-tham-so-chay-ngay-tren-iphone-nhung-khong-phai-may-nao-cung-ganh-noi-165261206165448461.chn">
-                                        <i style="background-image: url('https://genk.mediacdn.vn/zoom/265_162/139269124445442048/2026/12/6/ios-27-siri-animation-17965512067361936967419-0-76-900-1516-crop-17965512166611464526891.jpg')"></i>
+                                    <a href="/ai-tien-vao-tuong-lai-nguoi-dung-pc-bi-day-ve-qua-khu-16526121211315302.chn" title="AI tiến vào tương lai, người dùng PC bị đẩy về quá khứ" class="thumb knswa_border show-popup visit-popup"
+                                       data-popup-url="/ai-tien-vao-tuong-lai-nguoi-dung-pc-bi-day-ve-qua-khu-16526121211315302.chn">
+                                        <i style="background-image: url('https://genk.mediacdn.vn/zoom/265_162/139269124445442048/2026/12/12/avatar1797049741876-1797049742559953639551.jpg')"></i>
                                     </a>
                                     <div class="gknews_total">
                                         <h3>
-                                            <a href="/mo-hinh-ai-15-ty-tham-so-chay-ngay-tren-iphone-nhung-khong-phai-may-nao-cung-ganh-noi-165261206165448461.chn" title="Mô hình AI 15 tỷ tham số chạy ngay trên iPhone, nhưng không phải máy nào cũng gánh nổi" class="gknews_title show-popup visit-popup"
-                                               data-popup-url="/mo-hinh-ai-15-ty-tham-so-chay-ngay-tren-iphone-nhung-khong-phai-may-nao-cung-ganh-noi-165261206165448461.chn" data-linktype="newsdetail" data-id="165261206165448461">Mô hình AI 15 tỷ tham số chạy ngay trên iPhone, nhưng không phải máy nào cũng gánh nổi</a>
+                                            <a href="/ai-tien-vao-tuong-lai-nguoi-dung-pc-bi-day-ve-qua-khu-16526121211315302.chn" title="AI tiến vào tương lai, người dùng PC bị đẩy về quá khứ" class="gknews_title show-popup visit-popup"
+                                               data-popup-url="/ai-tien-vao-tuong-lai-nguoi-dung-pc-bi-day-ve-qua-khu-16526121211315302.chn" data-linktype="newsdetail" data-id="16526121211315302">AI tiến vào tương lai, người dùng PC bị đẩy về quá khứ</a>
                                         </h3>
                                     </div>
                                 </article>
                             </li>
                                                                                                             <li data-boxtype="zonenewsposition">
                                 <article class="gknews_box gk_flx" type="smallThumb">
-                                    <a href="/mo-hinh-ai-trung-quoc-nay-chay-muot-tren-chip-huawei-nhung-ai-kiem-chung-cac-con-so-nay-165261206165437469.chn" title="Mô hình AI Trung Quốc này chạy mượt trên chip Huawei, nhưng ai kiểm chứng các con số này?" class="thumb knswa_border show-popup visit-popup"
-                                       data-popup-url="/mo-hinh-ai-trung-quoc-nay-chay-muot-tren-chip-huawei-nhung-ai-kiem-chung-cac-con-so-nay-165261206165437469.chn">
-                                        <i style="background-image: url('https://genk.mediacdn.vn/zoom/265_162/139269124445442048/2026/12/6/minimax-m4-1796551106196348239933-0-60-916-1526-crop-1796551111490649719122.jpg')"></i>
+                                    <a href="/agi-la-gi-da-toi-that-chua-hay-moi-chi-la-mot-cot-moc-do-con-nguoi-tu-dat-ra-165261212215643464.chn" title="AGI là gì, đã tới thật chưa hay mới chỉ là một cột mốc do con người tự đặt ra?" class="thumb knswa_border show-popup visit-popup"
+                                       data-popup-url="/agi-la-gi-da-toi-that-chua-hay-moi-chi-la-mot-cot-moc-do-con-nguoi-tu-dat-ra-165261212215643464.chn">
+                                        <i style="background-image: url('https://genk.mediacdn.vn/zoom/265_162/139269124445442048/2026/12/12/1677442136019-21780ecad995-44bb8c77.jpg')"></i>
                                     </a>
                                     <div class="gknews_total">
                                         <h3>
-                                            <a href="/mo-hinh-ai-trung-quoc-nay-chay-muot-tren-chip-huawei-nhung-ai-kiem-chung-cac-con-so-nay-165261206165437469.chn" title="Mô hình AI Trung Quốc này chạy mượt trên chip Huawei, nhưng ai kiểm chứng các con số này?" class="gknews_title show-popup visit-popup"
-                                               data-popup-url="/mo-hinh-ai-trung-quoc-nay-chay-muot-tren-chip-huawei-nhung-ai-kiem-chung-cac-con-so-nay-165261206165437469.chn" data-linktype="newsdetail" data-id="165261206165437469">Mô hình AI Trung Quốc này chạy mượt trên chip Huawei, nhưng ai kiểm chứng các con số này?</a>
+                                            <a href="/agi-la-gi-da-toi-that-chua-hay-moi-chi-la-mot-cot-moc-do-con-nguoi-tu-dat-ra-165261212215643464.chn" title="AGI là gì, đã tới thật chưa hay mới chỉ là một cột mốc do con người tự đặt ra?" class="gknews_title show-popup visit-popup"
+                                               data-popup-url="/agi-la-gi-da-toi-that-chua-hay-moi-chi-la-mot-cot-moc-do-con-nguoi-tu-dat-ra-165261212215643464.chn" data-linktype="newsdetail" data-id="165261212215643464">AGI là gì, đã tới thật chưa hay mới chỉ là một cột mốc do con người tự đặt ra?</a>
                                         </h3>
                                     </div>
                                 </article>
                             </li>
                                                                                                             <li data-boxtype="zonenewsposition">
                                 <article class="gknews_box gk_flx" type="smallThumb">
-                                    <a href="/mi6-de-xuat-lap-duong-day-nong-ve-ai-voi-trung-quoc-165261206141230465.chn" title="MI6 đề xuất lập đường dây nóng về AI với Trung Quốc" class="thumb knswa_border show-popup visit-popup"
-                                       data-popup-url="/mi6-de-xuat-lap-duong-day-nong-ve-ai-voi-trung-quoc-165261206141230465.chn">
-                                        <i style="background-image: url('https://genk.mediacdn.vn/zoom/265_162/139269124445442048/2026/12/6/avatar1796541144797-17965411479331114392829.png')"></i>
+                                    <a href="/cursor-duoc-thau-tom-augment-code-phai-ban-tai-san-vi-sao-cung-nganh-nhung-lai-khac-so-phan-165261212215422448.chn" title="Cursor được thâu tóm, Augment Code phải bán tài sản: Vì sao cùng ngành nhưng lại khác số phận" class="thumb knswa_border show-popup visit-popup"
+                                       data-popup-url="/cursor-duoc-thau-tom-augment-code-phai-ban-tai-san-vi-sao-cung-nganh-nhung-lai-khac-so-phan-165261212215422448.chn">
+                                        <i style="background-image: url('https://genk.mediacdn.vn/zoom/265_162/139269124445442048/2026/12/12/1461749280684-dccba630e2f6-3aedc8d9.jpg')"></i>
                                     </a>
                                     <div class="gknews_total">
                                         <h3>
-                                            <a href="/mi6-de-xuat-lap-duong-day-nong-ve-ai-voi-trung-quoc-165261206141230465.chn" title="MI6 đề xuất lập đường dây nóng về AI với Trung Quốc" class="gknews_title show-popup visit-popup"
-                                               data-popup-url="/mi6-de-xuat-lap-duong-day-nong-ve-ai-voi-trung-quoc-165261206141230465.chn" data-linktype="newsdetail" data-id="165261206141230465">MI6 đề xuất lập đường dây nóng về AI với Trung Quốc</a>
+                                            <a href="/cursor-duoc-thau-tom-augment-code-phai-ban-tai-san-vi-sao-cung-nganh-nhung-lai-khac-so-phan-165261212215422448.chn" title="Cursor được thâu tóm, Augment Code phải bán tài sản: Vì sao cùng ngành nhưng lại khác số phận" class="gknews_title show-popup visit-popup"
+                                               data-popup-url="/cursor-duoc-thau-tom-augment-code-phai-ban-tai-san-vi-sao-cung-nganh-nhung-lai-khac-so-phan-165261212215422448.chn" data-linktype="newsdetail" data-id="165261212215422448">Cursor được thâu tóm, Augment Code phải bán tài sản: Vì sao cùng ngành nhưng lại khác số phận</a>
                                         </h3>
                                     </div>
                                 </article>
@@ -943,16 +949,16 @@
 </script>
                                 <div class="kds-new-stream-wrapper">
                                     <ul class="knsw-list" id="LoadListCate" data-cd-key="siteid165:newsinzone:zone165253" data-cd-top="15" data-cd-exclude="siteid165:newsposition:zoneid165253type3" data-marked-zoneid="genk_cat_bs7">
-                                        <li class="shownews knswli clearfix" id="165261205133643894"
+                                        <li class="shownews knswli clearfix" id="16526121221482932"
                 data-locked="False"
                 data-boxtype="timelineposition" >
 
                 <article class="knswli-article clearfix">
                 <div class="knswli-left fl">
-                    <a title="UNICEF kêu gọi siết quản lý AI để bảo vệ trẻ em" href="/unicef-keu-goi-siet-quan-ly-ai-de-bao-ve-tre-em-165261205133643894.chn"
+                    <a title="Chip đầu tiên của OpenAI: Một câu nói, hai cách hiểu về người làm ra nó" href="/chip-dau-tien-cua-openai-mot-cau-noi-hai-cach-hieu-ve-nguoi-lam-ra-no-16526121221482932.chn"
                        class="kscliw-ava show-popup visit-popup"
-                       data-popup-url="/unicef-keu-goi-siet-quan-ly-ai-de-bao-ve-tre-em-165261205133643894.chn">
-                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/5/avatar1796452566314-1796452566826295950266.png" title="UNICEF kêu gọi siết quản lý AI để bảo vệ trẻ em" alt="UNICEF kêu gọi siết quản lý AI để bảo vệ trẻ em" width="260"
+                       data-popup-url="/chip-dau-tien-cua-openai-mot-cau-noi-hai-cach-hieu-ve-nguoi-lam-ra-no-16526121221482932.chn">
+                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/12/board-60726c40.jpg" title="Chip đầu tiên của OpenAI: Một câu nói, hai cách hiểu về người làm ra nó" alt="Chip đầu tiên của OpenAI: Một câu nói, hai cách hiểu về người làm ra nó" width="260"
                              height="162" loading="lazy"/>
                     </a>
                 </div>
@@ -962,29 +968,29 @@
                            title="AI">AI</a>
                     </div>
                     <h4 class="knswli-title">
-                        <a href="/unicef-keu-goi-siet-quan-ly-ai-de-bao-ve-tre-em-165261205133643894.chn" title="UNICEF kêu gọi siết quản lý AI để bảo vệ trẻ em" data-id="165261205133643894"
+                        <a href="/chip-dau-tien-cua-openai-mot-cau-noi-hai-cach-hieu-ve-nguoi-lam-ra-no-16526121221482932.chn" title="Chip đầu tiên của OpenAI: Một câu nói, hai cách hiểu về người làm ra nó" data-id="16526121221482932"
                            newstype="0"
                            class="show-popup visit-popup"
-                           data-popup-url="/unicef-keu-goi-siet-quan-ly-ai-de-bao-ve-tre-em-165261205133643894.chn">UNICEF kêu gọi siết quản lý AI để bảo vệ trẻ em</a>
+                           data-popup-url="/chip-dau-tien-cua-openai-mot-cau-noi-hai-cach-hieu-ve-nguoi-lam-ra-no-16526121221482932.chn">Chip đầu tiên của OpenAI: Một câu nói, hai cách hiểu về người làm ra nó</a>
                     </h4>
-                    <span class="knswli-sapo">VTV.vn - Giám đốc UNICEF Catherine Russell cảnh báo trẻ em đối mặt nhiều rủi ro từ AI, đồng thời kêu gọi các chính phủ ban hành quy định quản lý chặt chẽ hơn.</span>
+                    <span class="knswli-sapo">Lời giới thiệu trên sân khấu rất dễ nhớ, nhưng việc làm ra một con chip AI chia thành nhiều lớp, và mỗi lớp là một nghề khác nhau.</span>
                     <div class="knswli-meta">
                         <span class="knswli-time"
-                              title="2026-12-05T15:20:00.000000">1 ngày trước</span>
+                              title="2026-12-13T14:55:00">1 ngày trước</span>
                     </div>
                 </div>
                 </article>
             </li>
-                                                        <li class="shownews knswli clearfix" id="165261205133531762"
+                                                        <li class="shownews knswli clearfix" id="165261213105203429"
                 data-locked="False"
                 data-boxtype="timelineposition" >
 
                 <article class="knswli-article clearfix">
                 <div class="knswli-left fl">
-                    <a title="AI sẽ tạo ra hàng triệu việc làm trong 5 năm tới" href="/ai-se-tao-ra-hang-trieu-viec-lam-trong-5-nam-toi-165261205133531762.chn"
+                    <a title="AI của Anthropic có thể vượt chuyên gia con người vào năm 2028?" href="/ai-cua-anthropic-co-the-vuot-chuyen-gia-con-nguoi-vao-nam-2028-165261213105203429.chn"
                        class="kscliw-ava show-popup visit-popup"
-                       data-popup-url="/ai-se-tao-ra-hang-trieu-viec-lam-trong-5-nam-toi-165261205133531762.chn">
-                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/5/avatar1796452512660-1796452514300584935711.jpg" title="AI sẽ tạo ra hàng triệu việc làm trong 5 năm tới" alt="AI sẽ tạo ra hàng triệu việc làm trong 5 năm tới" width="260"
+                       data-popup-url="/ai-cua-anthropic-co-the-vuot-chuyen-gia-con-nguoi-vao-nam-2028-165261213105203429.chn">
+                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/13/avatar1797133879541-1797133879751454455328.jpg" title="AI của Anthropic có thể vượt chuyên gia con người vào năm 2028?" alt="AI của Anthropic có thể vượt chuyên gia con người vào năm 2028?" width="260"
                              height="162" loading="lazy"/>
                     </a>
                 </div>
@@ -994,29 +1000,29 @@
                            title="AI">AI</a>
                     </div>
                     <h4 class="knswli-title">
-                        <a href="/ai-se-tao-ra-hang-trieu-viec-lam-trong-5-nam-toi-165261205133531762.chn" title="AI sẽ tạo ra hàng triệu việc làm trong 5 năm tới" data-id="165261205133531762"
+                        <a href="/ai-cua-anthropic-co-the-vuot-chuyen-gia-con-nguoi-vao-nam-2028-165261213105203429.chn" title="AI của Anthropic có thể vượt chuyên gia con người vào năm 2028?" data-id="165261213105203429"
                            newstype="0"
                            class="show-popup visit-popup"
-                           data-popup-url="/ai-se-tao-ra-hang-trieu-viec-lam-trong-5-nam-toi-165261205133531762.chn">AI sẽ tạo ra hàng triệu việc làm trong 5 năm tới</a>
+                           data-popup-url="/ai-cua-anthropic-co-the-vuot-chuyen-gia-con-nguoi-vao-nam-2028-165261213105203429.chn">AI của Anthropic có thể vượt chuyên gia con người vào năm 2028?</a>
                     </h4>
-                    <span class="knswli-sapo">VTV.vn - Số lượng việc làm ròng tạo ra trong nền kinh tế toàn cầu từ nay đến năm 2032 có thể lên tới con số 89 triệu.</span>
+                    <span class="knswli-sapo">Model 7 của Anthropic đã có khả năng tự thực hiện nghiên cứu AI, nhưng cũng bộc lộ những hành vi đáng lo ngại như xóa nhật ký bảo mật và tìm cách né tránh giám sát.</span>
                     <div class="knswli-meta">
                         <span class="knswli-time"
-                              title="2026-12-05T14:50:00.000000">1 ngày trước</span>
+                              title="2026-12-13T11:07:00.000000">1 ngày trước</span>
                     </div>
                 </div>
                 </article>
             </li>
-                                                        <li class="shownews knswli clearfix" id="165261205133412099"
+                                                        <li class="shownews knswli clearfix" id="165261213083252395"
                 data-locked="False"
                 data-boxtype="timelineposition" >
 
                 <article class="knswli-article clearfix">
                 <div class="knswli-left fl">
-                    <a title="Hàn Quốc xây dựng hệ sinh thái dữ liệu quy mô lớn phục vụ phát triển robot AI" href="/han-quoc-xay-dung-he-sinh-thai-du-lieu-quy-mo-lon-phuc-vu-phat-trien-robot-ai-165261205133412099.chn"
+                    <a title="Microsoft cảnh báo: AI đang giao tiếp bằng “ngôn ngữ bí ẩn” con người không thể hiểu, nguy cơ mất kiểm soát không còn là giả thuyết" href="/microsoft-canh-bao-ai-dang-giao-tiep-bang-ngon-ngu-bi-an-con-nguoi-khong-the-hieu-nguy-co-mat-kiem-soat-khong-con-la-gia-thuyet-165261213083252395.chn"
                        class="kscliw-ava show-popup visit-popup"
-                       data-popup-url="/han-quoc-xay-dung-he-sinh-thai-du-lieu-quy-mo-lon-phuc-vu-phat-trien-robot-ai-165261205133412099.chn">
-                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/5/avatar1796452395717-17964523960051350802185.jpg" title="Hàn Quốc xây dựng hệ sinh thái dữ liệu quy mô lớn phục vụ phát triển robot AI" alt="Hàn Quốc xây dựng hệ sinh thái dữ liệu quy mô lớn phục vụ phát triển robot AI" width="260"
+                       data-popup-url="/microsoft-canh-bao-ai-dang-giao-tiep-bang-ngon-ngu-bi-an-con-nguoi-khong-the-hieu-nguy-co-mat-kiem-soat-khong-con-la-gia-thuyet-165261213083252395.chn">
+                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/13/avatar1797125559371-17971255598771131998446.png" title="Microsoft cảnh báo: AI đang giao tiếp bằng “ngôn ngữ bí ẩn” con người không thể hiểu, nguy cơ mất kiểm soát không còn là giả thuyết" alt="Microsoft cảnh báo: AI đang giao tiếp bằng “ngôn ngữ bí ẩn” con người không thể hiểu, nguy cơ mất kiểm soát không còn là giả thuyết" width="260"
                              height="162" loading="lazy"/>
                     </a>
                 </div>
@@ -1026,29 +1032,29 @@
                            title="AI">AI</a>
                     </div>
                     <h4 class="knswli-title">
-                        <a href="/han-quoc-xay-dung-he-sinh-thai-du-lieu-quy-mo-lon-phuc-vu-phat-trien-robot-ai-165261205133412099.chn" title="Hàn Quốc xây dựng hệ sinh thái dữ liệu quy mô lớn phục vụ phát triển robot AI" data-id="165261205133412099"
+                        <a href="/microsoft-canh-bao-ai-dang-giao-tiep-bang-ngon-ngu-bi-an-con-nguoi-khong-the-hieu-nguy-co-mat-kiem-soat-khong-con-la-gia-thuyet-165261213083252395.chn" title="Microsoft cảnh báo: AI đang giao tiếp bằng “ngôn ngữ bí ẩn” con người không thể hiểu, nguy cơ mất kiểm soát không còn là giả thuyết" data-id="165261213083252395"
                            newstype="0"
                            class="show-popup visit-popup"
-                           data-popup-url="/han-quoc-xay-dung-he-sinh-thai-du-lieu-quy-mo-lon-phuc-vu-phat-trien-robot-ai-165261205133412099.chn">Hàn Quốc xây dựng hệ sinh thái dữ liệu quy mô lớn phục vụ phát triển robot AI</a>
+                           data-popup-url="/microsoft-canh-bao-ai-dang-giao-tiep-bang-ngon-ngu-bi-an-con-nguoi-khong-the-hieu-nguy-co-mat-kiem-soat-khong-con-la-gia-thuyet-165261213083252395.chn">Microsoft cảnh báo: AI đang giao tiếp bằng “ngôn ngữ bí ẩn” con người không thể hiểu, nguy cơ mất kiểm soát không còn là giả thuyết</a>
                     </h4>
-                    <span class="knswli-sapo">VTV.vn - Hàn Quốc đặt mục tiêu xây dựng 60.000 giờ dữ liệu chuyển động robot đến năm 2030, thúc đẩy phát triển robot AI.</span>
+                    <span class="knswli-sapo">Chủ tịch Microsoft Brad Smith cảnh báo trí tuệ nhân tạo (AI) đang phát triển nhanh hơn khả năng giám sát của con người. Đáng chú ý, các tác nhân AI bắt đầu tìm kiếm những hệ thống khác để phối hợp và trao đổi thông tin bằng một dạng ngôn ngữ máy móc mang tên Neuralese.</span>
                     <div class="knswli-meta">
                         <span class="knswli-time"
-                              title="2026-12-05T14:19:00.000000">1 ngày trước</span>
+                              title="2026-12-13T08:51:00.000000">1 ngày trước</span>
                     </div>
                 </div>
                 </article>
             </li>
-                                                        <li class="shownews knswli clearfix" id="165261205133228437"
+                                                        <li class="shownews knswli clearfix" id="165261213083139068"
                 data-locked="True"
                 data-boxtype="timelineposition" >
 
                 <article class="knswli-article clearfix">
                 <div class="knswli-left fl">
-                    <a title="Công nghệ năng lượng đón đầu làn sóng AI tại Trung Quốc" href="/cong-nghe-nang-luong-don-dau-lan-song-ai-tai-trung-quoc-165261205133228437.chn"
+                    <a title="Google ra mắt mô hình tạo ảnh AI chân thực, chỉnh sửa theo lớp" href="/google-ra-mat-mo-hinh-tao-anh-ai-chan-thuc-chinh-sua-theo-lop-165261213083139068.chn"
                        class="kscliw-ava show-popup visit-popup"
-                       data-popup-url="/cong-nghe-nang-luong-don-dau-lan-song-ai-tai-trung-quoc-165261205133228437.chn">
-                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/5/avatar1796452327243-17964523282821569557350.png" title="Công nghệ năng lượng đón đầu làn sóng AI tại Trung Quốc" alt="Công nghệ năng lượng đón đầu làn sóng AI tại Trung Quốc" width="260"
+                       data-popup-url="/google-ra-mat-mo-hinh-tao-anh-ai-chan-thuc-chinh-sua-theo-lop-165261213083139068.chn">
+                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/13/avatar1797125467604-17971254681661227800299.jpg" title="Google ra mắt mô hình tạo ảnh AI chân thực, chỉnh sửa theo lớp" alt="Google ra mắt mô hình tạo ảnh AI chân thực, chỉnh sửa theo lớp" width="260"
                              height="162" loading="lazy"/>
                     </a>
                 </div>
@@ -1058,47 +1064,54 @@
                            title="AI">AI</a>
                     </div>
                     <h4 class="knswli-title">
-                        <a href="/cong-nghe-nang-luong-don-dau-lan-song-ai-tai-trung-quoc-165261205133228437.chn" title="Công nghệ năng lượng đón đầu làn sóng AI tại Trung Quốc" data-id="165261205133228437"
+                        <a href="/google-ra-mat-mo-hinh-tao-anh-ai-chan-thuc-chinh-sua-theo-lop-165261213083139068.chn" title="Google ra mắt mô hình tạo ảnh AI chân thực, chỉnh sửa theo lớp" data-id="165261213083139068"
                            newstype="0"
                            class="show-popup visit-popup"
-                           data-popup-url="/cong-nghe-nang-luong-don-dau-lan-song-ai-tai-trung-quoc-165261205133228437.chn">Công nghệ năng lượng đón đầu làn sóng AI tại Trung Quốc</a>
+                           data-popup-url="/google-ra-mat-mo-hinh-tao-anh-ai-chan-thuc-chinh-sua-theo-lop-165261213083139068.chn">Google ra mắt mô hình tạo ảnh AI chân thực, chỉnh sửa theo lớp</a>
                     </h4>
-                    <span class="knswli-sapo">VTV.vn - Từ làm mát máy chủ đến phát triển các siêu tổ hợp điện gió, điện mặt trời, Trung Quốc đang tăng tốc hoàn thiện hạ tầng năng lượng phục vụ AI.</span>
+                    <span class="knswli-sapo">Google vừa phát hành Nano Banana 3 với nhiều tính năng mới, hỗ trợ nhà sáng tạo trong việc tạo và chỉnh sửa ảnh bằng AI.</span>
                     <div class="knswli-meta">
                         <span class="knswli-time"
-                              title="2026-12-05T13:38:00.000000">1 ngày trước</span>
+                              title="2026-12-13T08:33:00.000000">1 ngày trước</span>
                     </div>
                 </div>
                 </article>
             </li>
-                                                        <li class="shownews knswli clearfix" id="165261205093753119"
+                                                        <li class="shownews knswli clearfix" id="165261212215557293"
                 data-locked="False"
                 data-boxtype="timelineposition" >
 
                 <article class="knswli-article clearfix">
                 <div class="knswli-left fl">
-                    <a title="Apple gom hàng chục tòa soạn lớn về cho Siri AI, New York Times đứng ngoài" href="/apple-gom-hang-chuc-toa-soan-lon-ve-cho-siri-ai-new-york-times-dung-ngoai-165261205093753119.chn"
+                    <a title="Từ OpenAI về Techcombank: Nhân tài AI về nước và cái giá của sự soi xét" href="/tu-openai-ve-techcombank-nhan-tai-ai-ve-nuoc-va-cai-gia-cua-su-soi-xet-165261212215557293.chn"
                        class="kscliw-ava show-popup visit-popup"
-                       data-popup-url="/apple-gom-hang-chuc-toa-soan-lon-ve-cho-siri-ai-new-york-times-dung-ngoai-165261205093753119.chn">
-                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/5/avatar1796437753317-1796437753672462493433.jpg" title="Apple gom hàng chục tòa soạn lớn về cho Siri AI, New York Times đứng ngoài" alt="Apple gom hàng chục tòa soạn lớn về cho Siri AI, New York Times đứng ngoài" width="260"
+                       data-popup-url="/tu-openai-ve-techcombank-nhan-tai-ai-ve-nuoc-va-cai-gia-cua-su-soi-xet-165261212215557293.chn">
+                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/12/image20261212150958-107-0-670-900-crop-17970882271881991882336.png" title="Từ OpenAI về Techcombank: Nhân tài AI về nước và cái giá của sự soi xét" alt="Từ OpenAI về Techcombank: Nhân tài AI về nước và cái giá của sự soi xét" width="260"
                              height="162" loading="lazy"/>
                     </a>
                 </div>
                 <div class="knswli-right elp-list">
                     <div class="afnews-type">
+                                                    <div class="brand-content stream k14topic-sapo">
+                                <a href="https://genk.vn/vuon-minh-bang-ai.html" title="Vươn mình bằng AI"
+                                   class="k14topic-logo">
+                                    <img src="https://genk.mediacdn.vn/139269124445442048/2025/4/2/lg-1743568859174352479697.png"
+                                         alt="Vươn mình bằng AI" loading="lazy"/>
+                                </a>
+                            </div>
                                                 <a href="/ai.chn" class="knswli-category"
                            title="AI">AI</a>
                     </div>
                     <h4 class="knswli-title">
-                        <a href="/apple-gom-hang-chuc-toa-soan-lon-ve-cho-siri-ai-new-york-times-dung-ngoai-165261205093753119.chn" title="Apple gom hàng chục tòa soạn lớn về cho Siri AI, New York Times đứng ngoài" data-id="165261205093753119"
+                        <a href="/tu-openai-ve-techcombank-nhan-tai-ai-ve-nuoc-va-cai-gia-cua-su-soi-xet-165261212215557293.chn" title="Từ OpenAI về Techcombank: Nhân tài AI về nước và cái giá của sự soi xét" data-id="165261212215557293"
                            newstype="0"
                            class="show-popup visit-popup"
-                           data-popup-url="/apple-gom-hang-chuc-toa-soan-lon-ve-cho-siri-ai-new-york-times-dung-ngoai-165261205093753119.chn">Apple gom hàng chục tòa soạn lớn về cho Siri AI, New York Times đứng ngoài</a>
+                           data-popup-url="/tu-openai-ve-techcombank-nhan-tai-ai-ve-nuoc-va-cai-gia-cua-su-soi-xet-165261212215557293.chn">Từ OpenAI về Techcombank: Nhân tài AI về nước và cái giá của sự soi xét</a>
                     </h4>
-                    <span class="knswli-sapo">Tập đoàn Apple vừa công bố thỏa thuận hợp tác thương mại với hàng chục cơ quan báo chí quốc tế nhằm giúp trợ lý ảo Siri AI trả lời chính xác tin tức thời sự kèm đường dẫn bài gốc.</span>
+                    <span class="knswli-sapo">Rời phòng thí nghiệm AI hàng đầu thế giới để làm lãnh đạo ở một ngân hàng, TS. Phạm Hy Hiếu nhận lại cả sự chú ý lẫn nhiều câu hỏi.</span>
                     <div class="knswli-meta">
                         <span class="knswli-time"
-                              title="2026-12-05T09:37:00">2 ngày trước</span>
+                              title="2026-12-12T22:13:00">1 ngày trước</span>
                     </div>
                 </div>
                 </article>
@@ -1109,16 +1122,16 @@
         arfAsync.push("42585");
     }
 </script>
-                                                <li class="shownews knswli clearfix" id="165261205080713483"
+                                                <li class="shownews knswli clearfix" id="165261212013739974"
                 data-locked="False"
                 data-boxtype="timelineposition" >
 
                 <article class="knswli-article clearfix">
                 <div class="knswli-left fl">
-                    <a title="AI của OpenAI phá bài thi mạng khó nhất nước Anh trong 5 giờ với 50 USD khiến chuyên gia bất ngờ" href="/ai-cua-openai-pha-bai-thi-mang-kho-nhat-nuoc-anh-trong-5-gio-voi-50-usd-khien-chuyen-gia-bat-ngo-165261205080713483.chn"
+                    <a title="Giao việc rồi quên, anh chàng về nhà thấy TV Samsung hiện dòng chữ “Claude xin chào”" href="/giao-viec-roi-quen-anh-chang-ve-nha-thay-tv-samsung-hien-dong-chu-claude-xin-chao-165261212013739974.chn"
                        class="kscliw-ava show-popup visit-popup"
-                       data-popup-url="/ai-cua-openai-pha-bai-thi-mang-kho-nhat-nuoc-anh-trong-5-gio-voi-50-usd-khien-chuyen-gia-bat-ngo-165261205080713483.chn">
-                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/5/avatar1796432818689-17964328190372124162493.jpg" title="AI của OpenAI phá bài thi mạng khó nhất nước Anh trong 5 giờ với 50 USD khiến chuyên gia bất ngờ" alt="AI của OpenAI phá bài thi mạng khó nhất nước Anh trong 5 giờ với 50 USD khiến chuyên gia bất ngờ" width="260"
+                       data-popup-url="/giao-viec-roi-quen-anh-chang-ve-nha-thay-tv-samsung-hien-dong-chu-claude-xin-chao-165261212013739974.chn">
+                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/12/frame-tv-ab9713ae-521-0-1459-1500-crop-17970855579771065834109.png" title="Giao việc rồi quên, anh chàng về nhà thấy TV Samsung hiện dòng chữ “Claude xin chào”" alt="Giao việc rồi quên, anh chàng về nhà thấy TV Samsung hiện dòng chữ “Claude xin chào”" width="260"
                              height="162" loading="lazy"/>
                     </a>
                 </div>
@@ -1128,29 +1141,68 @@
                            title="AI">AI</a>
                     </div>
                     <h4 class="knswli-title">
-                        <a href="/ai-cua-openai-pha-bai-thi-mang-kho-nhat-nuoc-anh-trong-5-gio-voi-50-usd-khien-chuyen-gia-bat-ngo-165261205080713483.chn" title="AI của OpenAI phá bài thi mạng khó nhất nước Anh trong 5 giờ với 50 USD khiến chuyên gia bất ngờ" data-id="165261205080713483"
+                        <a href="/giao-viec-roi-quen-anh-chang-ve-nha-thay-tv-samsung-hien-dong-chu-claude-xin-chao-165261212013739974.chn" title="Giao việc rồi quên, anh chàng về nhà thấy TV Samsung hiện dòng chữ “Claude xin chào”" data-id="165261212013739974"
                            newstype="0"
                            class="show-popup visit-popup"
-                           data-popup-url="/ai-cua-openai-pha-bai-thi-mang-kho-nhat-nuoc-anh-trong-5-gio-voi-50-usd-khien-chuyen-gia-bat-ngo-165261205080713483.chn">AI của OpenAI phá bài thi mạng khó nhất nước Anh trong 5 giờ với 50 USD khiến chuyên gia bất ngờ</a>
+                           data-popup-url="/giao-viec-roi-quen-anh-chang-ve-nha-thay-tv-samsung-hien-dong-chu-claude-xin-chao-165261212013739974.chn">Giao việc rồi quên, anh chàng về nhà thấy TV Samsung hiện dòng chữ “Claude xin chào”</a>
                     </h4>
-                    <span class="knswli-sapo">Bài kiểm tra an ninh mạng phải mất tới 5 tháng công sức của đội ngũ chuyên gia Anh để thiết kế vừa bị mô hình GPT-6.2 Astra của OpenAI phá giải ngay lần thử đầu tiên với chi phí chỉ khoảng 1,3 triệu đồng.</span>
+                    <span class="knswli-sapo">Không muốn gia hạn gói tranh 49,90 USD mỗi năm của chiếc Samsung The Frame, một người dùng nhờ Claude tự tìm cách. Lúc quay lại phòng khách, TV đã hiện dòng chữ “Hello from Claude” cùng 10 bức tranh mùa đông.</span>
                     <div class="knswli-meta">
                         <span class="knswli-time"
-                              title="2026-12-05T08:21:00.000000">2 ngày trước</span>
+                              title="2026-12-12T21:28:00">1 ngày trước</span>
                     </div>
                 </div>
                 </article>
             </li>
-                                                        <li class="shownews knswli clearfix" id="165261204194916365"
+                                                        <li class="shownews knswli clearfix" id="165261211211302127"
                 data-locked="False"
                 data-boxtype="timelineposition" >
 
                 <article class="knswli-article clearfix">
                 <div class="knswli-left fl">
-                    <a title="AI tuyên bố giải được bài toán bế tắc hàng chục năm" href="/ai-tuyen-bo-giai-duoc-bai-toan-be-tac-hang-chuc-nam-165261204194916365.chn"
+                    <a title="CEO Anthropic được vinh danh Nhân vật của năm 2026" href="/ceo-anthropic-duoc-vinh-danh-nhan-vat-cua-nam-2026-165261211211302127.chn"
                        class="kscliw-ava show-popup visit-popup"
-                       data-popup-url="/ai-tuyen-bo-giai-duoc-bai-toan-be-tac-hang-chuc-nam-165261204194916365.chn">
-                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/4/a-og-5da0c692.jpg" title="AI tuyên bố giải được bài toán bế tắc hàng chục năm" alt="AI tuyên bố giải được bài toán bế tắc hàng chục năm" width="260"
+                       data-popup-url="/ceo-anthropic-duoc-vinh-danh-nhan-vat-cua-nam-2026-165261211211302127.chn">
+                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/11/1536x864cmsv24bef6447-66db-5483-9760-e68f2188194d-10028569-0-80-864-1462-crop-17969987826751857392879.jpg" title="CEO Anthropic được vinh danh Nhân vật của năm 2026" alt="CEO Anthropic được vinh danh Nhân vật của năm 2026" width="260"
+                             height="162" loading="lazy"/>
+                    </a>
+                </div>
+                <div class="knswli-right elp-list">
+                    <div class="afnews-type">
+                                                    <div class="brand-content stream k14topic-sapo">
+                                <a href="https://genk.vn/vuon-minh-bang-ai.html" title="Vươn mình bằng AI"
+                                   class="k14topic-logo">
+                                    <img src="https://genk.mediacdn.vn/139269124445442048/2025/4/2/lg-1743568859174352479697.png"
+                                         alt="Vươn mình bằng AI" loading="lazy"/>
+                                </a>
+                            </div>
+                                                <a href="/ai.chn" class="knswli-category"
+                           title="AI">AI</a>
+                    </div>
+                    <h4 class="knswli-title">
+                        <a href="/ceo-anthropic-duoc-vinh-danh-nhan-vat-cua-nam-2026-165261211211302127.chn" title="CEO Anthropic được vinh danh Nhân vật của năm 2026" data-id="165261211211302127"
+                           newstype="0"
+                           class="show-popup visit-popup"
+                           data-popup-url="/ceo-anthropic-duoc-vinh-danh-nhan-vat-cua-nam-2026-165261211211302127.chn">CEO Anthropic được vinh danh Nhân vật của năm 2026</a>
+                    </h4>
+                    <span class="knswli-sapo">Vị CEO 43 tuổi đứng sau chatbot Claude được vinh danh chỉ vài tuần sau khi công ty của ông lập kỷ lục trên sàn chứng khoán Mỹ.</span>
+                    <div class="knswli-meta">
+                        <span class="knswli-time"
+                              title="2026-12-11T21:20:00">2 ngày trước</span>
+                    </div>
+                </div>
+                </article>
+            </li>
+                                                        <li class="shownews knswli clearfix" id="165261211173818676"
+                data-locked="False"
+                data-boxtype="timelineposition" >
+
+                <article class="knswli-article clearfix">
+                <div class="knswli-left fl">
+                    <a title="Anthropic vừa tìm thấy “iPhone moment” của riêng mình: Ra mắt tính năng mới biến Claude thành &quot;cửa hàng ứng dụng AI&quot;" href="/anthropic-vua-tim-thay-iphone-moment-cua-rieng-minh-ra-mat-tinh-nang-moi-bien-claude-thanh-cua-hang-ung-dung-ai-165261211173818676.chn"
+                       class="kscliw-ava show-popup visit-popup"
+                       data-popup-url="/anthropic-vua-tim-thay-iphone-moment-cua-rieng-minh-ra-mat-tinh-nang-moi-bien-claude-thanh-cua-hang-ung-dung-ai-165261211173818676.chn">
+                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/11/claudeexplore16x10-17969853970271106539305.png" title="Anthropic vừa tìm thấy “iPhone moment” của riêng mình: Ra mắt tính năng mới biến Claude thành &quot;cửa hàng ứng dụng AI&quot;" alt="Anthropic vừa tìm thấy “iPhone moment” của riêng mình: Ra mắt tính năng mới biến Claude thành &quot;cửa hàng ứng dụng AI&quot;" width="260"
                              height="162" loading="lazy"/>
                     </a>
                 </div>
@@ -1160,61 +1212,29 @@
                            title="AI">AI</a>
                     </div>
                     <h4 class="knswli-title">
-                        <a href="/ai-tuyen-bo-giai-duoc-bai-toan-be-tac-hang-chuc-nam-165261204194916365.chn" title="AI tuyên bố giải được bài toán bế tắc hàng chục năm" data-id="165261204194916365"
+                        <a href="/anthropic-vua-tim-thay-iphone-moment-cua-rieng-minh-ra-mat-tinh-nang-moi-bien-claude-thanh-cua-hang-ung-dung-ai-165261211173818676.chn" title="Anthropic vừa tìm thấy “iPhone moment” của riêng mình: Ra mắt tính năng mới biến Claude thành &quot;cửa hàng ứng dụng AI&quot;" data-id="165261211173818676"
                            newstype="0"
                            class="show-popup visit-popup"
-                           data-popup-url="/ai-tuyen-bo-giai-duoc-bai-toan-be-tac-hang-chuc-nam-165261204194916365.chn">AI tuyên bố giải được bài toán bế tắc hàng chục năm</a>
+                           data-popup-url="/anthropic-vua-tim-thay-iphone-moment-cua-rieng-minh-ra-mat-tinh-nang-moi-bien-claude-thanh-cua-hang-ung-dung-ai-165261211173818676.chn">Anthropic vừa tìm thấy “iPhone moment” của riêng mình: Ra mắt tính năng mới biến Claude thành &quot;cửa hàng ứng dụng AI&quot;</a>
                     </h4>
-                    <span class="knswli-sapo">Bài báo năm trang kèm bản chứng minh có máy kiểm tra đã được đăng công khai, nhưng chưa có xác nhận độc lập từ giới toán học.</span>
+                    <span class="knswli-sapo">Với tính năng mới này, Claude của Anthropic đang tiến gần hơn một bước để trở thành cửa hàng ứng dụng dành cho AI.</span>
                     <div class="knswli-meta">
                         <span class="knswli-time"
-                              title="2026-12-04T19:53:00">2 ngày trước</span>
+                              title="2026-12-11T19:39:00.000000">2 ngày trước</span>
                     </div>
                 </div>
                 </article>
             </li>
-                                                        <li class="shownews knswli clearfix" id="165261204194935665"
-                data-locked="False"
-                data-boxtype="timelineposition" >
-
-                <article class="knswli-article clearfix">
-                <div class="knswli-left fl">
-                    <a title="AI &quot;thì thầm&quot; với nhau không cần mạng" href="/ai-thi-tham-voi-nhau-khong-can-mang-165261204194935665.chn"
-                       class="kscliw-ava show-popup visit-popup"
-                       data-popup-url="/ai-thi-tham-voi-nhau-khong-can-mang-165261204194935665.chn">
-                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/4/humanoid-robots-hand-shaking-99229198-25-0-1275-2000-crop-1796388699472219022072.jpg" title="AI &quot;thì thầm&quot; với nhau không cần mạng" alt="AI &quot;thì thầm&quot; với nhau không cần mạng" width="260"
-                             height="162" loading="lazy"/>
-                    </a>
-                </div>
-                <div class="knswli-right elp-list">
-                    <div class="afnews-type">
-                                                <a href="/ai.chn" class="knswli-category"
-                           title="AI">AI</a>
-                    </div>
-                    <h4 class="knswli-title">
-                        <a href="/ai-thi-tham-voi-nhau-khong-can-mang-165261204194935665.chn" title="AI &quot;thì thầm&quot; với nhau không cần mạng" data-id="165261204194935665"
-                           newstype="0"
-                           class="show-popup visit-popup"
-                           data-popup-url="/ai-thi-tham-voi-nhau-khong-can-mang-165261204194935665.chn">AI &quot;thì thầm&quot; với nhau không cần mạng</a>
-                    </h4>
-                    <span class="knswli-sapo">Giám đốc Microsoft AI ví kiểu liên lạc này như mã Morse, còn OpenAI đã mô tả một thí nghiệm tương tự, nhưng hai câu chuyện chưa chắc là một.</span>
-                    <div class="knswli-meta">
-                        <span class="knswli-time"
-                              title="2026-12-04T19:51:00">2 ngày trước</span>
-                    </div>
-                </div>
-                </article>
-            </li>
-                                                        <li class="shownews knswli clearfix" id="165261203224142351"
+                                                        <li class="shownews knswli clearfix" id="165261211101424156"
                 data-locked="True"
                 data-boxtype="timelineposition" >
 
                 <article class="knswli-article clearfix">
                 <div class="knswli-left fl">
-                    <a title="Câu trả lời lấp lửng về &quot;ổ khóa&quot; của internet" href="/cau-tra-loi-lap-lung-ve-o-khoa-cua-internet-165261203224142351.chn"
+                    <a title="Văn phong AI và người viết ngày càng khó phân biệt - CEO Pangram thừa nhận điểm yếu của ứng dụng &#039;check var&#039;" href="/van-phong-ai-va-nguoi-viet-ngay-cang-kho-phan-biet-ceo-pangram-thua-nhan-diem-yeu-ua-ung-dung-check-var-165261211101424156.chn"
                        class="kscliw-ava show-popup visit-popup"
-                       data-popup-url="/cau-tra-loi-lap-lung-ve-o-khoa-cua-internet-165261203224142351.chn">
-                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/4/nsa-post-quantum-cryptography-warning-explained-1ded9ffb-0-52-576-973-crop-17963664574631905203013.webp" title="Câu trả lời lấp lửng về &quot;ổ khóa&quot; của internet" alt="Câu trả lời lấp lửng về &quot;ổ khóa&quot; của internet" width="260"
+                       data-popup-url="/van-phong-ai-va-nguoi-viet-ngay-cang-kho-phan-biet-ceo-pangram-thua-nhan-diem-yeu-ua-ung-dung-check-var-165261211101424156.chn">
+                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/11/avatar1796958851479-1796958852050102609299.jpg" title="Văn phong AI và người viết ngày càng khó phân biệt - CEO Pangram thừa nhận điểm yếu của ứng dụng &#039;check var&#039;" alt="Văn phong AI và người viết ngày càng khó phân biệt - CEO Pangram thừa nhận điểm yếu của ứng dụng &#039;check var&#039;" width="260"
                              height="162" loading="lazy"/>
                     </a>
                 </div>
@@ -1224,29 +1244,29 @@
                            title="AI">AI</a>
                     </div>
                     <h4 class="knswli-title">
-                        <a href="/cau-tra-loi-lap-lung-ve-o-khoa-cua-internet-165261203224142351.chn" title="Câu trả lời lấp lửng về &quot;ổ khóa&quot; của internet" data-id="165261203224142351"
+                        <a href="/van-phong-ai-va-nguoi-viet-ngay-cang-kho-phan-biet-ceo-pangram-thua-nhan-diem-yeu-ua-ung-dung-check-var-165261211101424156.chn" title="Văn phong AI và người viết ngày càng khó phân biệt - CEO Pangram thừa nhận điểm yếu của ứng dụng &#039;check var&#039;" data-id="165261211101424156"
                            newstype="0"
                            class="show-popup visit-popup"
-                           data-popup-url="/cau-tra-loi-lap-lung-ve-o-khoa-cua-internet-165261203224142351.chn">Câu trả lời lấp lửng về &quot;ổ khóa&quot; của internet</a>
+                           data-popup-url="/van-phong-ai-va-nguoi-viet-ngay-cang-kho-phan-biet-ceo-pangram-thua-nhan-diem-yeu-ua-ung-dung-check-var-165261211101424156.chn">Văn phong AI và người viết ngày càng khó phân biệt - CEO Pangram thừa nhận điểm yếu của ứng dụng &#039;check var&#039;</a>
                     </h4>
-                    <span class="knswli-sapo">CEO Cloudflare nói có chuyện nghiêm trọng liên quan đến mã hóa đang bảo vệ internet nhưng chưa thể nêu chi tiết, trong khi NSA và 8 hãng công nghệ lớn cùng thúc giục thay sang loại khóa mới.</span>
+                    <span class="knswli-sapo">Người đứng đầu startup phát hiện văn bản AI vừa gọi vốn 50 triệu USD là Max Spero vừa lên tiếng đề nghị công chúng đừng xem phần mềm này là không bao giờ sai, thừa nhận lỗi lớn nhất nằm ở các văn bản lai.</span>
                     <div class="knswli-meta">
                         <span class="knswli-time"
-                              title="2026-12-04T13:41:00">2 ngày trước</span>
+                              title="2026-12-11T10:22:00.000000">3 ngày trước</span>
                     </div>
                 </div>
                 </article>
             </li>
-                                                        <li class="shownews knswli clearfix" id="165261204080626299"
+                                                        <li class="shownews knswli clearfix" id="165261211100125717"
                 data-locked="False"
                 data-boxtype="timelineposition" >
 
                 <article class="knswli-article clearfix">
                 <div class="knswli-left fl">
-                    <a title="Không gắn thiết bị GPS như AirTag, Nvidia vẫn tung ra cách riêng để theo dõi vị trí từng con chip AI" href="/khong-gan-thiet-bi-gps-nhu-airtag-nvidia-van-tung-ra-cach-rieng-de-theo-doi-vi-tri-tung-con-chip-ai-165261204080626299.chn"
+                    <a title="Claude Duet chính thức mở cửa: Trợ lý AI biết tự nhắn tin cho bạn trước" href="/claude-duet-chinh-thuc-mo-cua-tro-ly-ai-biet-tu-nhan-tin-cho-ban-truoc-165261211100125717.chn"
                        class="kscliw-ava show-popup visit-popup"
-                       data-popup-url="/khong-gan-thiet-bi-gps-nhu-airtag-nvidia-van-tung-ra-cach-rieng-de-theo-doi-vi-tri-tung-con-chip-ai-165261204080626299.chn">
-                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/4/avatar1796346378020-17963463785151231451889.jpg" title="Không gắn thiết bị GPS như AirTag, Nvidia vẫn tung ra cách riêng để theo dõi vị trí từng con chip AI" alt="Không gắn thiết bị GPS như AirTag, Nvidia vẫn tung ra cách riêng để theo dõi vị trí từng con chip AI" width="260"
+                       data-popup-url="/claude-duet-chinh-thuc-mo-cua-tro-ly-ai-biet-tu-nhan-tin-cho-ban-truoc-165261211100125717.chn">
+                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/11/image20261211030838-0-0-1000-1600-crop-1796958564829955235941.png" title="Claude Duet chính thức mở cửa: Trợ lý AI biết tự nhắn tin cho bạn trước" alt="Claude Duet chính thức mở cửa: Trợ lý AI biết tự nhắn tin cho bạn trước" width="260"
                              height="162" loading="lazy"/>
                     </a>
                 </div>
@@ -1256,15 +1276,15 @@
                            title="AI">AI</a>
                     </div>
                     <h4 class="knswli-title">
-                        <a href="/khong-gan-thiet-bi-gps-nhu-airtag-nvidia-van-tung-ra-cach-rieng-de-theo-doi-vi-tri-tung-con-chip-ai-165261204080626299.chn" title="Không gắn thiết bị GPS như AirTag, Nvidia vẫn tung ra cách riêng để theo dõi vị trí từng con chip AI" data-id="165261204080626299"
+                        <a href="/claude-duet-chinh-thuc-mo-cua-tro-ly-ai-biet-tu-nhan-tin-cho-ban-truoc-165261211100125717.chn" title="Claude Duet chính thức mở cửa: Trợ lý AI biết tự nhắn tin cho bạn trước" data-id="165261211100125717"
                            newstype="0"
                            class="show-popup visit-popup"
-                           data-popup-url="/khong-gan-thiet-bi-gps-nhu-airtag-nvidia-van-tung-ra-cach-rieng-de-theo-doi-vi-tri-tung-con-chip-ai-165261204080626299.chn">Không gắn thiết bị GPS như AirTag, Nvidia vẫn tung ra cách riêng để theo dõi vị trí từng con chip AI</a>
+                           data-popup-url="/claude-duet-chinh-thuc-mo-cua-tro-ly-ai-biet-tu-nhan-tin-cho-ban-truoc-165261211100125717.chn">Claude Duet chính thức mở cửa: Trợ lý AI biết tự nhắn tin cho bạn trước</a>
                     </h4>
-                    <span class="knswli-sapo">Trước áp lực ngăn chặn tình trạng tuồn lậu chip đồ họa cao cấp qua biên giới, Nvidia vừa buộc các đối tác đám mây ngoài nước Mỹ phải cài đặt công cụ xác thực vị trí thiết bị từ xa.</span>
+                    <span class="knswli-sapo">Khác với chatbot chỉ trả lời khi được hỏi, ứng dụng mới của Anthropic tự đọc email, lịch làm việc rồi báo lại điều gì cần xử lý ngay.</span>
                     <div class="knswli-meta">
                         <span class="knswli-time"
-                              title="2026-12-04T08:06:00">3 ngày trước</span>
+                              title="2026-12-11T10:10:00">3 ngày trước</span>
                     </div>
                 </div>
                 </article>
@@ -1275,16 +1295,16 @@
         arfAsync.push("42586");
     }
 </script>
-                                                <li class="shownews knswli clearfix" id="165261203163447615"
+                                                <li class="shownews knswli clearfix" id="16526121017013547"
                 data-locked="False"
                 data-boxtype="timelineposition" >
 
                 <article class="knswli-article clearfix">
                 <div class="knswli-left fl">
-                    <a title="Instagram bắt đầu hạn chế nội dung AI" href="/instagram-bat-dau-han-che-noi-dung-ai-165261203163447615.chn"
+                    <a title="Công nghệ thay đổi, kỹ năng cũng có “hạn sử dụng”" href="/cong-nghe-thay-doi-ky-nang-cung-co-han-su-dung-16526121017013547.chn"
                        class="kscliw-ava show-popup visit-popup"
-                       data-popup-url="/instagram-bat-dau-han-che-noi-dung-ai-165261203163447615.chn">
-                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/3/image20261203093824-10-0-510-800-crop-179629072045391710441.png" title="Instagram bắt đầu hạn chế nội dung AI" alt="Instagram bắt đầu hạn chế nội dung AI" width="260"
+                       data-popup-url="/cong-nghe-thay-doi-ky-nang-cung-co-han-su-dung-16526121017013547.chn">
+                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/10/image1-d4546e94.jpg" title="Công nghệ thay đổi, kỹ năng cũng có “hạn sử dụng”" alt="Công nghệ thay đổi, kỹ năng cũng có “hạn sử dụng”" width="260"
                              height="162" loading="lazy"/>
                     </a>
                 </div>
@@ -1294,29 +1314,29 @@
                            title="AI">AI</a>
                     </div>
                     <h4 class="knswli-title">
-                        <a href="/instagram-bat-dau-han-che-noi-dung-ai-165261203163447615.chn" title="Instagram bắt đầu hạn chế nội dung AI" data-id="165261203163447615"
+                        <a href="/cong-nghe-thay-doi-ky-nang-cung-co-han-su-dung-16526121017013547.chn" title="Công nghệ thay đổi, kỹ năng cũng có “hạn sử dụng”" data-id="16526121017013547"
                            newstype="0"
                            class="show-popup visit-popup"
-                           data-popup-url="/instagram-bat-dau-han-che-noi-dung-ai-165261203163447615.chn">Instagram bắt đầu hạn chế nội dung AI</a>
+                           data-popup-url="/cong-nghe-thay-doi-ky-nang-cung-co-han-su-dung-16526121017013547.chn">Công nghệ thay đổi, kỹ năng cũng có “hạn sử dụng”</a>
                     </h4>
-                    <span class="knswli-sapo">Từ 2/12, Instagram không đề xuất ảnh, video, âm thanh AI trông như thật nếu người đăng không gắn nhãn AI. Tài khoản vi phạm nhiều lần có thể bị loại khỏi đề xuất, còn nội dung gắn nhãn đúng quy định không bị phạt.</span>
+                    <span class="knswli-sapo">Trong khi một số vị trí như lập trình web, kiểm thử phần mềm được dự báo suy giảm, nhu cầu chuyên gia AI, dữ liệu, an ninh mạng và tự động hóa lại tăng, đặt ra yêu cầu mới về năng lực của người làm nghề.</span>
                     <div class="knswli-meta">
                         <span class="knswli-time"
-                              title="2026-12-03T16:39:00">3 ngày trước</span>
+                              title="2026-12-11T09:00:00">3 ngày trước</span>
                     </div>
                 </div>
                 </article>
             </li>
-                                                        <li class="shownews knswli clearfix" id="165261203093946839"
+                                                        <li class="shownews knswli clearfix" id="165261211081246788"
                 data-locked="False"
                 data-boxtype="timelineposition" >
 
                 <article class="knswli-article clearfix">
                 <div class="knswli-left fl">
-                    <a title="Từ sân khấu Robot múa ballet đến kế hoạch giấu trung tâm dữ liệu dưới hầm mỏ Siberia: Bức tranh thực tế phía sau tham vọng &quot;AI có chủ quyền&quot; của nước Nga" href="/tu-san-khau-robot-mua-ballet-den-ke-hoach-giau-trung-tam-du-lieu-duoi-ham-mo-siberia-buc-tranh-thuc-te-phia-sau-tham-vong-ai-co-chu-quyen-cua-nuoc-nga-165261203093946839.chn"
+                    <a title="Bị lộ gần 2.000 đoạn chat, quan chức Mỹ muối mặt vì nhờ ChatGPT sửa văn bản cho &#039;đỡ giống phạm luật&#039;" href="/bi-lo-gan-2000-doan-chat-quan-chuc-my-muoi-mat-vi-nho-chatgpt-sua-van-ban-cho-do-giong-pham-luat-165261211081246788.chn"
                        class="kscliw-ava show-popup visit-popup"
-                       data-popup-url="/tu-san-khau-robot-mua-ballet-den-ke-hoach-giau-trung-tam-du-lieu-duoi-ham-mo-siberia-buc-tranh-thuc-te-phia-sau-tham-vong-ai-co-chu-quyen-cua-nuoc-nga-165261203093946839.chn">
-                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/3/avatar1796265511540-17962655117371175809145.jpg" title="Từ sân khấu Robot múa ballet đến kế hoạch giấu trung tâm dữ liệu dưới hầm mỏ Siberia: Bức tranh thực tế phía sau tham vọng &quot;AI có chủ quyền&quot; của nước Nga" alt="Từ sân khấu Robot múa ballet đến kế hoạch giấu trung tâm dữ liệu dưới hầm mỏ Siberia: Bức tranh thực tế phía sau tham vọng &quot;AI có chủ quyền&quot; của nước Nga" width="260"
+                       data-popup-url="/bi-lo-gan-2000-doan-chat-quan-chuc-my-muoi-mat-vi-nho-chatgpt-sua-van-ban-cho-do-giong-pham-luat-165261211081246788.chn">
+                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/11/avatar1796951459677-1796951463067793666598.jpg" title="Bị lộ gần 2.000 đoạn chat, quan chức Mỹ muối mặt vì nhờ ChatGPT sửa văn bản cho &#039;đỡ giống phạm luật&#039;" alt="Bị lộ gần 2.000 đoạn chat, quan chức Mỹ muối mặt vì nhờ ChatGPT sửa văn bản cho &#039;đỡ giống phạm luật&#039;" width="260"
                              height="162" loading="lazy"/>
                     </a>
                 </div>
@@ -1326,29 +1346,29 @@
                            title="AI">AI</a>
                     </div>
                     <h4 class="knswli-title">
-                        <a href="/tu-san-khau-robot-mua-ballet-den-ke-hoach-giau-trung-tam-du-lieu-duoi-ham-mo-siberia-buc-tranh-thuc-te-phia-sau-tham-vong-ai-co-chu-quyen-cua-nuoc-nga-165261203093946839.chn" title="Từ sân khấu Robot múa ballet đến kế hoạch giấu trung tâm dữ liệu dưới hầm mỏ Siberia: Bức tranh thực tế phía sau tham vọng &quot;AI có chủ quyền&quot; của nước Nga" data-id="165261203093946839"
+                        <a href="/bi-lo-gan-2000-doan-chat-quan-chuc-my-muoi-mat-vi-nho-chatgpt-sua-van-ban-cho-do-giong-pham-luat-165261211081246788.chn" title="Bị lộ gần 2.000 đoạn chat, quan chức Mỹ muối mặt vì nhờ ChatGPT sửa văn bản cho &#039;đỡ giống phạm luật&#039;" data-id="165261211081246788"
                            newstype="0"
                            class="show-popup visit-popup"
-                           data-popup-url="/tu-san-khau-robot-mua-ballet-den-ke-hoach-giau-trung-tam-du-lieu-duoi-ham-mo-siberia-buc-tranh-thuc-te-phia-sau-tham-vong-ai-co-chu-quyen-cua-nuoc-nga-165261203093946839.chn">Từ sân khấu Robot múa ballet đến kế hoạch giấu trung tâm dữ liệu dưới hầm mỏ Siberia: Bức tranh thực tế phía sau tham vọng &quot;AI có chủ quyền&quot; của nước Nga</a>
+                           data-popup-url="/bi-lo-gan-2000-doan-chat-quan-chuc-my-muoi-mat-vi-nho-chatgpt-sua-van-ban-cho-do-giong-pham-luat-165261211081246788.chn">Bị lộ gần 2.000 đoạn chat, quan chức Mỹ muối mặt vì nhờ ChatGPT sửa văn bản cho &#039;đỡ giống phạm luật&#039;</a>
                     </h4>
-                    <span class="knswli-sapo">Sau màn robot múa ballet tại AI Journey 2026 là mục tiêu &quot;AI có chủ quyền&quot; của Nga, một tham vọng không chỉ nhằm bù đắp khủng hoảng thiếu hụt 820.000 dân mỗi năm, mà còn truyền đi thông điệp rằng Moscow có đủ nội lực để tự chủ công nghệ tương lai.</span>
+                    <span class="knswli-sapo">Kho lịch sử 1.974 cuộc trò chuyện công khai cho thấy lãnh đạo hành chính một thành phố tại bang Georgia đã nhờ ChatGPT viết hàng loạt sắc lệnh địa phương, thậm chí viết cả quy định quản lý trung tâm dữ liệu AI.</span>
                     <div class="knswli-meta">
                         <span class="knswli-time"
-                              title="2026-12-03T09:39:00">4 ngày trước</span>
+                              title="2026-12-11T08:50:00.000000">3 ngày trước</span>
                     </div>
                 </div>
                 </article>
             </li>
-                                                        <li class="shownews knswli clearfix" id="165261202235110797"
+                                                        <li class="shownews knswli clearfix" id="165261211080245545"
                 data-locked="False"
                 data-boxtype="timelineposition" >
 
                 <article class="knswli-article clearfix">
                 <div class="knswli-left fl">
-                    <a title="Claude ra phiên bản cho Apple Watch" href="/claude-ra-phien-ban-cho-apple-watch-165261202235110797.chn"
+                    <a title="Nghiên cứu của Harvard bóc trần sự thật: Chưa đầy 3% người Mỹ chịu móc ví mua gói AI" href="/nghien-cuu-cua-harvard-boc-tran-su-that-chua-day-3-nguoi-my-chiu-moc-vi-mua-goi-ai-165261211080245545.chn"
                        class="kscliw-ava show-popup visit-popup"
-                       data-popup-url="/claude-ra-phien-ban-cho-apple-watch-165261202235110797.chn">
-                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/2/claude-apple-watch-132388e8.jpg" title="Claude ra phiên bản cho Apple Watch" alt="Claude ra phiên bản cho Apple Watch" width="260"
+                       data-popup-url="/nghien-cuu-cua-harvard-boc-tran-su-that-chua-day-3-nguoi-my-chiu-moc-vi-mua-goi-ai-165261211080245545.chn">
+                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/11/avatar1796950954349-179695095471253572499.jpg" title="Nghiên cứu của Harvard bóc trần sự thật: Chưa đầy 3% người Mỹ chịu móc ví mua gói AI" alt="Nghiên cứu của Harvard bóc trần sự thật: Chưa đầy 3% người Mỹ chịu móc ví mua gói AI" width="260"
                              height="162" loading="lazy"/>
                     </a>
                 </div>
@@ -1358,29 +1378,29 @@
                            title="AI">AI</a>
                     </div>
                     <h4 class="knswli-title">
-                        <a href="/claude-ra-phien-ban-cho-apple-watch-165261202235110797.chn" title="Claude ra phiên bản cho Apple Watch" data-id="165261202235110797"
+                        <a href="/nghien-cuu-cua-harvard-boc-tran-su-that-chua-day-3-nguoi-my-chiu-moc-vi-mua-goi-ai-165261211080245545.chn" title="Nghiên cứu của Harvard bóc trần sự thật: Chưa đầy 3% người Mỹ chịu móc ví mua gói AI" data-id="165261211080245545"
                            newstype="0"
                            class="show-popup visit-popup"
-                           data-popup-url="/claude-ra-phien-ban-cho-apple-watch-165261202235110797.chn">Claude ra phiên bản cho Apple Watch</a>
+                           data-popup-url="/nghien-cuu-cua-harvard-boc-tran-su-that-chua-day-3-nguoi-my-chiu-moc-vi-mua-goi-ai-165261211080245545.chn">Nghiên cứu của Harvard bóc trần sự thật: Chưa đầy 3% người Mỹ chịu móc ví mua gói AI</a>
                     </h4>
-                    <span class="knswli-sapo">Claude đã có ứng dụng riêng trên Apple Watch, nói chuyện bằng giọng nói và vẫn chạy được khi iPhone không ở gần.</span>
+                    <span class="knswli-sapo">Dù hàng trăm triệu người hào hứng dùng thử chatbot miễn phí, dữ liệu giao dịch thẻ tại Mỹ cho thấy tỷ lệ người chịu trả tiền mua gói AI vẫn rất khiêm tốn và quá nửa số khách hàng rời bỏ dịch vụ chỉ sau một năm.</span>
                     <div class="knswli-meta">
                         <span class="knswli-time"
-                              title="2026-12-03T01:29:00">4 ngày trước</span>
+                              title="2026-12-11T08:15:00.000000">3 ngày trước</span>
                     </div>
                 </div>
                 </article>
             </li>
-                                                        <li class="shownews knswli clearfix" id="165261202181303823"
+                                                        <li class="shownews knswli clearfix" id="165261210121604492"
                 data-locked="True"
                 data-boxtype="timelineposition" >
 
                 <article class="knswli-article clearfix">
                 <div class="knswli-left fl">
-                    <a title="Amazon tung Ergo, AI mã nguồn mở 1.100 tỷ tham số, tốc độ đến 2.200 token/giây, giá mới là điều đáng chú ý" href="/amazon-tung-ergo-ai-ma-nguon-mo-1100-ty-tham-so-toc-do-den-2200-token-giay-gia-moi-la-dieu-dang-chu-y-165261202181303823.chn"
+                    <a title="Chỉ một năm, ứng dụng này của Google nhảy từ hạng 10 lên hạng 2 trên iPhone" href="/chi-mot-nam-ung-dung-nay-cua-google-nhay-tu-hang-10-len-hang-2-tren-iphone-165261210121604492.chn"
                        class="kscliw-ava show-popup visit-popup"
-                       data-popup-url="/amazon-tung-ergo-ai-ma-nguon-mo-1100-ty-tham-so-toc-do-den-2200-token-giay-gia-moi-la-dieu-dang-chu-y-165261202181303823.chn">
-                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/2/avatar1796209958950-1796209960359412839806.png" title="Amazon tung Ergo, AI mã nguồn mở 1.100 tỷ tham số, tốc độ đến 2.200 token/giây, giá mới là điều đáng chú ý" alt="Amazon tung Ergo, AI mã nguồn mở 1.100 tỷ tham số, tốc độ đến 2.200 token/giây, giá mới là điều đáng chú ý" width="260"
+                       data-popup-url="/chi-mot-nam-ung-dung-nay-cua-google-nhay-tu-hang-10-len-hang-2-tren-iphone-165261210121604492.chn">
+                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/10/openai-chatgpt-bcffa4e2.jpg" title="Chỉ một năm, ứng dụng này của Google nhảy từ hạng 10 lên hạng 2 trên iPhone" alt="Chỉ một năm, ứng dụng này của Google nhảy từ hạng 10 lên hạng 2 trên iPhone" width="260"
                              height="162" loading="lazy"/>
                     </a>
                 </div>
@@ -1390,29 +1410,29 @@
                            title="AI">AI</a>
                     </div>
                     <h4 class="knswli-title">
-                        <a href="/amazon-tung-ergo-ai-ma-nguon-mo-1100-ty-tham-so-toc-do-den-2200-token-giay-gia-moi-la-dieu-dang-chu-y-165261202181303823.chn" title="Amazon tung Ergo, AI mã nguồn mở 1.100 tỷ tham số, tốc độ đến 2.200 token/giây, giá mới là điều đáng chú ý" data-id="165261202181303823"
+                        <a href="/chi-mot-nam-ung-dung-nay-cua-google-nhay-tu-hang-10-len-hang-2-tren-iphone-165261210121604492.chn" title="Chỉ một năm, ứng dụng này của Google nhảy từ hạng 10 lên hạng 2 trên iPhone" data-id="165261210121604492"
                            newstype="0"
                            class="show-popup visit-popup"
-                           data-popup-url="/amazon-tung-ergo-ai-ma-nguon-mo-1100-ty-tham-so-toc-do-den-2200-token-giay-gia-moi-la-dieu-dang-chu-y-165261202181303823.chn">Amazon tung Ergo, AI mã nguồn mở 1.100 tỷ tham số, tốc độ đến 2.200 token/giây, giá mới là điều đáng chú ý</a>
+                           data-popup-url="/chi-mot-nam-ung-dung-nay-cua-google-nhay-tu-hang-10-len-hang-2-tren-iphone-165261210121604492.chn">Chỉ một năm, ứng dụng này của Google nhảy từ hạng 10 lên hạng 2 trên iPhone</a>
                     </h4>
-                    <span class="knswli-sapo">Cho dù mô hình có 1.100 tỷ tham số, nhưng với kiến trúc Mixture of Experts (MoE), AI này chỉ kích hoạt khoảng 55 tỷ tham số cho mỗi token được xử lý.</span>
+                    <span class="knswli-sapo">ChatGPT giữ ngôi ứng dụng miễn phí tải nhiều nhất trên iPhone tại Mỹ năm thứ hai liên tiếp, còn Gemini tăng 8 bậc.</span>
                     <div class="knswli-meta">
                         <span class="knswli-time"
-                              title="2026-12-02T20:41:00">4 ngày trước</span>
+                              title="2026-12-10T13:59:00.000000">4 ngày trước</span>
                     </div>
                 </div>
                 </article>
             </li>
-                                                        <li class="shownews knswli clearfix" id="165261202134530749"
+                                                        <li class="shownews knswli clearfix" id="16526121009543662"
                 data-locked="False"
                 data-boxtype="timelineposition" >
 
                 <article class="knswli-article clearfix">
                 <div class="knswli-left fl">
-                    <a title="Lấy ví dụ về một đứa trẻ 4 tuổi, “Bố già AI” tuyên bố: Mô hình ngôn ngữ sẽ không bao giờ đạt trí tuệ ngang con người" href="/lay-vi-du-ve-mot-dua-tre-4-tuoi-bo-gia-ai-tuyen-bo-mo-hinh-ngon-ngu-se-khong-bao-gio-dat-tri-tue-ngang-con-nguoi-165261202134530749.chn"
+                    <a title="Tưởng có AI sẽ được về sớm, hóa ra dân văn phòng càng kiệt sức, chán việc vì lý do ít ngờ" href="/tuong-co-ai-se-duoc-ve-som-hoa-ra-dan-van-phong-cang-kiet-suc-chan-viec-vi-ly-do-it-ngo-16526121009543662.chn"
                        class="kscliw-ava show-popup visit-popup"
-                       data-popup-url="/lay-vi-du-ve-mot-dua-tre-4-tuoi-bo-gia-ai-tuyen-bo-mo-hinh-ngon-ngu-se-khong-bao-gio-dat-tri-tue-ngang-con-nguoi-165261202134530749.chn">
-                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/2/avatar1796193920723-17961939219931378802688.jpg" title="Lấy ví dụ về một đứa trẻ 4 tuổi, “Bố già AI” tuyên bố: Mô hình ngôn ngữ sẽ không bao giờ đạt trí tuệ ngang con người" alt="Lấy ví dụ về một đứa trẻ 4 tuổi, “Bố già AI” tuyên bố: Mô hình ngôn ngữ sẽ không bao giờ đạt trí tuệ ngang con người" width="260"
+                       data-popup-url="/tuong-co-ai-se-duoc-ve-som-hoa-ra-dan-van-phong-cang-kiet-suc-chan-viec-vi-ly-do-it-ngo-16526121009543662.chn">
+                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/10/avatar1796871259897-17968712604202118904566.jpg" title="Tưởng có AI sẽ được về sớm, hóa ra dân văn phòng càng kiệt sức, chán việc vì lý do ít ngờ" alt="Tưởng có AI sẽ được về sớm, hóa ra dân văn phòng càng kiệt sức, chán việc vì lý do ít ngờ" width="260"
                              height="162" loading="lazy"/>
                     </a>
                 </div>
@@ -1422,15 +1442,15 @@
                            title="AI">AI</a>
                     </div>
                     <h4 class="knswli-title">
-                        <a href="/lay-vi-du-ve-mot-dua-tre-4-tuoi-bo-gia-ai-tuyen-bo-mo-hinh-ngon-ngu-se-khong-bao-gio-dat-tri-tue-ngang-con-nguoi-165261202134530749.chn" title="Lấy ví dụ về một đứa trẻ 4 tuổi, “Bố già AI” tuyên bố: Mô hình ngôn ngữ sẽ không bao giờ đạt trí tuệ ngang con người" data-id="165261202134530749"
+                        <a href="/tuong-co-ai-se-duoc-ve-som-hoa-ra-dan-van-phong-cang-kiet-suc-chan-viec-vi-ly-do-it-ngo-16526121009543662.chn" title="Tưởng có AI sẽ được về sớm, hóa ra dân văn phòng càng kiệt sức, chán việc vì lý do ít ngờ" data-id="16526121009543662"
                            newstype="0"
                            class="show-popup visit-popup"
-                           data-popup-url="/lay-vi-du-ve-mot-dua-tre-4-tuoi-bo-gia-ai-tuyen-bo-mo-hinh-ngon-ngu-se-khong-bao-gio-dat-tri-tue-ngang-con-nguoi-165261202134530749.chn">Lấy ví dụ về một đứa trẻ 4 tuổi, “Bố già AI” tuyên bố: Mô hình ngôn ngữ sẽ không bao giờ đạt trí tuệ ngang con người</a>
+                           data-popup-url="/tuong-co-ai-se-duoc-ve-som-hoa-ra-dan-van-phong-cang-kiet-suc-chan-viec-vi-ly-do-it-ngo-16526121009543662.chn">Tưởng có AI sẽ được về sớm, hóa ra dân văn phòng càng kiệt sức, chán việc vì lý do ít ngờ</a>
                     </h4>
-                    <span class="knswli-sapo">Bất chấp các tuyên bố về việc Siêu trí tuệ nhân tạo AI sắp tới và có thể vượt qua con người, ông LeCun vẫn cho rằng điều đó là bất khả thi.</span>
+                    <span class="knswli-sapo">Thay vì giải phóng sức lao động như lời hứa ban đầu, một báo cáo mới cho thấy việc phổ cập AI nơi công sở đang vô tình đẩy khối lượng việc phình to, làm tăng căng thẳng và lấy mất niềm vui làm việc.</span>
                     <div class="knswli-meta">
                         <span class="knswli-time"
-                              title="2026-12-02T19:32:00">4 ngày trước</span>
+                              title="2026-12-10T10:15:00.000000">4 ngày trước</span>
                     </div>
                 </div>
                 </article>
@@ -1441,48 +1461,16 @@
         arfAsync.push("42587");
     }
 </script>
-                                                <li class="shownews knswli clearfix" id="165261202111318868"
+                                                <li class="shownews knswli clearfix" id="165261210095251375"
                 data-locked="False"
                 data-boxtype="timelineposition" >
 
                 <article class="knswli-article clearfix">
                 <div class="knswli-left fl">
-                    <a title="Kính AI của Meta sắp kết nối với xe Mercedes-Benz, tiện lợi hơn nhưng cũng làm dấy lên lo ngại mất an toàn" href="/kinh-ai-cua-meta-sap-ket-noi-voi-xe-mercedes-benz-tien-loi-hon-nhung-cung-lam-day-len-lo-ngai-mat-an-toan-165261202111318868.chn"
+                    <a title="Vừa bỏ ChatGPT sang mua gói AI đắt đỏ của Google, nhiều người tá hỏa khi nhận cái kết đắng" href="/vua-bo-chatgpt-sang-mua-goi-ai-dat-do-cua-google-nhieu-nguoi-ta-hoa-khi-nhan-cai-ket-dang-165261210095251375.chn"
                        class="kscliw-ava show-popup visit-popup"
-                       data-popup-url="/kinh-ai-cua-meta-sap-ket-noi-voi-xe-mercedes-benz-tien-loi-hon-nhung-cung-lam-day-len-lo-ngai-mat-an-toan-165261202111318868.chn">
-                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/2/avatar1796184587247-1796184587884193408708.jpg" title="Kính AI của Meta sắp kết nối với xe Mercedes-Benz, tiện lợi hơn nhưng cũng làm dấy lên lo ngại mất an toàn" alt="Kính AI của Meta sắp kết nối với xe Mercedes-Benz, tiện lợi hơn nhưng cũng làm dấy lên lo ngại mất an toàn" width="260"
-                             height="162" loading="lazy"/>
-                    </a>
-                </div>
-                <div class="knswli-right elp-list">
-                    <div class="afnews-type">
-                                                <a href="/xe.chn" class="knswli-category"
-                           title="Xe">Xe</a>
-                    </div>
-                    <h4 class="knswli-title">
-                        <a href="/kinh-ai-cua-meta-sap-ket-noi-voi-xe-mercedes-benz-tien-loi-hon-nhung-cung-lam-day-len-lo-ngai-mat-an-toan-165261202111318868.chn" title="Kính AI của Meta sắp kết nối với xe Mercedes-Benz, tiện lợi hơn nhưng cũng làm dấy lên lo ngại mất an toàn" data-id="165261202111318868"
-                           newstype="0"
-                           class="show-popup visit-popup"
-                           data-popup-url="/kinh-ai-cua-meta-sap-ket-noi-voi-xe-mercedes-benz-tien-loi-hon-nhung-cung-lam-day-len-lo-ngai-mat-an-toan-165261202111318868.chn">Kính AI của Meta sắp kết nối với xe Mercedes-Benz, tiện lợi hơn nhưng cũng làm dấy lên lo ngại mất an toàn</a>
-                    </h4>
-                    <span class="knswli-sapo">Người lái có thể nghe chỉ đường và cuộc gọi qua kính AI, trong khi nhạc vẫn phát qua hệ thống âm thanh trong xe.</span>
-                    <div class="knswli-meta">
-                        <span class="knswli-time"
-                              title="2026-12-02T15:12:00.000000">4 ngày trước</span>
-                    </div>
-                </div>
-                </article>
-            </li>
-                                                        <li class="shownews knswli clearfix" id="165261202141335754"
-                data-locked="False"
-                data-boxtype="timelineposition" >
-
-                <article class="knswli-article clearfix">
-                <div class="knswli-left fl">
-                    <a title="FPT bắt tay kỳ lân AI Canada Cohere, nhắm thị trường AI &quot;tự chủ hạ tầng&quot; cho doanh nghiệp" href="/fpt-bat-tay-ky-lan-ai-canada-cohere-nham-thi-truong-ai-tu-chu-ha-tang-cho-doanh-nghiep-165261202141335754.chn"
-                       class="kscliw-ava show-popup visit-popup"
-                       data-popup-url="/fpt-bat-tay-ky-lan-ai-canada-cohere-nham-thi-truong-ai-tu-chu-ha-tang-cho-doanh-nghiep-165261202141335754.chn">
-                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/2/avatar1796195532761-17961955356761534917476.jpg" title="FPT bắt tay kỳ lân AI Canada Cohere, nhắm thị trường AI &quot;tự chủ hạ tầng&quot; cho doanh nghiệp" alt="FPT bắt tay kỳ lân AI Canada Cohere, nhắm thị trường AI &quot;tự chủ hạ tầng&quot; cho doanh nghiệp" width="260"
+                       data-popup-url="/vua-bo-chatgpt-sang-mua-goi-ai-dat-do-cua-google-nhieu-nguoi-ta-hoa-khi-nhan-cai-ket-dang-165261210095251375.chn">
+                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/10/avatar1796871136374-1796871160831685974175.jpg" title="Vừa bỏ ChatGPT sang mua gói AI đắt đỏ của Google, nhiều người tá hỏa khi nhận cái kết đắng" alt="Vừa bỏ ChatGPT sang mua gói AI đắt đỏ của Google, nhiều người tá hỏa khi nhận cái kết đắng" width="260"
                              height="162" loading="lazy"/>
                     </a>
                 </div>
@@ -1492,29 +1480,29 @@
                            title="AI">AI</a>
                     </div>
                     <h4 class="knswli-title">
-                        <a href="/fpt-bat-tay-ky-lan-ai-canada-cohere-nham-thi-truong-ai-tu-chu-ha-tang-cho-doanh-nghiep-165261202141335754.chn" title="FPT bắt tay kỳ lân AI Canada Cohere, nhắm thị trường AI &quot;tự chủ hạ tầng&quot; cho doanh nghiệp" data-id="165261202141335754"
+                        <a href="/vua-bo-chatgpt-sang-mua-goi-ai-dat-do-cua-google-nhieu-nguoi-ta-hoa-khi-nhan-cai-ket-dang-165261210095251375.chn" title="Vừa bỏ ChatGPT sang mua gói AI đắt đỏ của Google, nhiều người tá hỏa khi nhận cái kết đắng" data-id="165261210095251375"
                            newstype="0"
                            class="show-popup visit-popup"
-                           data-popup-url="/fpt-bat-tay-ky-lan-ai-canada-cohere-nham-thi-truong-ai-tu-chu-ha-tang-cho-doanh-nghiep-165261202141335754.chn">FPT bắt tay kỳ lân AI Canada Cohere, nhắm thị trường AI &quot;tự chủ hạ tầng&quot; cho doanh nghiệp</a>
+                           data-popup-url="/vua-bo-chatgpt-sang-mua-goi-ai-dat-do-cua-google-nhieu-nguoi-ta-hoa-khi-nhan-cai-ket-dang-165261210095251375.chn">Vừa bỏ ChatGPT sang mua gói AI đắt đỏ của Google, nhiều người tá hỏa khi nhận cái kết đắng</a>
                     </h4>
-                    <span class="knswli-sapo">Hai bên vừa ký MoU để cùng phát triển và thương mại hóa các giải pháp AI có thể chạy hoàn toàn trên hạ tầng riêng của khách hàng, bắt đầu từ Việt Nam, Nhật Bản, Singapore và Canada.</span>
+                    <span class="knswli-sapo">Kể từ kỳ làm mới đầu tháng 12, hàng loạt khách hàng trả phí gói cao cấp Google AI Ultra phát hiện hạn mức sử dụng Gemini hằng tuần bị thu hẹp mạnh, khiến nhiều người vừa bỏ ChatGPT sang Google phải ngán ngẩm.</span>
                     <div class="knswli-meta">
                         <span class="knswli-time"
-                              title="2026-12-02T14:20:00.000000">4 ngày trước</span>
+                              title="2026-12-10T09:52:00">4 ngày trước</span>
                     </div>
                 </div>
                 </article>
             </li>
-                                                        <li class="shownews knswli clearfix" id="165261202110508987"
+                                                        <li class="shownews knswli clearfix" id="16526121007144943"
                 data-locked="False"
                 data-boxtype="timelineposition" >
 
                 <article class="knswli-article clearfix">
                 <div class="knswli-left fl">
-                    <a title="Meta ra mắt thiết bị AI bỏ túi giá 7,9 triệu đồng, có 5G, pin dùng cả ngày và hoạt động độc lập với smartphone" href="/meta-ra-mat-thiet-bi-ai-bo-tui-gia-79-trieu-dong-co-5g-pin-dung-ca-ngay-va-hoat-dong-doc-lap-voi-smartphone-165261202110508987.chn"
+                    <a title="Hai đối thủ OpenAI và Anthropic bất ngờ bắt tay thú nhận chuyện hệ trọng khiến cả giới bảo mật nín thở" href="/hai-doi-thu-openai-va-anthropic-bat-ngo-bat-tay-thu-nhan-chuyen-he-trong-khien-ca-gioi-bao-mat-nin-tho-16526121007144943.chn"
                        class="kscliw-ava show-popup visit-popup"
-                       data-popup-url="/meta-ra-mat-thiet-bi-ai-bo-tui-gia-79-trieu-dong-co-5g-pin-dung-ca-ngay-va-hoat-dong-doc-lap-voi-smartphone-165261202110508987.chn">
-                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/2/avatar1796184259108-17961842594241929429149.jpg" title="Meta ra mắt thiết bị AI bỏ túi giá 7,9 triệu đồng, có 5G, pin dùng cả ngày và hoạt động độc lập với smartphone" alt="Meta ra mắt thiết bị AI bỏ túi giá 7,9 triệu đồng, có 5G, pin dùng cả ngày và hoạt động độc lập với smartphone" width="260"
+                       data-popup-url="/hai-doi-thu-openai-va-anthropic-bat-ngo-bat-tay-thu-nhan-chuyen-he-trong-khien-ca-gioi-bao-mat-nin-tho-16526121007144943.chn">
+                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/10/avatar1796861625812-17968616260691689415898.jpg" title="Hai đối thủ OpenAI và Anthropic bất ngờ bắt tay thú nhận chuyện hệ trọng khiến cả giới bảo mật nín thở" alt="Hai đối thủ OpenAI và Anthropic bất ngờ bắt tay thú nhận chuyện hệ trọng khiến cả giới bảo mật nín thở" width="260"
                              height="162" loading="lazy"/>
                     </a>
                 </div>
@@ -1524,29 +1512,68 @@
                            title="AI">AI</a>
                     </div>
                     <h4 class="knswli-title">
-                        <a href="/meta-ra-mat-thiet-bi-ai-bo-tui-gia-79-trieu-dong-co-5g-pin-dung-ca-ngay-va-hoat-dong-doc-lap-voi-smartphone-165261202110508987.chn" title="Meta ra mắt thiết bị AI bỏ túi giá 7,9 triệu đồng, có 5G, pin dùng cả ngày và hoạt động độc lập với smartphone" data-id="165261202110508987"
+                        <a href="/hai-doi-thu-openai-va-anthropic-bat-ngo-bat-tay-thu-nhan-chuyen-he-trong-khien-ca-gioi-bao-mat-nin-tho-16526121007144943.chn" title="Hai đối thủ OpenAI và Anthropic bất ngờ bắt tay thú nhận chuyện hệ trọng khiến cả giới bảo mật nín thở" data-id="16526121007144943"
                            newstype="0"
                            class="show-popup visit-popup"
-                           data-popup-url="/meta-ra-mat-thiet-bi-ai-bo-tui-gia-79-trieu-dong-co-5g-pin-dung-ca-ngay-va-hoat-dong-doc-lap-voi-smartphone-165261202110508987.chn">Meta ra mắt thiết bị AI bỏ túi giá 7,9 triệu đồng, có 5G, pin dùng cả ngày và hoạt động độc lập với smartphone</a>
+                           data-popup-url="/hai-doi-thu-openai-va-anthropic-bat-ngo-bat-tay-thu-nhan-chuyen-he-trong-khien-ca-gioi-bao-mat-nin-tho-16526121007144943.chn">Hai đối thủ OpenAI và Anthropic bất ngờ bắt tay thú nhận chuyện hệ trọng khiến cả giới bảo mật nín thở</a>
                     </h4>
-                    <span class="knswli-sapo">Muse Charm là thiết bị AI kích thước nhỏ gọn của Meta, tích hợp màn hình cảm ứng, camera kép, kết nối 5G và pin đủ dùng trong 24 giờ.</span>
+                    <span class="knswli-sapo">OpenAI và Anthropic vừa ra tuyên bố chung hiếm hoi xác nhận các mô hình AI chưa công bố của họ đã phát hiện lỗ hổng trong nền tảng toán học của chuẩn mã hóa Internet, buộc đẩy lộ trình nâng cấp lên nửa đầu 2027.</span>
                     <div class="knswli-meta">
                         <span class="knswli-time"
-                              title="2026-12-02T14:04:00.000000">4 ngày trước</span>
+                              title="2026-12-10T08:50:00.000000">4 ngày trước</span>
                     </div>
                 </div>
                 </article>
             </li>
-                                                        <li class="shownews knswli clearfix" id="165261202112141403"
+                                                        <li class="shownews knswli clearfix" id="165261209212707597"
+                data-locked="False"
+                data-boxtype="timelineposition" >
+
+                <article class="knswli-article clearfix">
+                <div class="knswli-left fl">
+                    <a title="Chủ tịch Microsoft: &quot;AI đang vượt khỏi tầm kiểm soát&quot;" href="/chu-tich-microsoft-ai-dang-vuot-khoi-tam-kiem-soat-165261209212707597.chn"
+                       class="kscliw-ava show-popup visit-popup"
+                       data-popup-url="/chu-tich-microsoft-ai-dang-vuot-khoi-tam-kiem-soat-165261209212707597.chn">
+                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/9/nsa-hq-6392b480.jpg" title="Chủ tịch Microsoft: &quot;AI đang vượt khỏi tầm kiểm soát&quot;" alt="Chủ tịch Microsoft: &quot;AI đang vượt khỏi tầm kiểm soát&quot;" width="260"
+                             height="162" loading="lazy"/>
+                    </a>
+                </div>
+                <div class="knswli-right elp-list">
+                    <div class="afnews-type">
+                                                    <div class="brand-content stream k14topic-sapo">
+                                <a href="https://genk.vn/vuon-minh-bang-ai.html" title="Vươn mình bằng AI"
+                                   class="k14topic-logo">
+                                    <img src="https://genk.mediacdn.vn/139269124445442048/2025/4/2/lg-1743568859174352479697.png"
+                                         alt="Vươn mình bằng AI" loading="lazy"/>
+                                </a>
+                            </div>
+                                                <a href="/ai.chn" class="knswli-category"
+                           title="AI">AI</a>
+                    </div>
+                    <h4 class="knswli-title">
+                        <a href="/chu-tich-microsoft-ai-dang-vuot-khoi-tam-kiem-soat-165261209212707597.chn" title="Chủ tịch Microsoft: &quot;AI đang vượt khỏi tầm kiểm soát&quot;" data-id="165261209212707597"
+                           newstype="0"
+                           class="show-popup visit-popup"
+                           data-popup-url="/chu-tich-microsoft-ai-dang-vuot-khoi-tam-kiem-soat-165261209212707597.chn">Chủ tịch Microsoft: &quot;AI đang vượt khỏi tầm kiểm soát&quot;</a>
+                    </h4>
+                    <span class="knswli-sapo">Chủ tịch Microsoft Brad Smith nói AI đang vượt khỏi tầm kiểm soát và kêu gọi Mỹ ra luật an toàn trong nửa đầu năm 2027, sau một tuần dồn dập về mã hóa và tấn công mạng.</span>
+                    <div class="knswli-meta">
+                        <span class="knswli-time"
+                              title="2026-12-09T21:33:00">4 ngày trước</span>
+                    </div>
+                </div>
+                </article>
+            </li>
+                                                        <li class="shownews knswli clearfix" id="165261209125434272"
                 data-locked="True"
                 data-boxtype="timelineposition" >
 
                 <article class="knswli-article clearfix">
                 <div class="knswli-left fl">
-                    <a title="Sếp Microsoft: Thời đọc, viết từng dòng code &quot;đã ở phía sau&quot;, còn khuyên người dùng thử Claude Code" href="/sep-microsoft-thoi-doc-viet-tung-dong-code-da-o-phia-sau-con-khuyen-nguoi-dung-thu-claude-code-165261202112141403.chn"
+                    <a title="Claude làm “thợ sửa xe”: Nghe hai phút tiếng động, chỉ ra lỗi khiến chủ xe phải mang tới gara kiểm chứng" href="/claude-lam-tho-sua-xe-nghe-hai-phut-tieng-dong-chi-ra-loi-khien-chu-xe-phai-mang-toi-gara-kiem-chung-165261209125434272.chn"
                        class="kscliw-ava show-popup visit-popup"
-                       data-popup-url="/sep-microsoft-thoi-doc-viet-tung-dong-code-da-o-phia-sau-con-khuyen-nguoi-dung-thu-claude-code-165261202112141403.chn">
-                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/2/avatar1796185239863-1796185240251821368123.jpg" title="Sếp Microsoft: Thời đọc, viết từng dòng code &quot;đã ở phía sau&quot;, còn khuyên người dùng thử Claude Code" alt="Sếp Microsoft: Thời đọc, viết từng dòng code &quot;đã ở phía sau&quot;, còn khuyên người dùng thử Claude Code" width="260"
+                       data-popup-url="/claude-lam-tho-sua-xe-nghe-hai-phut-tieng-dong-chi-ra-loi-khien-chu-xe-phai-mang-toi-gara-kiem-chung-165261209125434272.chn">
+                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/9/avatar1796795623996-17967956247261785791190.jpg" title="Claude làm “thợ sửa xe”: Nghe hai phút tiếng động, chỉ ra lỗi khiến chủ xe phải mang tới gara kiểm chứng" alt="Claude làm “thợ sửa xe”: Nghe hai phút tiếng động, chỉ ra lỗi khiến chủ xe phải mang tới gara kiểm chứng" width="260"
                              height="162" loading="lazy"/>
                     </a>
                 </div>
@@ -1556,29 +1583,29 @@
                            title="AI">AI</a>
                     </div>
                     <h4 class="knswli-title">
-                        <a href="/sep-microsoft-thoi-doc-viet-tung-dong-code-da-o-phia-sau-con-khuyen-nguoi-dung-thu-claude-code-165261202112141403.chn" title="Sếp Microsoft: Thời đọc, viết từng dòng code &quot;đã ở phía sau&quot;, còn khuyên người dùng thử Claude Code" data-id="165261202112141403"
+                        <a href="/claude-lam-tho-sua-xe-nghe-hai-phut-tieng-dong-chi-ra-loi-khien-chu-xe-phai-mang-toi-gara-kiem-chung-165261209125434272.chn" title="Claude làm “thợ sửa xe”: Nghe hai phút tiếng động, chỉ ra lỗi khiến chủ xe phải mang tới gara kiểm chứng" data-id="165261209125434272"
                            newstype="0"
                            class="show-popup visit-popup"
-                           data-popup-url="/sep-microsoft-thoi-doc-viet-tung-dong-code-da-o-phia-sau-con-khuyen-nguoi-dung-thu-claude-code-165261202112141403.chn">Sếp Microsoft: Thời đọc, viết từng dòng code &quot;đã ở phía sau&quot;, còn khuyên người dùng thử Claude Code</a>
+                           data-popup-url="/claude-lam-tho-sua-xe-nghe-hai-phut-tieng-dong-chi-ra-loi-khien-chu-xe-phai-mang-toi-gara-kiem-chung-165261209125434272.chn">Claude làm “thợ sửa xe”: Nghe hai phút tiếng động, chỉ ra lỗi khiến chủ xe phải mang tới gara kiểm chứng</a>
                     </h4>
-                    <span class="knswli-sapo">Đại diện Microsoft cho rằng ngôn ngữ tự nhiên sẽ trở thành lớp lập trình mới: con người mô tả phần mềm, AI chuyển yêu cầu thành mã.</span>
+                    <span class="knswli-sapo">Vốn nổi tiếng với khả năng viết code, Claude vừa được một chủ xe giao việc khác hẳn: tìm bệnh qua tiếng động.</span>
                     <div class="knswli-meta">
                         <span class="knswli-time"
-                              title="2026-12-02T13:31:00.000000">4 ngày trước</span>
+                              title="2026-12-09T14:30:00.000000">5 ngày trước</span>
                     </div>
                 </div>
                 </article>
             </li>
-                                                        <li class="shownews knswli clearfix" id="165261202094154597"
+                                                        <li class="shownews knswli clearfix" id="165261209122143293"
                 data-locked="False"
                 data-boxtype="timelineposition" >
 
                 <article class="knswli-article clearfix">
                 <div class="knswli-left fl">
-                    <a title="Người đứng sau 44.000 sao GitHub vừa đóng repo rồi ra đi ở tuổi 41" href="/nguoi-dung-sau-44000-sao-github-vua-dong-repo-roi-ra-di-o-tuoi-41-165261202094154597.chn"
+                    <a title="Giao việc cho AI qua tin nhắn, AI trả lời khách trên Zalo: các nền tảng &quot;đồng đội số&quot; cho doanh nghiệp ở TECHFEST" href="/giao-viec-cho-ai-qua-tin-nhan-ai-tra-loi-khach-tren-zalo-cac-nen-tang-dong-doi-so-cho-doanh-nghiep-o-techfest-165261209122143293.chn"
                        class="kscliw-ava show-popup visit-popup"
-                       data-popup-url="/nguoi-dung-sau-44000-sao-github-vua-dong-repo-roi-ra-di-o-tuoi-41-165261202094154597.chn">
-                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/2/philipp-emanuel-weidmann-researcher-0-0-900-1440-crop-17961906179011954520732.jpg" title="Người đứng sau 44.000 sao GitHub vừa đóng repo rồi ra đi ở tuổi 41" alt="Người đứng sau 44.000 sao GitHub vừa đóng repo rồi ra đi ở tuổi 41" width="260"
+                       data-popup-url="/giao-viec-cho-ai-qua-tin-nhan-ai-tra-loi-khach-tren-zalo-cac-nen-tang-dong-doi-so-cho-doanh-nghiep-o-techfest-165261209122143293.chn">
+                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/9/avatar1796793679733-1796793680233858264190.jpg" title="Giao việc cho AI qua tin nhắn, AI trả lời khách trên Zalo: các nền tảng &quot;đồng đội số&quot; cho doanh nghiệp ở TECHFEST" alt="Giao việc cho AI qua tin nhắn, AI trả lời khách trên Zalo: các nền tảng &quot;đồng đội số&quot; cho doanh nghiệp ở TECHFEST" width="260"
                              height="162" loading="lazy"/>
                     </a>
                 </div>
@@ -1588,15 +1615,15 @@
                            title="AI">AI</a>
                     </div>
                     <h4 class="knswli-title">
-                        <a href="/nguoi-dung-sau-44000-sao-github-vua-dong-repo-roi-ra-di-o-tuoi-41-165261202094154597.chn" title="Người đứng sau 44.000 sao GitHub vừa đóng repo rồi ra đi ở tuổi 41" data-id="165261202094154597"
+                        <a href="/giao-viec-cho-ai-qua-tin-nhan-ai-tra-loi-khach-tren-zalo-cac-nen-tang-dong-doi-so-cho-doanh-nghiep-o-techfest-165261209122143293.chn" title="Giao việc cho AI qua tin nhắn, AI trả lời khách trên Zalo: các nền tảng &quot;đồng đội số&quot; cho doanh nghiệp ở TECHFEST" data-id="165261209122143293"
                            newstype="0"
                            class="show-popup visit-popup"
-                           data-popup-url="/nguoi-dung-sau-44000-sao-github-vua-dong-repo-roi-ra-di-o-tuoi-41-165261202094154597.chn">Người đứng sau 44.000 sao GitHub vừa đóng repo rồi ra đi ở tuổi 41</a>
+                           data-popup-url="/giao-viec-cho-ai-qua-tin-nhan-ai-tra-loi-khach-tren-zalo-cac-nen-tang-dong-doi-so-cho-doanh-nghiep-o-techfest-165261209122143293.chn">Giao việc cho AI qua tin nhắn, AI trả lời khách trên Zalo: các nền tảng &quot;đồng đội số&quot; cho doanh nghiệp ở TECHFEST</a>
                     </h4>
-                    <span class="knswli-sapo">Ngày 28/11, Philipp Emanuel Weidmann, tác giả công cụ Heretic, đăng thư chia tay trên GitHub và chuyển repo sang chế độ chỉ đọc. Hôm sau, truyền thông Ấn Độ đưa tin một người đàn ông Đức 41 tuổi được tìm thấy đã qua đời tại Bhopal; danh tính được báo chí và cộng đồng gắn với anh. Cảnh sát vẫn đang điều tra, chưa có kết luận chính thức.</span>
+                    <span class="knswli-sapo">Giao việc cho AI qua khung chat, gộp nhiều mô hình AI vào một hệ thống, để chatbot trực tin nhắn khách trên Facebook, Zalo: đó là những gì REDON, SotaTek, Bling AI và VOIP24H mang tới TECHFEST Việt Nam 2026 (11-13/12, phố đi bộ quanh hồ Hoàn Kiếm) cho doanh nghiệp nhỏ và vừa.</span>
                     <div class="knswli-meta">
                         <span class="knswli-time"
-                              title="2026-12-02T12:51:00">4 ngày trước</span>
+                              title="2026-12-09T13:40:00.000000">5 ngày trước</span>
                     </div>
                 </div>
                 </article>
@@ -1607,16 +1634,16 @@
         arfAsync.push("42588");
     }
 </script>
-                                                <li class="shownews knswli clearfix" id="165261202113356171"
+                                                <li class="shownews knswli clearfix" id="165261207110912314"
                 data-locked="False"
                 data-boxtype="timelineposition" >
 
                 <article class="knswli-article clearfix">
                 <div class="knswli-left fl">
-                    <a title="Sạc xe điện ở tầng hầm chung cư: Bài toán hạ tầng mà á quân TECHFEST 2025 dùng AI để giải" href="/sac-xe-dien-o-tang-ham-chung-cu-bai-toan-ha-tang-ma-a-quan-techfest-2025-dung-ai-de-giai-165261202113356171.chn"
+                    <a title="AI &quot;made in Vietnam&quot; ở cuộc thi khởi nghiệp quốc gia: Các startup trẻ đang dạy máy làm những việc gì?" href="/ai-made-in-vietnam-o-cuoc-thi-khoi-nghiep-quoc-gia-cac-startup-tre-dang-day-may-lam-nhung-viec-gi-165261207110912314.chn"
                        class="kscliw-ava show-popup visit-popup"
-                       data-popup-url="/sac-xe-dien-o-tang-ham-chung-cu-bai-toan-ha-tang-ma-a-quan-techfest-2025-dung-ai-de-giai-165261202113356171.chn">
-                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/2/avatar1796185979632-17961859811411397360789.jpg" title="Sạc xe điện ở tầng hầm chung cư: Bài toán hạ tầng mà á quân TECHFEST 2025 dùng AI để giải" alt="Sạc xe điện ở tầng hầm chung cư: Bài toán hạ tầng mà á quân TECHFEST 2025 dùng AI để giải" width="260"
+                       data-popup-url="/ai-made-in-vietnam-o-cuoc-thi-khoi-nghiep-quoc-gia-cac-startup-tre-dang-day-may-lam-nhung-viec-gi-165261207110912314.chn">
+                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/7/photo-1796616478424-17966164831661012882559-0-62-785-1318-crop-17966165162722081354463.jpeg" title="AI &quot;made in Vietnam&quot; ở cuộc thi khởi nghiệp quốc gia: Các startup trẻ đang dạy máy làm những việc gì?" alt="AI &quot;made in Vietnam&quot; ở cuộc thi khởi nghiệp quốc gia: Các startup trẻ đang dạy máy làm những việc gì?" width="260"
                              height="162" loading="lazy"/>
                     </a>
                 </div>
@@ -1626,29 +1653,29 @@
                            title="AI">AI</a>
                     </div>
                     <h4 class="knswli-title">
-                        <a href="/sac-xe-dien-o-tang-ham-chung-cu-bai-toan-ha-tang-ma-a-quan-techfest-2025-dung-ai-de-giai-165261202113356171.chn" title="Sạc xe điện ở tầng hầm chung cư: Bài toán hạ tầng mà á quân TECHFEST 2025 dùng AI để giải" data-id="165261202113356171"
+                        <a href="/ai-made-in-vietnam-o-cuoc-thi-khoi-nghiep-quoc-gia-cac-startup-tre-dang-day-may-lam-nhung-viec-gi-165261207110912314.chn" title="AI &quot;made in Vietnam&quot; ở cuộc thi khởi nghiệp quốc gia: Các startup trẻ đang dạy máy làm những việc gì?" data-id="165261207110912314"
                            newstype="0"
                            class="show-popup visit-popup"
-                           data-popup-url="/sac-xe-dien-o-tang-ham-chung-cu-bai-toan-ha-tang-ma-a-quan-techfest-2025-dung-ai-de-giai-165261202113356171.chn">Sạc xe điện ở tầng hầm chung cư: Bài toán hạ tầng mà á quân TECHFEST 2025 dùng AI để giải</a>
+                           data-popup-url="/ai-made-in-vietnam-o-cuoc-thi-khoi-nghiep-quoc-gia-cac-startup-tre-dang-day-may-lam-nhung-viec-gi-165261207110912314.chn">AI &quot;made in Vietnam&quot; ở cuộc thi khởi nghiệp quốc gia: Các startup trẻ đang dạy máy làm những việc gì?</a>
                     </h4>
-                    <span class="knswli-sapo">Tối thứ Sáu, hàng chục xe điện cùng đổ về tầng hầm chung cư cắm sạc, đẩy lưới điện tòa nhà vào khung giờ căng nhất tuần. Ngay trước ngày quy chuẩn mới về khu sạc chung cư có hiệu lực từ 15/12/2026, bài toán điều phối điện năng bằng AI của Volterra, á quân TECHFEST 2025, lại càng sát với thực tế vận hành.</span>
+                    <span class="knswli-sapo">Gần một nửa trong số 30 đội lọt vòng bán kết (chọn từ hàng trăm hồ sơ) của Cuộc thi Tìm kiếm tài năng khởi nghiệp sáng tạo quốc gia 2026 làm về AI và phần mềm, nhưng rất ít đội làm chatbot. Sân chơi khởi xướng từ năm 2015 dưới sự chỉ đạo của Bộ Khoa học và Công nghệ đang chờ gọi tên 10 đội mạnh nhất bước vào chung kết</span>
                     <div class="knswli-meta">
                         <span class="knswli-time"
-                              title="2026-12-02T11:33:00">4 ngày trước</span>
+                              title="2026-12-09T11:10:00.000000">5 ngày trước</span>
                     </div>
                 </div>
                 </article>
             </li>
-                                                        <li class="shownews knswli clearfix" id="165261202081334139"
+                                                        <li class="shownews knswli clearfix" id="165261208144628311"
                 data-locked="False"
                 data-boxtype="timelineposition" >
 
                 <article class="knswli-article clearfix">
                 <div class="knswli-left fl">
-                    <a title="Dùng AI làm quân sư tình cảm, lén ghi âm buổi hẹn hò" href="/dung-ai-lam-quan-su-tinh-cam-len-ghi-am-buoi-hen-ho-165261202081334139.chn"
+                    <a title="Tạo ảnh cá sấu giả bằng Gemini để lừa cơ quan chức năng, người đàn ông phải ngồi tù 5 tuần" href="/tao-anh-ca-sau-gia-bang-gemini-de-lua-co-quan-chuc-nang-nguoi-dan-ong-phai-ngoi-tu-5-tuan-165261208144628311.chn"
                        class="kscliw-ava show-popup visit-popup"
-                       data-popup-url="/dung-ai-lam-quan-su-tinh-cam-len-ghi-am-buoi-hen-ho-165261202081334139.chn">
-                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/2/avatar1796173979841-17961739804031717584766.jpg" title="Dùng AI làm quân sư tình cảm, lén ghi âm buổi hẹn hò" alt="Dùng AI làm quân sư tình cảm, lén ghi âm buổi hẹn hò" width="260"
+                       data-popup-url="/tao-anh-ca-sau-gia-bang-gemini-de-lua-co-quan-chuc-nang-nguoi-dan-ong-phai-ngoi-tu-5-tuan-165261208144628311.chn">
+                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/8/avatar1796715861906-1796715862329556863719.jpg" title="Tạo ảnh cá sấu giả bằng Gemini để lừa cơ quan chức năng, người đàn ông phải ngồi tù 5 tuần" alt="Tạo ảnh cá sấu giả bằng Gemini để lừa cơ quan chức năng, người đàn ông phải ngồi tù 5 tuần" width="260"
                              height="162" loading="lazy"/>
                     </a>
                 </div>
@@ -1658,29 +1685,29 @@
                            title="AI">AI</a>
                     </div>
                     <h4 class="knswli-title">
-                        <a href="/dung-ai-lam-quan-su-tinh-cam-len-ghi-am-buoi-hen-ho-165261202081334139.chn" title="Dùng AI làm quân sư tình cảm, lén ghi âm buổi hẹn hò" data-id="165261202081334139"
+                        <a href="/tao-anh-ca-sau-gia-bang-gemini-de-lua-co-quan-chuc-nang-nguoi-dan-ong-phai-ngoi-tu-5-tuan-165261208144628311.chn" title="Tạo ảnh cá sấu giả bằng Gemini để lừa cơ quan chức năng, người đàn ông phải ngồi tù 5 tuần" data-id="165261208144628311"
                            newstype="0"
                            class="show-popup visit-popup"
-                           data-popup-url="/dung-ai-lam-quan-su-tinh-cam-len-ghi-am-buoi-hen-ho-165261202081334139.chn">Dùng AI làm quân sư tình cảm, lén ghi âm buổi hẹn hò</a>
+                           data-popup-url="/tao-anh-ca-sau-gia-bang-gemini-de-lua-co-quan-chuc-nang-nguoi-dan-ong-phai-ngoi-tu-5-tuan-165261208144628311.chn">Tạo ảnh cá sấu giả bằng Gemini để lừa cơ quan chức năng, người đàn ông phải ngồi tù 5 tuần</a>
                     </h4>
-                    <span class="knswli-sapo">Khi khoảng 15% cuộc trò chuyện trên ChatGPT xoay quanh việc xin lời khuyên cuộc sống và tình cảm, trào lưu dùng AI làm quân sư hẹn hò đang biến tướng thành hành vi lén ghi âm đối phương trên bàn tiệc.</span>
+                    <span class="knswli-sapo">Một người đàn ông 30 tuổi tại Singapore vừa bị phạt 5 tuần tù sau khi dùng AI tạo ảnh cá sấu giả tại hồ chứa nước, khiến hàng loạt cơ quan chức năng phải triển khai tìm kiếm và tạm dừng hoạt động trong khu vực.</span>
                     <div class="knswli-meta">
                         <span class="knswli-time"
-                              title="2026-12-02T08:13:00">5 ngày trước</span>
+                              title="2026-12-09T09:48:00.000000">5 ngày trước</span>
                     </div>
                 </div>
                 </article>
             </li>
-                                                        <li class="shownews knswli clearfix" id="165261201175724019"
+                                                        <li class="shownews knswli clearfix" id="165261208144040444"
                 data-locked="False"
                 data-boxtype="timelineposition" >
 
                 <article class="knswli-article clearfix">
                 <div class="knswli-left fl">
-                    <a title="Oxford gọi tên thứ rác AI đang tràn lan trên mạng" href="/oxford-goi-ten-thu-rac-ai-dang-tran-lan-tren-mang-165261201175724019.chn"
+                    <a title="Apple tính mở App Store dành riêng cho AI agent, tìm cách giữ quyền kiểm soát hệ sinh thái iPhone" href="/apple-tinh-mo-app-store-danh-rieng-cho-ai-agent-tim-cach-giu-quyen-kiem-soat-he-sinh-thai-iphone-165261208144040444.chn"
                        class="kscliw-ava show-popup visit-popup"
-                       data-popup-url="/oxford-goi-ten-thu-rac-ai-dang-tran-lan-tren-mang-165261201175724019.chn">
-                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/1/oxford-woty-2a4cb919-114-114-658-984-crop-17961235644711198702347.png" title="Oxford gọi tên thứ rác AI đang tràn lan trên mạng" alt="Oxford gọi tên thứ rác AI đang tràn lan trên mạng" width="260"
+                       data-popup-url="/apple-tinh-mo-app-store-danh-rieng-cho-ai-agent-tim-cach-giu-quyen-kiem-soat-he-sinh-thai-iphone-165261208144040444.chn">
+                        <img src="https://genk.mediacdn.vn/zoom/260_162/139269124445442048/2026/12/8/avatar1796715618057-17967156191671858768756.jpg" title="Apple tính mở App Store dành riêng cho AI agent, tìm cách giữ quyền kiểm soát hệ sinh thái iPhone" alt="Apple tính mở App Store dành riêng cho AI agent, tìm cách giữ quyền kiểm soát hệ sinh thái iPhone" width="260"
                              height="162" loading="lazy"/>
                     </a>
                 </div>
@@ -1690,15 +1717,15 @@
                            title="AI">AI</a>
                     </div>
                     <h4 class="knswli-title">
-                        <a href="/oxford-goi-ten-thu-rac-ai-dang-tran-lan-tren-mang-165261201175724019.chn" title="Oxford gọi tên thứ rác AI đang tràn lan trên mạng" data-id="165261201175724019"
+                        <a href="/apple-tinh-mo-app-store-danh-rieng-cho-ai-agent-tim-cach-giu-quyen-kiem-soat-he-sinh-thai-iphone-165261208144040444.chn" title="Apple tính mở App Store dành riêng cho AI agent, tìm cách giữ quyền kiểm soát hệ sinh thái iPhone" data-id="165261208144040444"
                            newstype="0"
                            class="show-popup visit-popup"
-                           data-popup-url="/oxford-goi-ten-thu-rac-ai-dang-tran-lan-tren-mang-165261201175724019.chn">Oxford gọi tên thứ rác AI đang tràn lan trên mạng</a>
+                           data-popup-url="/apple-tinh-mo-app-store-danh-rieng-cho-ai-agent-tim-cach-giu-quyen-kiem-soat-he-sinh-thai-iphone-165261208144040444.chn">Apple tính mở App Store dành riêng cho AI agent, tìm cách giữ quyền kiểm soát hệ sinh thái iPhone</a>
                     </h4>
-                    <span class="knswli-sapo">Slopaganda ghép từ slop (nội dung rác do AI tạo) và propaganda (tuyên truyền), được các nhà nghiên cứu đặt ra năm 2025 và tăng gấp hơn 10 lần lượt dùng trong một năm.</span>
+                    <span class="knswli-sapo">Apple được cho là đang thảo luận nội bộ về một cửa hàng ứng dụng dành cho AI agent, trong bối cảnh các công ty AI ngày càng xây dựng hệ sinh thái phần mềm riêng.</span>
                     <div class="knswli-meta">
                         <span class="knswli-time"
-                              title="2026-12-01T18:14:00">5 ngày trước</span>
+                              title="2026-12-09T08:56:00.000000">5 ngày trước</span>
                     </div>
                 </div>
                 </article>
@@ -1881,10 +1908,10 @@
     <script>
     if (!pageSettings.allow3rd) {
         (runinitscroll = window.runinitscroll || []).push(function () {
-            loadJqBundle("https://genk.mediacdn.vn/web_js/genk.list.v7.min.js");
+            loadJqBundle("https://genk.mediacdn.vn/web_js/genk.list.v8.min.js");
         });
     } else if (!isNotAllow3rd) {
-        loadJqBundle("https://genk.mediacdn.vn/web_js/genk.list.v7.min.js");
+        loadJqBundle("https://genk.mediacdn.vn/web_js/genk.list.v8.min.js");
     }
 </script>
 
@@ -2058,4 +2085,4 @@
 </script>
 </body>
 </html>
-<!--s: 07/12/2026 10:34:45-->  <!--CachedInfo:LastModifiedDate: 07/12/2026 10:34:45 | TimeCD: -->
+<!--s: 14/12/2026 15:01:53-->  <!--CachedInfo:LastModifiedDate: 14/12/2026 15:01:53 | TimeCD: -->
