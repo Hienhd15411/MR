@@ -1,33 +1,32 @@
 # Market Watch — Database preview
 
-- Generated: **2026-12-14 10:30 UTC**
-- Kept: **170** (Market Pulse: 131 · Players Movement: 39)
+- Generated: **2026-12-21 01:50 UTC**
+- Kept: **205** (Market Pulse: 158 · Players Movement: 47)
 - Flagged HUMAN_REVIEW: **5**
 
 ## Summary by signal level
 
 | Level | Count |
 |---|---:|
-| 4 - Strategic shift | 24 |
-| 3 - Market signal | 143 |
-| 2 - Minor signal | 3 |
+| 4 - Strategic shift | 36 |
+| 3 - Market signal | 169 |
 
 ## Top 10 by signal score
 
-1. `[4.14]` **Doanh nghiệp cần bỏ tâm lý 'sợ mất quyền' để đón sóng M&amp;A** · Trong nước
-2. `[4.02]` **AI đặt ra bài toán mới trong bảo vệ bản quyền tác giả** · Trong nước
+1. `[4.02]` **Viettel ra AI hiểu tiếng Việt, thắng DeepSeek trong bài thi luật** · Trong nước
+2. `[4.02]` **FPT chọn Barcelona để mở cánh cửa mới ở Nam Âu** · Trong nước
 3. `[4.0]` **👉XÁC THỰC NGAY** · Grab
 4. `[4.0]` **GrabFood | Tính năng Tùy chỉnh số lượng món phụ** · Grab
 5. `[4.0]` **Grab | Dịch vụ Ủy nhiệm lập hóa đơn** · Grab
-6. `[4.0]` **Hướng dẫn sử dụng và liên kết QR thông minh với MoMo trên ứng dụng HCMC Metro** · MoMo
-7. `[3.84]` **Can China and the US make progress on AI guard rails at the G20 in Miami?** · Trung quốc
-8. `[3.84]` **China’s Hygon to unveil new GPU that rivals ‘international mainstream’ products** · Trung quốc
-9. `[3.54]` **Ba startup 'kỳ lân' trên 1 tỷ USD của Việt Nam** · Trong nước
-10. `[3.52]` **Rủ bạn chốt đơn qua Hoàn Tiền Mua sắm, đua top săn iPhone Duo!** · MoMo
+6. `[3.96]` **Apple Intelligence chính thức mở cửa tại Trung Quốc nhờ bắt tay Alibaba, nhưng người dùng bị cắt bớt tính năng mới** · Trung quốc
+7. `[3.84]` **Hygon bets on new GPU, software compatibility to power China’s 10-trillion-parameter AI push** · Trung quốc
+8. `[3.84]` **Hygon rolls out new AI chip and supernode design as US curbs push China to replace Nvidia** · Trung quốc
+9. `[3.84]` **Can China and the US make progress on AI guard rails at the G20 in Miami?** · Trung quốc
+10. `[3.84]` **Trung Quốc ra mắt chip AI mới, thúc đẩy nỗ lực thay thế Nvidia** · Trung quốc
 
-## Players Movement (39)
+## Players Movement (47)
 
-### Grab (17)
+### Grab (16)
 
 - **[👉XÁC THỰC NGAY](https://merchant.grab.com/vn-vn/blog/xacthucdientu)**
   - signal: `4.0` (4 - Strategic shift) · R1/R2: `4.0`/`4.0` · source: `grab_merchant_vn` · published: 2027-01-01
@@ -41,13 +40,13 @@
   - signal: `4.0` (4 - Strategic shift) · R1/R2: `4.0`/`4.0` · source: `grab_merchant_vn` · published: —
   - Quý Đối tác thân mến, Nhằm đồng hành và hỗ trợ Quý Đối tác có thêm cơ hội gia tăng doanh thu trong bối cảnh chính sách thuế có nhiều thay đổi, Grab triển khai dịch vụ Ủy nhiệm lập hóa đơn . 📆 Thời gian triển khai : Từ tháng 7/2026 (triển khai lần lượt theo từng nhóm Đối tác). 📌 Đối tượng triển khai:
 
+- **[👉 QUAN TÂM SỰ KIỆN](https://merchant.grab.com/vn-vn/blog/livestream-q4-2026)**
+  - signal: `3.4` (3 - Market signal) · R1/R2: `3.0`/`4.0` · source: `grab_merchant_vn` · published: —
+  - 🎄🧧 Mùa lễ hội cuối năm đã “gõ cửa”! ✨✨ Đây là “cơ hội vàng” để các cửa hàng bứt phá doanh thu, khép lại năm 2026 thật rực rỡ! Với mong muốn đồng hành và tiếp lửa cho các Đối tác trên chặng đường về đích, Grab phát sóng Livestream: Cùng Grab Tăng Tốc - Về Đích Rước Lộc 🎉 💚 Bật mí bí kíp “thực chiến” 
+
 - **[GrabMart | Cơ hội bùng nổ doanh số mùa lễ hội cuối năm](https://merchant.grab.com/vn-vn/blog/grabmart-uu-dai-mua-le-hoi-cuoi-nam)**
   - signal: `3.4` (3 - Market signal) · R1/R2: `3.0`/`4.0` · source: `grab_merchant_vn` · published: —
   - Dịp Năm mới & mùa lễ hội cuối năm là thời điểm nhu cầu mua sắm tăng vọt, mở ra cơ hội vàng để Đối tác Thương nhân bứt phá doanh thu qua các ưu đãi gian hàng. Tham khảo thêm tại đây Tham khảo thêm về tính năng tại đây Nếu Đối tác có câu hỏi hoặc thắc mắc liên quan, vui lòng liên hệ Trung tâm Trợ giúp
-
-- **[GrabFood | Trở thành Quán Trứ Danh - Mang hương vị địa phương đến hàng triệu Người dùng](https://merchant.grab.com/vn-vn/blog/quantrudanh)**
-  - signal: `3.4` (3 - Market signal) · R1/R2: `3.0`/`4.0` · source: `grab_merchant_vn` · published: —
-  - Quý Đối tác thân mến, Với tinh thần tôn vinh và lan tỏa hương vị đặc sắc của ẩm thực địa phương đến với Người dùng, Grab triển khai chương trình Quán Trứ Danh . Thông qua quy trình xét duyệt chặt chẽ diễn ra vào định kỳ mỗi tháng, chương trình tuyển chọn ra những nhà hàng GrabFood tiêu biểu hàng đầu
 
 - **[GrabMart | Đón lễ tưng bừng - Không ngừng tăng đơn](https://merchant.grab.com/vn-vn/blog/uu-dai-cuoi-nam)**
   - signal: `3.4` (3 - Market signal) · R1/R2: `3.0`/`4.0` · source: `grab_merchant_vn` · published: —
@@ -77,13 +76,9 @@
   - signal: `3.4` (3 - Market signal) · R1/R2: `3.0`/`4.0` · source: `grab_vn_blog` · published: 2027-05-31
   - Thứ Ba Tháng 12 8th, 2026 Ưu đãi thẻ CIMB Ưu đãi đến 130.000đ khi thanh toán bằng thẻ CIMB đặt GrabCar Tin vui cho người dùng thẻ ngân hàng CIMB tới đây!! Đặt GrabCar thanh toán bằng thẻ CIMB được giảm lên đến 130.000đ. Xem ngay chi tiết bên dưới. 😎 Từ ngày 01 /12/2026 đến hết ngày 31/05/2027 , chỉ 
 
-- **[Grab triển khai thử nghiệm tính năng Tìm người đi chung khi Đặt xe nhóm trên toàn quốc](https://www.grab.com/vn/blog/grab-trien-khai-thu-nghiem-dich-vu-grabcar-khu-cong-nghiep-tai-khu-vuc-ha-noi-thanh-pho-ho-chi-minh/)**
-  - signal: `3.4` (3 - Market signal) · R1/R2: `3.0`/`4.0` · source: `grab_vn_blog` · published: 2026-12-11
-  - Thứ Sáu Tháng 12 11th, 2026 Grab triển khai thử nghiệm tính năng Tìm người đi chung khi Đặt xe nhóm trên toàn quốc Bạn thân mến, Với mong muốn cung cấp thêm giải pháp di chuyển tiết kiệm và đáp ứng nhu cầu di chuyển ngày càng đa dạng của Người dùng, Grab triển khai thử nghiệm tính năng Tìm người đi 
-
-- **[Grab triển khai thử nghiệm dịch vụ GrabCar Executive tại khu vực Thành phố Hồ Chí Minh](https://www.grab.com/vn/blog/grab-trien-khai-thu-nghiem-dich-vu-grabcar-executive-tai-khu-vuc-thanh-pho-ho-chi-minh/)**
-  - signal: `3.4` (3 - Market signal) · R1/R2: `3.0`/`4.0` · source: `grab_vn_blog` · published: 2026-12-11
-  - Thứ Sáu Tháng 12 11th, 2026 Grab triển khai thử nghiệm dịch vụ GrabCar Executive tại khu vực Thành phố Hồ Chí Minh Quý người dùng thân mến, Nhằm phục vụ tốt hơn nhu cầu trải nghiệm dịch vụ di chuyển cao cấp của người dùng, Grab triển khai thử nghiệm dịch vụ GrabCar Executive với thông tin cụ thể như
+- **[Có GrabUnlimited, giật vé SAY HI 2027 với 6000 GrabXu](https://www.grab.com/vn/blog/co-grabunlimited-giat-ve-say-hi-2027-voi-6000-grabxu/)**
+  - signal: `3.4` (3 - Market signal) · R1/R2: `3.0`/`4.0` · source: `grab_vn_blog` · published: 2026-12-16
+  - Thứ Tư Tháng 12 16th, 2026 Có GrabUnlimited, giật vé SAY HI 2027 với 6000 GrabXu 🏁 THÔNG TIN TỔNG QUAN VỀ CHƯƠNG TRÌNH: Tên chương trình: Có GrabUnlimited, giật vé SAY HI 2027 với 6000 GrabXu Thời gian: Giai đoạn 1: Từ 00:00 ngày 16/12/2026 đến 10:00 ngày 23/12/2026 (“Thời Gian Tham Gia Tích GrabXu”
 
 - **[AI in action](https://www.grab.com/sg/inside-grab/ai-in-action/)**
   - signal: `2.8` (3 - Market signal) · R1/R2: `2.0`/`4.0` · source: `grab_inside` · published: —
@@ -97,58 +92,93 @@
   - signal: `2.8` (3 - Market signal) · R1/R2: `2.0`/`4.0` · source: `grab_inside` · published: —
   - AI in action All stories Perspectives Solutions Product innovation All stories Rides Food and deliveries Financial services Enterprise Autonomous Technology GrabX Tracing our impact All stories Environment Social impact Marketplace principles All stories Fares and pricing Matching Inside scoop All s
 
-### MoMo (9)
+### MoMo (20)
 
-- **[Hướng dẫn sử dụng và liên kết QR thông minh với MoMo trên ứng dụng HCMC Metro](https://momo.vn/tin-tuc/thong-bao/huong-dan-su-dung-va-lien-ket-qr-thong-minh-9170)**
-  - signal: `4.0` (4 - Strategic shift) · R1/R2: `4.0`/`4.0` · source: `momo_newsroom` · published: 2026-12-08
-  - Thông báo · 08/12/2026 Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn Hướng dẫn sử dụng và liên kết QR thông minh với MoMo trên ứng dụng HCMC Metro Từ ngày 01/12/2026, HCMC Metro ra mắt QR Thông Minh và MoMo có thể liên kết với tính năng này. Xem hướng dẫn sử dụng ngay! 1. Thời gian: Từ
+- **[2 ha rừng ngập mặn đã được trồng mới tại Vĩnh Long](https://momo.vn/tin-tuc/cong-dong/2-ha-rung-ngap-man-da-duoc-trong-moi-tai-vinh-long-9208)**
+  - signal: `3.52` (4 - Strategic shift) · R1/R2: `3.0`/`4.3` · source: `momo_newsroom` · published: 2026-12-18
+  - Cộng đồng · 18/12/2026 Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn 2 ha rừng ngập mặn đã được trồng mới tại Vĩnh Long Từ 16.000.254 Heo Vàng, khoảng 5.000 cây bần chua đã được trồng mới trên 2 ha bãi bồi ven sông tại xã Mỹ Long và xã Long Hòa, tỉnh Vĩnh Long Góp Heo Vàng trồng 02 ha 
 
-- **[Rủ bạn chốt đơn qua Hoàn Tiền Mua sắm, đua top săn iPhone Duo!](https://momo.vn/tin-tuc/khuyen-mai/ru-ban-chot-don-qua-hoan-tien-mua-sam-dua-top-san-9186)**
+- **[15 em nhỏ mắc bệnh hiểm nghèo nhận hỗ trợ chi phí điều trị](https://momo.vn/tin-tuc/cong-dong/15-em-nho-mac-benh-hiem-ngheo-nhan-ho-tro-chi-phi-9207)**
+  - signal: `3.52` (4 - Strategic shift) · R1/R2: `3.0`/`4.3` · source: `momo_newsroom` · published: 2026-12-18
+  - Cộng đồng · 18/12/2026 Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn 15 em nhỏ mắc bệnh hiểm nghèo nhận hỗ trợ chi phí điều trị 15 em nhỏ mắc bệnh hiểm nghèo tại Tuyên Quang, Thanh Hóa và Phú Thọ đã nhận 10 triệu đồng mỗi em nhờ 12.410 lượt quyên góp Gây quỹ tiếp sức cho 15 em nhỏ mắc 
+
+- **[6 thiết bị hồi sức sơ sinh đã đến với Bệnh viện Hà Quảng](https://momo.vn/tin-tuc/cong-dong/6-thiet-bi-hoi-suc-so-sinh-da-den-voi-benh-vien-9206)**
+  - signal: `3.52` (4 - Strategic shift) · R1/R2: `3.0`/`4.3` · source: `momo_newsroom` · published: 2026-12-18
+  - Cộng đồng · 18/12/2026 Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn 6 thiết bị hồi sức sơ sinh đã đến với Bệnh viện Hà Quảng 6 thiết bị hồi sức sơ sinh và lớp tập huấn cho 30 cán bộ y tế đã đến với Bệnh viện Hà Quảng (Cao Bằng) nhờ 10.656 lượt quyên góp Gây quỹ hỗ trợ thiết bị hồi sức
+
+- **[Hoàn thành hỗ trợ viện phí cho 3 em bé mắc ung thư mắt](https://momo.vn/tin-tuc/cong-dong/hoan-thanh-ho-tro-vien-phi-cho-3-em-be-mac-ung-9205)**
+  - signal: `3.52` (4 - Strategic shift) · R1/R2: `3.0`/`4.3` · source: `momo_newsroom` · published: 2026-12-18
+  - Cộng đồng · 18/12/2026 Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn Hoàn thành hỗ trợ viện phí cho 3 em bé mắc ung thư mắt 4.012 lượt quyên góp qua Trái Tim MoMo đã cùng hỗ trợ chi phí hóa trị cho 3 em bé mắc ung thư mắt hiếm gặp Gây quỹ giữ lại ánh sáng đầu đời cho 3 em bé mắc ung th
+
+- **[3 em bé ung thư mắt được tiếp tục hóa trị để giữ thị lực](https://momo.vn/tin-tuc/cong-dong/3-em-be-ung-thu-mat-duoc-tiep-tuc-hoa-tri-de-giu-9204)**
+  - signal: `3.52` (4 - Strategic shift) · R1/R2: `3.0`/`4.3` · source: `momo_newsroom` · published: 2026-12-18
+  - Cộng đồng · 18/12/2026 Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn 3 em bé ung thư mắt được tiếp tục hóa trị để giữ thị lực 96.678 lượt góp Xu đã cùng hỗ trợ chi phí hóa trị cho 3 em bé mắc ung thư mắt hiếm gặp tại TP. Hồ Chí Minh Hoàn thành dự án: Góp Xu - Giữ lại ánh sáng đầu đời c
+
+- **[Hoàn thành trao 6 thiết bị y tế sơ sinh cho 2 bệnh viện](https://momo.vn/tin-tuc/cong-dong/hoan-thanh-trao-6-thiet-bi-y-te-so-sinh-cho-2-9203)**
+  - signal: `3.52` (4 - Strategic shift) · R1/R2: `3.0`/`4.3` · source: `momo_newsroom` · published: 2026-12-18
+  - Cộng đồng · 18/12/2026 Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn Hoàn thành trao 6 thiết bị y tế sơ sinh cho 2 bệnh viện 6 thiết bị y tế sơ sinh đã được trao cho Bệnh viện Trùng Khánh và Bệnh viện Đa khoa Hà Giang nhờ 210.298 lượt góp Heo Vàng Hỗ trợ thiết bị và triển khai dự án nâ
+
+- **[Thiết bị sơ sinh đã đến với Bệnh viện Trùng Khánh, Cao Bằng](https://momo.vn/tin-tuc/cong-dong/thiet-bi-so-sinh-da-den-voi-benh-vien-trung-khanh-9202)**
+  - signal: `3.52` (4 - Strategic shift) · R1/R2: `3.0`/`4.3` · source: `momo_newsroom` · published: 2026-12-18
+  - Cộng đồng · 18/12/2026 Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn Thiết bị sơ sinh đã đến với Bệnh viện Trùng Khánh, Cao Bằng 4 thiết bị chăm sóc sơ sinh đã được lắp đặt tại Bệnh viện Trùng Khánh (Cao Bằng) nhờ 213.165 lượt góp Xu của cộng đồng MoMo Hoàn thành dự án: Góp Xu – Giữ lạ
+
+- **[Hoàn thành trao 23 thiết bị y tế sơ sinh cho tuyến huyện](https://momo.vn/tin-tuc/cong-dong/hoan-thanh-trao-23-thiet-bi-y-te-so-sinh-cho-9201)**
+  - signal: `3.52` (4 - Strategic shift) · R1/R2: `3.0`/`4.3` · source: `momo_newsroom` · published: 2026-12-18
+  - Cộng đồng · 18/12/2026 Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn Hoàn thành trao 23 thiết bị y tế sơ sinh cho tuyến huyện 23 thiết bị y tế sơ sinh đã được trao cho các cơ sở y tế tại Điện Biên, Tuyên Quang và An Giang nhờ 172.368 lượt góp Heo Vàng Cùng góp Heo Vàng hỗ trợ thiết bị 
+
+- **[12 thiết bị hồi sức sơ sinh đã đến với Trạm Tấu, Lào Cai](https://momo.vn/tin-tuc/cong-dong/12-thiet-bi-hoi-suc-so-sinh-da-den-voi-tram-tau-9200)**
+  - signal: `3.52` (4 - Strategic shift) · R1/R2: `3.0`/`4.3` · source: `momo_newsroom` · published: 2026-12-18
+  - Cộng đồng · 18/12/2026 Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn 12 thiết bị hồi sức sơ sinh đã đến với Trạm Tấu, Lào Cai 12 thiết bị hồi sức sơ sinh và lớp tập huấn cho 28 nhân viên y tế đã đến với Trạm Tấu (Lào Cai) nhờ 14.366 lượt quyên góp. Hỗ trợ thiết bị hồi sức nhi sơ sinh t
+
+- **[MoMo x Amazing Thailand: Vi vu Thái Lan cuối năm với deal hời 1.600.000đ](https://momo.vn/tin-tuc/khuyen-mai/momo-x-amazing-thailand-vi-vu-thai-lan-cuoi-nam-9188)**
   - signal: `3.52` (4 - Strategic shift) · R1/R2: `3.0`/`4.3` · source: `momo_newsroom` · published: 2026-12-15
-  - Khuyến mãi · 7 giờ trước Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn Rủ bạn chốt đơn qua Hoàn Tiền Mua sắm, đua top săn iPhone Duo! Từ 15/12/2026 đến 15/01/2027, rủ bạn mới chốt đơn qua Hoàn Tiền Mua Sắm để tích điểm đua Top săn iPhone Duo và tiền thưởng đến 10 triệu. Đặc biệt Ngày V
+  - Khuyến mãi · 15/12/2026 · 944 lượt xem Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn MoMo x Amazing Thailand: Vi vu Thái Lan cuối năm với deal hời 1.600.000đ Sẵn sàng hòa cùng không khí lễ hội tưng bừng ở Thái Lan? MoMo bắt tay cùng Amazing Thailand mang đến cho bạn gói ưu đãi đến 1.60
 
-- **[Ngày Tài Lộc - Xem số dư, đón tài lộc mỗi ngày](https://momo.vn/tin-tuc/khuyen-mai/ngay-tai-loc-xem-so-du-don-tai-loc-moi-ngay-9185)**
-  - signal: `3.52` (4 - Strategic shift) · R1/R2: `3.0`/`4.3` · source: `momo_newsroom` · published: 2026-12-10
-  - Khuyến mãi · 10/12/2026 Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn Ngày Tài Lộc - Xem số dư, đón tài lộc mỗi ngày Số dư hôm nay nói gì về vận may của bạn? Liên kết ngân hàng và chia sẻ số dư trên MoMo để nhận Chỉ số may mắn, Thông điệp Tài Lộc mỗi ngày cùng cơ hội nhận tiền thưởng. 
+- **[Mở "Danh Hiệu Lòng Tốt 2026" trên Heo Đất MoMo, nhận quà tri ân đến 2,6 triệu!](https://momo.vn/tin-tuc/tin-tuc-su-kien/mo-danh-hieu-long-tot-2026-tren-heo-dat-momo-nhan-9190)**
+  - signal: `3.52` (4 - Strategic shift) · R1/R2: `3.0`/`4.3` · source: `momo_newsroom` · published: 2026-12-17
+  - Sự Kiện · 17/12/2026 Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn Mở "Danh Hiệu Lòng Tốt 2026" trên Heo Đất MoMo, nhận quà tri ân đến 2,6 triệu! Từ ngày 21/12/2026, cùng Heo Đất MoMo nhìn lại những việc tốt bạn đã làm trong năm, qua tính năng "Danh Hiệu Lòng Tốt 2026". Đừng quên chia 
 
-- **[Nạp điện thoại, data giảm đến 25.000đ, ngày vàng gấp đôi ưu đãi!](https://momo.vn/tin-tuc/khuyen-mai/nap-dien-thoai-data-giam-den-25000d-ngay-vang-gap-9183)**
-  - signal: `3.52` (4 - Strategic shift) · R1/R2: `3.0`/`4.3` · source: `momo_newsroom` · published: 2026-12-10
-  - Khuyến mãi · 10/12/2026 · 672 lượt xem Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn Nạp điện thoại, data giảm đến 25.000đ, ngày vàng gấp đôi ưu đãi! Cuối năm vui chơi hội họp tha hồ kết nối, nạp điện thoại nhớ nhập mã TIENLOI, nạp data nhớ nhập mã THANHTHOI là giảm tổng đến 25.000đ. Đ
+- **[iCloud+ chỉ từ 25K/tháng: Thêm dung lượng, thêm quyền lợi giải trí!](https://momo.vn/tin-tuc/thong-bao/icloud-chi-tu-25k-thang-them-dung-luong-them-9199)**
+  - signal: `3.4` (3 - Market signal) · R1/R2: `3.0`/`4.0` · source: `momo_newsroom` · published: 2026-12-18
+  - Thông báo · 18/12/2026 Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn iCloud+ chỉ từ 25K/tháng: Thêm dung lượng, thêm quyền lợi giải trí! Tin vui cho hội dùng iPhone! Từ 15/12/2026, đăng ký iCloud+ không chỉ giúp bạn có thêm dung lượng lưu trữ mà còn được tận hưởng Apple TV, Apple Arcad
 
-- **[Google Play Siêu sale 12.12: Giảm tới 50% khi nạp game, mua gói pro, plus, premium của ứng dụng bạn yêu thích](https://momo.vn/tin-tuc/khuyen-mai/google-play-sieu-sale-1212-giam-toi-50-khi-nap-9181)**
-  - signal: `3.52` (4 - Strategic shift) · R1/R2: `3.0`/`4.3` · source: `momo_newsroom` · published: 2026-12-10
-  - Khuyến mãi · 10/12/2026 Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn Google Play Siêu sale 12.12: Giảm tới 50% khi nạp game, mua gói pro, plus, premium của ứng dụng bạn yêu thích Từ 10/12 đến 15/12, tha hồ nạp game, mua gói pro, plus, premium… của các ứng dụng yêu thích có trên Google
+- **[Thanh toán ăn uống, mua sắm: Rinh deal vé phim Doomsday giảm 10.000đ](https://momo.vn/tin-tuc/khuyen-mai/thanh-toan-an-uong-mua-sam-rinh-deal-ve-phim-9197)**
+  - signal: `3.4` (3 - Market signal) · R1/R2: `3.0`/`4.0` · source: `momo_newsroom` · published: 2026-12-18
+  - Khuyến mãi · 18/12/2026 Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn Thanh toán ăn uống, mua sắm: Rinh deal vé phim Doomsday giảm 10.000đ Fan Marvel ơi, đừng bỏ lỡ deal giảm ngay 10.000đ vé phim Avengers: Ngày Tận Thế (Avengers: Doomsday)! Từ 17/12 - 28/12, chỉ cần thanh toán ăn uống,
 
-- **[Thành công trồng 17.000 cây phục hồi rừng Tây Ninh, Nghệ An](https://momo.vn/tin-tuc/cong-dong/thanh-cong-trong-17000-cay-phuc-hoi-rung-tay-ninh-9178)**
-  - signal: `3.52` (4 - Strategic shift) · R1/R2: `3.0`/`4.3` · source: `momo_newsroom` · published: 2026-12-09
-  - Cộng đồng · 09/12/2026 Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn Thành công trồng 17.000 cây phục hồi rừng Tây Ninh, Nghệ An 17.000 cây xanh đã được trồng tại rừng phòng hộ Dầu Tiếng (Tây Ninh) và vùng đệm VQG Pù Mát (Nghệ An) nhờ 1.301.379 lượt góp Heo Vàng. Góp Heo Vàng trồng cây
+- **[Quay lại thanh toán App Store bằng MoMo, nhận ngay thẻ quà 10K!](https://momo.vn/tin-tuc/khuyen-mai/sale-cuoi-thang-giam-ngay-20k-cho-ban-lan-dau-nap-9196)**
+  - signal: `3.4` (3 - Market signal) · R1/R2: `3.0`/`4.0` · source: `momo_newsroom` · published: 2026-12-17
+  - Khuyến mãi · 17/12/2026 Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn Quay lại thanh toán App Store bằng MoMo, nhận ngay thẻ quà 10K! Giảm 10.000đ cho đơn từ 20.000đ khi mua vật phẩm game, gia hạn iCloud+ hay nâng cấp ứng dụng trên App Store bằng MoMo. Tranh thủ dùng quà ngay nhé! Chi 
 
-- **[Hoàn thành hỗ trợ nhà ở cho 32 hộ nghèo vùng sâu Cần Thơ](https://momo.vn/tin-tuc/cong-dong/hoan-thanh-ho-tro-nha-o-cho-32-ho-ngheo-vung-sau-9177)**
-  - signal: `3.52` (4 - Strategic shift) · R1/R2: `3.0`/`4.3` · source: `momo_newsroom` · published: 2026-12-09
-  - Cộng đồng · 09/12/2026 Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn Hoàn thành hỗ trợ nhà ở cho 32 hộ nghèo vùng sâu Cần Thơ 32 hộ nghèo, cận nghèo tại vùng sâu Cần Thơ đã có nhà mới nhờ 885.439 lượt góp Heo Vàng của cộng đồng Heo Đất MoMo. Chung tay hỗ trợ nhà ở cho 32 hộ nghèo tại v
+- **[Deal hời Google Play: Giảm ngay 20K cho bạn lần đầu nạp game, khám phá app yêu thích với MoMo](https://momo.vn/tin-tuc/khuyen-mai/deal-hoi-google-play-giam-ngay-20k-cho-ban-lan-9195)**
+  - signal: `3.4` (3 - Market signal) · R1/R2: `3.0`/`4.0` · source: `momo_newsroom` · published: 2026-12-17
+  - Khuyến mãi · 17/12/2026 Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn Deal hời Google Play: Giảm ngay 20K cho bạn lần đầu nạp game, khám phá app yêu thích với MoMo Muốn nạp game, xem YouTube không quảng cáo hay nâng cấp dung lượng Google One? MoMo dành tặng bạn thẻ quà 20.000đ cho đơn 
 
-- **[72 chiếc xe đạp đã đến với học sinh nghèo vùng sâu Cần Thơ](https://momo.vn/tin-tuc/cong-dong/72-chiec-xe-dap-da-den-voi-hoc-sinh-ngheo-vung-9176)**
-  - signal: `3.52` (4 - Strategic shift) · R1/R2: `3.0`/`4.3` · source: `momo_newsroom` · published: 2026-12-09
-  - Cộng đồng · 09/12/2026 Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn 72 chiếc xe đạp đã đến với học sinh nghèo vùng sâu Cần Thơ 72 học sinh nghèo hiếu học vùng sâu Cần Thơ đã nhận xe đạp mới nhờ 11.801 lượt quyên góp của cộng đồng MoMo. Tặng xe đạp cho 72 học sinh nghèo hiếu học vùng s
+- **[Ưu đãi Google Play cuối tháng: Thỏa sức nạp game, nâng cấp app với ưu đãi 10K từ MoMo](https://momo.vn/tin-tuc/khuyen-mai/uu-dai-google-play-cuoi-thang-thoa-suc-nap-game-9194)**
+  - signal: `3.4` (3 - Market signal) · R1/R2: `3.0`/`4.0` · source: `momo_newsroom` · published: 2026-12-17
+  - Khuyến mãi · 17/12/2026 Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn Ưu đãi Google Play cuối tháng: Thỏa sức nạp game, nâng cấp app với ưu đãi 10K từ MoMo Thêm vật phẩm cho tựa game đang chơi, gia hạn YouTube Premium hay nâng cấp dung lượng Google One, tất cả đều thêm tiết kiệm với ưu
 
-- **[Phòng tin học mới đã đến với học sinh THCS Văn Bàn, Lào Cai](https://momo.vn/tin-tuc/cong-dong/phong-tin-hoc-moi-da-den-voi-hoc-sinh-thcs-van-9175)**
-  - signal: `3.52` (4 - Strategic shift) · R1/R2: `3.0`/`4.3` · source: `momo_newsroom` · published: 2026-12-09
-  - Cộng đồng · 09/12/2026 Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn Phòng tin học mới đã đến với học sinh THCS Văn Bàn, Lào Cai Phòng tin học với 20 bộ máy tính đã được trao cho Trường THCS Văn Bàn (Lào Cai) nhờ 69.789 lượt quyên góp của cộng đồng MoMo. Gây quỹ trao phòng tin học cho 
+- **[Sale cuối tháng: Giảm ngay 20K cho bạn lần đầu nạp game, mua app trên MoMo](https://momo.vn/tin-tuc/khuyen-mai/sale-cuoi-thang-giam-ngay-20k-cho-ban-lan-dau-nap-9193)**
+  - signal: `3.4` (3 - Market signal) · R1/R2: `3.0`/`4.0` · source: `momo_newsroom` · published: 2026-12-17
+  - Khuyến mãi · 17/12/2026 Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn Sale cuối tháng: Giảm ngay 20K cho bạn lần đầu nạp game, mua app trên MoMo Từ nạp game, nâng cấp iCloud+ đến trải nghiệm các ứng dụng học tập, làm việc và giải trí yêu thích, giờ đây bạn có thể tiết kiệm hơn với MoMo
 
-### Shopee (1)
+- **[Minigame tháng 12: Đua top quét MoMoQR tại cửa hàng, săn 1.000.000 xu!](https://momo.vn/tin-tuc/khuyen-mai/minigame-thang-12-dua-top-quet-momoqr-tai-cua-9192)**
+  - signal: `3.4` (3 - Market signal) · R1/R2: `3.0`/`4.0` · source: `momo_newsroom` · published: 2026-12-17
+  - Khuyến mãi · 17/12/2026 · 1.7K lượt xem Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn Minigame tháng 12: Đua top quét MoMoQR tại cửa hàng, săn 1.000.000 xu! Đi siêu thị, ăn uống hay mua sắm, đừng quên quét MoMoQR để có cơ hội nhận 1.000.000 Xu! Từ 18/12 đến 25/12, 20 bạn thanh toán nhi
 
-- **[BẢN TIN TẾT DƯƠNG LỊCH 2027](https://banhang.shopee.vn/edu/article/29014)**
-  - signal: `3.28` (3 - Market signal) · R1/R2: `3.0`/`3.7` · source: `shopee_seller_blog` · published: 2026-12-14
+- **[Nhận hoàn tiền đến 30.000đ khi tham gia Hái Lộc Tết Shine On! Cùng vivo trên MoMo](https://momo.vn/tin-tuc/khuyen-mai/nhan-hoan-tien-den-30000d-khi-tham-gia-hai-loc-9191)**
+  - signal: `3.4` (3 - Market signal) · R1/R2: `3.0`/`4.0` · source: `momo_newsroom` · published: 2026-12-17
+  - Khuyến mãi · 17/12/2026 Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn Nhận hoàn tiền đến 30.000đ khi tham gia Hái Lộc Tết Shine On! Cùng vivo trên MoMo Tham gia Hái Lộc Tết Shine On! Cùng vivo trên MoMo từ 21/12/2026 đến 15/02/2027: Hoàn thành nhiệm vụ để nhận Lượt tham gia, bấm LẮC NG
 
-### WhatsApp (10)
+- **[Tết Hồng 2027 - Tết Trọn Ước Mơ: Cùng MoMo chung tay hỗ trợ bệnh nhi](https://momo.vn/tin-tuc/tin-tuc-su-kien/tet-hong-2027-tet-tron-uoc-mo-cung-momo-chung-tay-9198)**
+  - signal: `3.4` (3 - Market signal) · R1/R2: `3.0`/`4.0` · source: `momo_newsroom` · published: 2026-12-18
+  - Sự Kiện · 18/12/2026 Chia sẻ Sao chép liên kết Chia sẻ Facebook Chia sẻ LinkedIn Tết Hồng 2027 - Tết Trọn Ước Mơ: Cùng MoMo chung tay hỗ trợ bệnh nhi Góp trực tiếp, quét QR Ngân Hàng hoặc mua vé về Tết trên MoMo để cùng Ngân Hà Ước Mơ hỗ trợ phẫu thuật, điều trị cho trẻ em khó khăn và chăm lo gia đì
+
+### WhatsApp (9)
 
 - **[One billion people are now protected with passkeys on WhatsApp, plus more account security features](https://blog.whatsapp.com/one-billion-people-are-now-protected-with-passkeys-on-whatsapp-plus-more-account-security-features)**
   - signal: `3.52` (4 - Strategic shift) · R1/R2: `3.0`/`4.3` · source: `whatsapp_blog` · published: —
   - On WhatsApp, your conversations belong only to you and the people you're talking to. It's why we built end-to-end encryption by default, and it's why we continue adding new ways to keep your account secure and in your hands. Here are a few we've been working on. More than 1 billion people now use a 
-
-- **[Scam Alert: your new scam-spotting sidekick](https://blog.whatsapp.com/scam-alert-your-new-scam-spotting-sidekick)**
-  - signal: `3.4` (3 - Market signal) · R1/R2: `3.0`/`4.0` · source: `whatsapp_blog` · published: 2026-12-08
-  - It's likely happened to you or someone you love, whether by email or on any messaging app: a message from a random number promising easy money, or claiming a parcel you didn't order is on hold until you pay a fee. Some scams are easy to spot, but scammers count on you being too busy to take a second
 
 - **[Stay Connected on WhatsApp When You Travel](https://blog.whatsapp.com/stay-connected-on-whatsapp-when-you-travel)**
   - signal: `3.4` (3 - Market signal) · R1/R2: `3.0`/`4.0` · source: `whatsapp_blog` · published: —
@@ -192,303 +222,391 @@
   - signal: `3.4` (3 - Market signal) · R1/R2: `3.0`/`4.0` · source: `zalopay_promo` · published: —
   - Trang chủ Tin tức Tin tức Cập nhập thông tin mới nhất về ZaloPay Khuyến mãi - Ưu đãi Ưu đãi riêng cho người dùng ZaloPay Blog Chuyên trang cung cấp thông tin hữu ích Dịch vụ Chuyển tiền - Nhận tiền Miễn phí, an toàn, chuyển tiền Zalo chat Nạp tiền điện thoại Nạp ĐT - Mua thẻ ĐT - Data 3G/4G Thanh to
 
-## Market Pulse (131)
+## Market Pulse (158)
 
-### Trong nước (9)
+### Trong nước (12)
 
-- **[Doanh nghiệp cần bỏ tâm lý 'sợ mất quyền' để đón sóng M&amp;A](https://vnexpress.net/doanh-nghiep-can-bo-tam-ly-so-mat-quyen-de-don-song-m-a-5155648.html)**
-  - signal: `4.14` (4 - Strategic shift) · R1/R2: `4.7`/`3.3` · source: `vnexpress_kinhdoanh` · published: 2026-12-13
-  - Trong bối cảnh vốn nội chiếm 52% giá trị các thương vụ mua bán - sáp nhập (M&A) tại Việt Nam, chuyên gia cho rằng doanh nghiệp cần thay đổi định kiến sở hữu để liên kết và mở rộng quy mô.
+- **[Viettel ra AI hiểu tiếng Việt, thắng DeepSeek trong bài thi luật](https://genk.vn/viettel-ra-ai-hieu-tieng-viet-thang-deepseek-trong-bai-thi-luat-165261219184224274.chn)**
+  - signal: `4.02` (4 - Strategic shift) · R1/R2: `4.7`/`3.0` · source: `genk_ai` · published: 2026-12-20
+  - Mẫu AI mới có thể dùng thử ngay qua ứng dụng hỏi đáp pháp luật trên điện thoại. Ngày 16/12, Viettel AI, đơn vị phát triển trí tuệ nhân tạo của Tập đoàn Viettel, công bố VAI-1.3, một mẫu AI trò chuyện được dạy riêng để hiểu tiếng Việt và pháp luật Việt Nam. Người dùng có thể hỏi AI này bằng tiếng Việ
 
-- **[AI đặt ra bài toán mới trong bảo vệ bản quyền tác giả](https://vneconomy.vn/techconnect/ai-dat-ra-bai-toan-moi-trong-bao-ve-ban-quyen-tac-gia.htm)**
-  - signal: `4.02` (4 - Strategic shift) · R1/R2: `4.7`/`3.0` · source: `vneconomy_techtalk` · published: 2026-12-10
-  - Tech Talk AI đặt ra bài toán mới trong bảo vệ bản quyền tác giả Bảo Bình 10/12/2026 Chia sẻ Doanh nghiệp bị sao chép sản phẩm nhưng lúng túng khi chứng minh quyền sở hữu, vì không lưu giữ hồ sơ sáng tạo, không đăng ký bản quyền, không có đăng ký quyền sở hữu trí tuệ... Diễn đàn Doanh nghiệp về Bảo v
+- **[FPT chọn Barcelona để mở cánh cửa mới ở Nam Âu](https://genk.vn/fpt-chon-barcelona-de-mo-canh-cua-moi-o-nam-au-165261218212545374.chn)**
+  - signal: `4.02` (4 - Strategic shift) · R1/R2: `4.7`/`3.0` · source: `genk_ai` · published: 2026-12-18
+  - FPT vừa mở văn phòng đầu tiên tại Barcelona, Tây Ban Nha, trong buổi lễ công bố có sự tham dự của Đại sứ Việt Nam tại Tây Ban Nha, lãnh đạo tập đoàn và đại diện nhiều doanh nghiệp địa phương. Động thái này nhằm đẩy mạnh chuyển đổi trí tuệ nhân tạo (AI), số hóa và đổi mới sáng tạo cho các doanh nghiệ
 
-- **[Ba startup 'kỳ lân' trên 1 tỷ USD của Việt Nam](https://vnexpress.net/ba-startup-ky-lan-tren-1-ty-usd-cua-viet-nam-5155182.html)**
-  - signal: `3.54` (4 - Strategic shift) · R1/R2: `3.7`/`3.3` · source: `vnexpress_khcn` · published: 2026-12-11
-  - MoMo, VnLife và Sky Mavis được ghi nhận là ba doanh nghiệp kỳ lân công nghệ của Việt Nam năm 2026, dựa trên mức định giá từ một tỷ USD trở lên.
+- **[CEO Nguyễn Tử Quảng: “Việt Nam có thể là cường quốc mới tiếp theo”](https://genk.vn/ceo-nguyen-tu-quang-viet-nam-co-the-la-cuong-quoc-moi-tiep-theo-165261218153025167.chn)**
+  - signal: `3.54` (4 - Strategic shift) · R1/R2: `3.7`/`3.3` · source: `genk_ai` · published: 2026-12-18
+  - “AI đang tạo ra một cuộc cách mạng, và Việt Nam có thể sẽ là cường quốc mới tiếp theo”. CEO Nguyễn Tử Quảng chứng minh lập luận này từ việc người Việt đã có những đóng góp quan trọng vào các công nghệ nền tảng làm nên làn sóng AI hiện nay. Bkav Pro của CEO Nguyễn Tử Quảng khất nợ 174 tỷ đồng trái ph
 
-- **[Người dùng Facebook, Messenger gặp lỗi khi gửi hình ảnh](https://dantri.com.vn/cong-nghe/nguoi-dung-facebook-messenger-gap-loi-khi-gui-hinh-anh-20261214121144057.htm)**
-  - signal: `3.42` (4 - Strategic shift) · R1/R2: `3.7`/`3.0` · source: `dantri_ai` · published: 2026-12-14
-  - Người dùng Facebook, Messenger gặp lỗi khi gửi hình ảnh Thế Anh (Dân trí) - Trưa 14/12, nhiều người dùng tại Việt Nam và một số quốc gia phản ánh gặp khó khăn khi gửi hình ảnh qua Messenger, đăng ảnh lên Facebook. Meta chưa đưa ra thông tin về nguyên nhân sự cố. "Tôi nhắn tin với bạn để hỏi mua một 
+- **[AI đang "thay đổi cuộc chơi" an ninh mạng: Ba trụ cột phòng vệ cấp thiết cho Việt Nam](https://vneconomy.vn/techconnect/ai-dang-thay-doi-cuoc-choi-an-ninh-mang-ba-tru-cot-phong-ve-cap-thiet-cho-viet-nam.htm)**
+  - signal: `3.42` (4 - Strategic shift) · R1/R2: `3.7`/`3.0` · source: `vneconomy_techtalk` · published: 2026-12-18
+  - Tech Talk AI đang "thay đổi cuộc chơi" an ninh mạng: Ba trụ cột phòng vệ cấp thiết cho Việt Nam Gia Bảo 18/12/2026 Chia sẻ Trí tuệ nhân tạo (AI) đang khiến các cuộc tấn công mạng diễn ra nhanh hơn, tinh vi hơn và dễ triển khai trên quy mô lớn chưa từng thấy... AI đang khiến các cuộc tấn công mạng di
 
-- **[25.000 người Việt sẽ được tập huấn kỹ năng chống lừa đảo trực tuyến](https://dantri.com.vn/cong-nghe/25000-nguoi-viet-se-duoc-tap-huan-ky-nang-chong-lua-dao-truc-tuyen-20261209104440322.htm)**
-  - signal: `3.42` (4 - Strategic shift) · R1/R2: `3.7`/`3.0` · source: `dantri_security` · published: 2026-12-09
-  - 25.000 người Việt sẽ được tập huấn kỹ năng chống lừa đảo trực tuyến Đoàn Thủy (Dân trí) - Khoảng 900 buổi tập huấn phòng chống lừa đảo trực tuyến dự kiến được triển khai tại Việt Nam, hướng tới 25.000 người dân thuộc nhiều nhóm độ tuổi. Trang bị kỹ năng nhận diện các thủ đoạn lừa đảo bằng AI Trong k
+- **[Bảo mật hậu lượng tử: Khi AI buộc thế giới “hành động ngay” và cơ hội chiến lược của Việt Nam](https://vneconomy.vn/techconnect/bao-mat-hau-luong-tu-khi-ai-buoc-the-gioi-hanh-dong-ngay-va-co-hoi-chien-luoc-cua-viet-nam.htm)**
+  - signal: `3.42` (4 - Strategic shift) · R1/R2: `3.7`/`3.0` · source: `vneconomy_techtalk` · published: 2026-12-16
+  - Tech Talk Bảo mật hậu lượng tử: Khi AI buộc thế giới “hành động ngay” và cơ hội chiến lược của Việt Nam Thu Hoàng 16/12/2026 Chia sẻ Khi những bước đột phá của AI đang làm thay đổi cục diện an ninh mạng toàn cầu và rút ngắn lộ trình chuyển đổi hậu lượng tử, bài toán bảo mật không còn là chi phí phòn
 
 - **[Ngành quảng cáo Việt Nam trước sức ép AI và năng lực sáng tạo](https://vneconomy.vn/techconnect/nganh-quang-cao-viet-nam-truoc-suc-ep-ai-va-nang-luc-sang-tao.htm)**
   - signal: `3.42` (4 - Strategic shift) · R1/R2: `3.7`/`3.0` · source: `vneconomy_techtalk` · published: 2026-12-14
   - Ông Nguyễn Trường Sơn, Chủ tịch Hiệp hội Quảng cáo Việt Nam, cho rằng AI sẽ tiếp tục tác động sâu rộng đến ngành quảng cáo trong những năm tới, song thách thức lớn nhất là khai thác công nghệ mà không làm suy giảm năng lực sáng tạo của con người. Theo ông, nếu phụ thuộc quá nhiều vào AI, các sản phẩ
 
-- **[AI mở cơ hội để Việt Nam vươn lên dẫn dắt các giải pháp y tế số](https://vneconomy.vn/techconnect/ai-mo-co-hoi-de-viet-nam-vuon-len-dan-dat-cac-giai-phap-y-te-so.htm)**
-  - signal: `3.42` (4 - Strategic shift) · R1/R2: `3.7`/`3.0` · source: `vneconomy_techtalk` · published: 2026-12-09
-  - Tech Talk AI mở cơ hội để Việt Nam vươn lên dẫn dắt các giải pháp y tế số Bảo Bình 09/12/2026 Chia sẻ Chính trong bối cảnh nguồn lực còn hạn chế, AI đang mở ra cơ hội nhảy vọt cho những nơi như Việt Nam... Không chỉ thảo luận về cuộc đua thuật toán, các nhà khoa học tại Tọa đàm “Trí tuệ nhân tạo và 
+- **[Việt Nam cần kỹ sư AI có thể làm chủ công nghệ lõi](https://vnexpress.net/viet-nam-can-ky-su-ai-co-the-lam-chu-cong-nghe-loi-5158020.html)**
+  - signal: `3.42` (4 - Strategic shift) · R1/R2: `3.7`/`3.0` · source: `vnexpress_khcn` · published: 2026-12-20
+  - Việt Nam có hàng chục nghìn nhà phát triển AI, nhưng vẫn cần thêm đội ngũ đủ năng lực huấn luyện mô hình ngôn ngữ lớn, theo các chuyên gia.
 
-- **[Kỳ lân Việt hiến kế phát triển thế hệ startup kỳ lân mới](https://vnexpress.net/ky-lan-viet-hien-ke-phat-trien-the-he-startup-ky-lan-moi-5155652.html)**
-  - signal: `3.42` (4 - Strategic shift) · R1/R2: `3.7`/`3.0` · source: `vnexpress_khcn` · published: 2026-12-13
-  - Nguyễn Thành Trung, CEO Sky Mavis, cho rằng Việt Nam còn khoảng 2-3 năm để tận dụng làn sóng AI, thu hút dòng vốn và nguồn lực quốc tế, tạo điều kiện cho startup phát triển thành doanh nghiệp tỷ USD.
+- **[Nhân tài Google, Nvidia, Qualcomm gia nhập Mạng lưới AI Việt toàn cầu](https://vnexpress.net/nhan-tai-google-nvidia-qualcomm-gia-nhap-mang-luoi-ai-viet-toan-cau-5157765.html)**
+  - signal: `3.42` (4 - Strategic shift) · R1/R2: `3.7`/`3.0` · source: `vnexpress_khcn` · published: 2026-12-18
+  - Mạng lưới AI Việt Nam toàn cầu quy tụ 33 chuyên gia, nhà khoa học hàng đầu về trí tuệ nhân tạo toàn cầu, tham gia giải quyết các bài toán thực tiễn của đất nước.
+
+- **[Việt Nam muốn phát triển thêm sàn thương mại điện tử nội địa](https://vnexpress.net/viet-nam-muon-phat-trien-them-san-thuong-mai-dien-tu-noi-dia-5158202.html)**
+  - signal: `3.42` (4 - Strategic shift) · R1/R2: `3.7`/`3.0` · source: `vnexpress_kinhdoanh` · published: 2026-12-20
+  - Bộ Công Thương đang làm việc với một số tập đoàn trong nước để phát triển thêm nền tảng thương mại điện tử đủ sức cạnh tranh trong 1-2 năm tới, theo Cục trưởng Thương mại điện tử.
 
 - **[FPT đưa hệ sinh thái AI vào lĩnh vực y tế Mỹ](https://vneconomy.vn/techconnect/fpt-dua-he-sinh-thai-ai-vao-linh-vuc-y-te-my.htm)**
-  - signal: `3.42` (4 - Strategic shift) · R1/R2: `3.7`/`3.0` · source: `vneconomy_techconnect` · published: 2026-12-14
+  - signal: `3.42` (4 - Strategic shift) · R1/R2: `3.7`/`3.0` · source: `vneconomy_lifestyle` · published: 2026-12-14
   - FPT và WellLink Innovations định hướng nghiên cứu xây dựng Trung tâm Công nghệ và Đổi mới sáng tạo lĩnh vực Y tế tại Việt Nam.
 
-### SEA (4)
+- **[Các nhà nghiên cứu ngăn AI hack máy tính bằng cách... dụ chúng chơi game](https://genk.vn/cac-nha-nghien-cuu-ngan-ai-hack-may-tinh-bang-cach-du-chung-choi-game-165261217135913983.chn)**
+  - signal: `3.42` (4 - Strategic shift) · R1/R2: `3.7`/`3.0` · source: `genk_ai` · published: 2026-12-17
+  - Thay vì dùng những hệ thống bảo mật phức tạp, các chuyên gia vừa thử một cách phòng thủ khá kỳ lạ: đánh lạc hướng hacker AI bằng trò chơi điện tử. Hãng AI dùng 43.000 trợ lý ảo làm việc, bất ngờ phát hiện máy móc cũng mắc chứng “quan liêu giấy tờ” Siri AI đã hiểu tiếng Việt, bước tiếp theo nằm ở các
 
-- **[Kling AI fuels SEA deep tech funding surge to $4.5b](https://www.techinasia.com/news/kling-ai-fuels-sea-deep-tech-funding-surge-45b)**
-  - signal: `3.12` (3 - Market signal) · R1/R2: `3.0`/`3.3` · source: `techinasia_feed` · published: 2026-12-14
-  - Tracxn classified Kling AI as Singapore-based and said its US$3 billion series D round drove most of the increase.
+- **[Siri AI đã hiểu tiếng Việt, bước tiếp theo nằm ở các nhà phát triển Việt Nam?](https://genk.vn/siri-ai-da-hieu-tieng-viet-buoc-tiep-theo-nam-o-cac-nha-phat-trien-viet-nam-165261216213127851.chn)**
+  - signal: `3.42` (4 - Strategic shift) · R1/R2: `3.7`/`3.0` · source: `genk_ai` · published: 2026-12-17
+  - Từ lưu vị trí đỗ xe tới tìm lại một trang ghi chú, Duy Luân và Quốc Huy nhìn thấy những công việc cụ thể có thể giao cho Siri AI. Nhưng chia sẻ của hai nhà phát triển cũng cho thấy trải nghiệm ấy còn phụ thuộc vào lựa chọn thiết kế, dữ liệu trong ứng dụng và những công cụ Apple đang mở ra. Nguyễn Ng
 
-- **[US chip curbs are a cue for Southeast Asia to diversify, not despair](https://www.scmp.com/opinion/asia-opinion/article/3377137/us-chip-curbs-are-cue-southeast-asia-diversify-not-despair)**
-  - signal: `3.0` (3 - Market signal) · R1/R2: `3.0`/`3.0` · source: `scmp_tech` · published: 2026-12-09
-  - On November 16, the US Bureau of Industry and Security unveiled semiconductor export control measures specifically affecting five countries – Indonesia, Malaysia, Singapore, Thailand and Brazil – four of which are in Southeast Asia. The move was aimed at curbing access by Chinese AI companies to adv
+### SEA (3)
 
-- **[UnionPay links QR network to Hong Kong FPS for 40+ markets](https://www.techinasia.com/news/unionpay-links-qr-network-hong-kong-fps-40-markets)**
-  - signal: `3.0` (3 - Market signal) · R1/R2: `3.0`/`3.0` · source: `techinasia_feed` · published: 2026-12-14
-  - Hong Kong's FPS, launched by the HKMA in 2018, already has a QR payment link with Thailand.
+- **[Physicist Artur Ekert on risks to encryption from AI, quantum computers](https://www.scmp.com/plus/news/china/science/article/3378440/physicist-artur-ekert-risks-encryption-ai-quantum-computers)**
+  - signal: `3.0` (3 - Market signal) · R1/R2: `3.0`/`3.0` · source: `scmp_tech` · published: 2026-12-17
+  - Artur Ekert is a professor of quantum physics at the Mathematical Institute, University of Oxford. As a cryptologist and a physicist, he served as the director of the Centre for Quantum Technologies (CQT) at the National University of Singapore from 2007 to 2020. In this interview, conducted in Hong
 
-- **[Indian fintech firm Impactsure opens Singapore office for APAC push](https://www.techinasia.com/news/indian-fintech-firm-impactsure-opens-singapore-office-apac-push)**
-  - signal: `2.28` (2 - Minor signal) · R1/R2: `2.0`/`2.7` · source: `techinasia_feed` · published: 2026-12-14
-  - The Mumbai-based firm is an enterprise AI and fintech company focused on trade finance.
+- **[SEA funding round sizes over the past 5 years](https://www.techinasia.com/visual-story/sea-funding-sizes-5-years)**
+  - signal: `3.0` (3 - Market signal) · R1/R2: `3.0`/`3.0` · source: `techinasia_feed` · published: 2026-12-21
+  - For startups, understanding how much their peers are raising could be crucial when they're pitching investors.
 
-### Trung quốc (24)
+- **[Xuất khẩu máy tính Mỹ sang Đông Nam Á tăng mạnh](https://vneconomy.vn/techconnect/xuat-khau-may-tinh-my-sang-dong-nam-a-tang-manh.htm)**
+  - signal: `3.0` (3 - Market signal) · R1/R2: `3.0`/`3.0` · source: `vneconomy_techconnect` · published: 2026-12-17
+  - Tech Lifestyle Xuất khẩu máy tính Mỹ sang Đông Nam Á tăng mạnh Thanh Minh 17/12/2026 Chia sẻ Xuất khẩu thiết bị máy tính của Mỹ sang Đông Nam Á tăng đột biến trong năm 2026, trong đó Malaysia và Thái Lan nổi lên là những thị trường lớn. Diễn biến này phản ánh nhu cầu mở rộng hạ tầng tính toán và tru
+
+### Trung quốc (35)
+
+- **[Apple Intelligence chính thức mở cửa tại Trung Quốc nhờ bắt tay Alibaba, nhưng người dùng bị cắt bớt tính năng mới](https://genk.vn/apple-intelligence-chinh-thuc-mo-cua-tai-trung-quoc-nho-bat-tay-alibaba-nhung-nguoi-dung-bi-cat-bot-tinh-nang-moi-165261218171511653.chn)**
+  - signal: `3.96` (4 - Strategic shift) · R1/R2: `4.4`/`3.3` · source: `genk_ai` · published: 2026-12-18
+  - Bản cập nhật iOS 27.3 vừa đưa bộ công cụ AI của Apple lần đầu đến tay người dùng Trung Quốc nhờ tích hợp mô hình Qwen của Alibaba, song vẫn thiếu nhiều tính năng mới so với thị trường Mỹ. Apple Intelligence được cấp phép tại Trung Quốc, nhưng buộc phải dùng AI của Alibaba và Baidu Apple đền 250 triệ
+
+- **[Hygon bets on new GPU, software compatibility to power China’s 10-trillion-parameter AI push](https://www.scmp.com/tech/tech-war/article/3378490/hygon-bets-new-gpu-software-compatibility-power-chinas-10-trillion-parameter-ai-push)**
+  - signal: `3.84` (4 - Strategic shift) · R1/R2: `4.4`/`3.0` · source: `scmp_tech` · published: 2026-12-17
+  - Chinese AI chipmaker Hygon Information Technology is betting that its newly unveiled DCU-4G processor and compatibility with mainstream software will help scale domestic artificial intelligence training towards the 10-trillion-parameter era, as US sanctions accelerate the shift away from foreign chi
+
+- **[Hygon rolls out new AI chip and supernode design as US curbs push China to replace Nvidia](https://www.scmp.com/tech/tech-war/article/3378141/hygon-rolls-out-new-ai-chip-and-supernode-design-us-curbs-push-china-replace-nvidia)**
+  - signal: `3.84` (4 - Strategic shift) · R1/R2: `4.4`/`3.0` · source: `scmp_tech` · published: 2026-12-15
+  - Chinese chip designer Hygon Information Technology has unveiled a new artificial intelligence processor, adding momentum to China’s push to narrow the gap with top-tier foreign chipmakers and replace US-restricted Nvidia hardware. The new chip, dubbed the DCU-4G, is paired with a next-generation com
 
 - **[Can China and the US make progress on AI guard rails at the G20 in Miami?](https://www.scmp.com/tech/policy/article/3377966/can-china-and-us-make-progress-ai-guard-rails-g20-miami)** 🚩HUMAN_REVIEW
   - signal: `3.84` (4 - Strategic shift) · R1/R2: `4.4`/`3.0` · source: `scmp_tech` · published: 2026-12-14
   - G20 leaders are gathering in Miami for a summit that will test how well the world’s major powers can manage their differences over trade and technology. In the last of a four-part series, Vincent Chow examines whether AI regulation will feature on the agenda in the wake of global cyberattacks. Indus
 
-- **[China’s Hygon to unveil new GPU that rivals ‘international mainstream’ products](https://www.scmp.com/tech/tech-war/article/3377362/chinas-hygon-unveil-new-gpu-rivals-international-mainstream-products)**
-  - signal: `3.84` (4 - Strategic shift) · R1/R2: `4.4`/`3.0` · source: `scmp_tech` · published: 2026-12-09
-  - Chinese chipmaker Hygon Information Technology is set to launch a next-generation graphics processing unit that rivals “international mainstream” products in terms of computing cluster performance, as the country’s leading GPU makers accelerate product roll-outs amid tightening US chip restrictions.
+- **[Trung Quốc ra mắt chip AI mới, thúc đẩy nỗ lực thay thế Nvidia](https://vneconomy.vn/techconnect/trung-quoc-ra-mat-chip-ai-moi-thuc-day-no-luc-thay-the-nvidia.htm)**
+  - signal: `3.84` (4 - Strategic shift) · R1/R2: `4.4`/`3.0` · source: `vneconomy_techconnect` · published: 2026-12-16
+  - Kính lúp công nghệ Trung Quốc ra mắt chip AI mới, thúc đẩy nỗ lực thay thế Nvidia Hoàng Hà 16/12/2026 Chia sẻ Hãng thiết kế chip Trung Quốc Hygon vừa giới thiệu bộ xử lý AI DCU-4G cùng kiến trúc siêu cụm máy tính (supernode) thế hệ mới... Chủ tịch Hygon Li Jun cho biết mục tiêu của sản phẩm mới là c
 
-- **[Banks need a post-quantum, post-AI upgrade – starting now](https://www.scmp.com/opinion/hong-kong-opinion/article/3377234/banks-need-post-quantum-post-ai-upgrade-starting-now)**
-  - signal: `3.36` (3 - Market signal) · R1/R2: `3.4`/`3.3` · source: `scmp_tech` · published: 2026-12-12
-  - Every time someone in Hong Kong splits a bill by the Faster Payment System (FPS) or logs into a banking app, encryption keeps the transaction safe. The FPS alone has more than 22 million registrations in a city of about 7.5 million people and handles about HK$16 billion (US$2 billion) a day. In late
+- **[Viện An ninh AI Anh gióng hồi chuông: Mô hình mở Trung Quốc tấn công mạng giỏi ngang AI tối mật Mỹ](https://genk.vn/vien-an-ninh-ai-anh-giong-hoi-chuong-mo-hinh-mo-trung-quoc-tan-cong-mang-gioi-ngang-ai-toi-mat-my-165261218081134759.chn)**
+  - signal: `3.84` (4 - Strategic shift) · R1/R2: `4.4`/`3.0` · source: `genk_ai` · published: 2026-12-18
+  - Thử nghiệm mới của Viện An ninh AI Anh (AISI) cho thấy mô hình mã nguồn mở Kimi K3.1 Pro của Trung Quốc đạt năng lực tấn công mạng mô phỏng ngang ngửa AI giới hạn Claude Mythos và không từ chối yêu cầu nào. Mô hình AI Trung Quốc này chạy mượt trên chip Huawei, nhưng ai kiểm chứng các con số này? MI6
 
-- **[Huawei projects tenfold surge in Ascend AI chip shipments despite US export controls](https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls)**
-  - signal: `3.36` (3 - Market signal) · R1/R2: `3.4`/`3.3` · source: `scmp_tech` · published: 2026-12-12
-  - Huawei Technologies expects shipments of its Ascend artificial intelligence chips to grow tenfold over the next five years after surpassing 1 million units in 2026, underscoring the critical role it plays in China’s push for tech self-sufficiency. The Shenzhen-based tech giant is also on track to po
+- **[Lệnh cấm của Mỹ liệu có đang vô hiệu: DeepSeek công khai dùng chip Nvidia cùng Huawei huấn luyện mô hình V4.1, tuyên bố giữ nguyên giá bán](https://genk.vn/lenh-cam-cua-my-lieu-co-dang-vo-hieu-deepseek-cong-khai-dung-chip-nvidia-cung-huawei-huan-luyen-mo-hinh-v41-tuyen-bo-giu-nguyen-gia-ban-165261217092213088.chn)**
+  - signal: `3.84` (4 - Strategic shift) · R1/R2: `4.4`/`3.0` · source: `genk_ai` · published: 2026-12-17
+  - Công ty AI Trung Quốc DeepSeek vừa ra mắt bản nâng cấp Flash 1214 V4.1 được huấn luyện kết hợp từ chip Nvidia và GPU Ascend 950DT của Huawei, cải thiện mạnh năng lực lập trình tự chủ nhưng vẫn giữ nguyên giá bán. DeepSeek dạy AI biết chủ động nhận việc, không cần tới con người nữa Lời thú nhận của k
 
-- **[As global AI fears reach fever pitch, China races to recruit safety engineers](https://www.scmp.com/tech/big-tech/article/3377813/global-ai-fears-reach-fever-pitch-china-races-recruit-safety-engineers)** 🚩HUMAN_REVIEW
-  - signal: `3.36` (3 - Market signal) · R1/R2: `3.4`/`3.3` · source: `scmp_tech` · published: 2026-12-12
-  - China’s AI talent war is opening a new front: the race to hire researchers who can make advanced systems safer as well as more capable. Tech giant ByteDance is offering annual base salaries of up to US$588,000 for AI safety researchers in San Jose, California – 22.5 per cent higher than the US$480,0
+- **[China AI investments surge amid US technology race](https://www.scmp.com/plus/tech/tech-trends/article/3378485/china-ai-investments-surge-amid-us-technology-race)**
+  - signal: `3.36` (3 - Market signal) · R1/R2: `3.4`/`3.3` · source: `scmp_tech` · published: 2026-12-17
+  - A fourfold investment surge in Chinese artificial intelligence (AI) and software companies has done little to close a gap with the United States, hindering efforts in an increasingly competitive technology race. The Chinese sector drew US$34.6 billion between January 1 and August 20, a fraction of t
 
-- **[OpenAI sets up first mainland China subsidiary, focused on hardware and supply chains](https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains)**
-  - signal: `3.36` (3 - Market signal) · R1/R2: `3.4`/`3.3` · source: `scmp_tech` · published: 2026-12-11
-  - OpenAI has established its first subsidiary in mainland China, with a focus on supply chain management and hardware-related operations. The move marks a significant development for the American AI giant, which does not officially offer its services in mainland China. The subsidiary, named Aolian (Sh
+- **[China’s AI investment quadruples in 2026, overtakes finance as top sector for capital](https://www.scmp.com/tech/tech-trends/article/3378322/chinas-ai-investment-quadruples-2026-overtakes-finance-top-sector-capital)**
+  - signal: `3.36` (3 - Market signal) · R1/R2: `3.4`/`3.3` · source: `scmp_tech` · published: 2026-12-16
+  - Investment in China’s artificial intelligence and software sector more than quadrupled in the first eight months of 2026 to US$34.6 billion, outpacing the European Union but still trailing far behind the United States, according to a new index published on Wednesday. Capital flowing into mainland Ch
 
-- **[China’s use of RISC-V chips set to triple as royalty-free tech takes role in edge AI](https://www.scmp.com/tech/tech-trends/article/3377707/chinas-use-risc-v-chips-set-triple-royalty-free-tech-takes-role-edge-ai)**
-  - signal: `3.36` (3 - Market signal) · R1/R2: `3.4`/`3.3` · source: `scmp_tech` · published: 2026-12-11
-  - China’s market for RISC-V processors is expected to more than triple by 2031, according to a prominent computer scientist, underscoring the country’s accelerating push into open-source chip architecture amid tightening US export controls. The market was projected to grow to US$86.4 billion in 2031 f
+- **[Trump tariffs merely rerouted US dependence on China](https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china)**
+  - signal: `3.36` (3 - Market signal) · R1/R2: `3.4`/`3.3` · source: `scmp_tech` · published: 2026-12-16
+  - US President Donald Trump’s tariffs were meant to bring factories home, narrow the US trade deficit and loosen China’s grip on the US economy. The latest figures tell a more complicated story. In October, US imports rose 5.8 per cent to a record US$451.6 billion, while the goods and services deficit
 
-- **[Chinese AI champion DeepSeek said to target US$250 billion valuation in Shanghai IPO](https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo)**
-  - signal: `3.36` (3 - Market signal) · R1/R2: `3.4`/`3.3` · source: `scmp_tech` · published: 2026-12-10
-  - Chinese ⁠artificial intelligence start-up DeepSeek is seeking a valuation of around US$250 billion in an initial public offering (IPO) and aims to file documents for the planned Shanghai listing by early February next year, according to people with knowledge of the matter. If achieved, the valuation
+- **[Cảnh báo nguy cơ giả giọng nói bằng AI từ cuộc gọi nháy máy](https://genk.vn/canh-bao-nguy-co-gia-giong-noi-bang-ai-tu-cuoc-goi-nhay-may-165261219135007002.chn)**
+  - signal: `3.36` (3 - Market signal) · R1/R2: `3.4`/`3.3` · source: `genk_ai` · published: 2026-12-19
+  - VTC News -Cuộc gọi từ đầu số lạ chỉ đổ chuông vài giây hoặc im lặng khi bắt máy có thể nhằm dò thuê bao, thu thập giọng nói cho AI hoặc gây phát sinh cước phí. CEO người Trung Quốc tiết lộ công thức "thần kỳ" khiến hơn 1,1 tỷ người mê mẩn phim ngắn do AI sản xuất Viện An ninh AI Anh gióng hồi chuông
 
-- **[Anthropic’s Amodei Says US Must Overtake China on AI](https://www.bloomberg.com/news/videos/2026-12-14/anthropic-s-amodei-says-us-must-overtake-china-on-ai-video)**
-  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `bloomberg_tech` · published: 2026-12-14
-  - Anthropic CEO and cofounder Dario Amodei has told CBS’s 60 Minutes that the US must maintain its lead over China in artificial intelligence, saying dictatorships could deploy the technology for hacking, mass surveillance and military domination. Bloomberg’s Yvonne Man and Annabelle Droulers discuss.
+- **[Thí điểm ứng dụng AI điều tiết giao thông tại Đà Lạt](https://genk.vn/thi-diem-ung-dung-ai-dieu-tiet-giao-thong-tai-da-lat-165261219134242776.chn)**
+  - signal: `3.36` (3 - Market signal) · R1/R2: `3.4`/`3.3` · source: `genk_ai` · published: 2026-12-19
+  - Thay vì vận hành đèn tín hiệu theo những khung thời gian cố định, hệ thống giao thông thông minh (ITS) ứng dụng trí tuệ nhân tạo (AI) tại Đà Lạt có khả năng nhận diện lưu lượng phương tiện, phân tích mật độ giao thông và tự động điều chỉnh chu kỳ đèn theo tình hình thực tế, giúp giải quyết bài toán 
+
+- **[Trung Quốc dùng AI giám sát phương tiện gây ô nhiễm](https://genk.vn/trung-quoc-dung-ai-giam-sat-phuong-tien-gay-o-nhiem-165261219134141125.chn)**
+  - signal: `3.36` (3 - Market signal) · R1/R2: `3.4`/`3.3` · source: `genk_ai` · published: 2026-12-19
+  - VTV.vn - Trung Quốc ứng dụng AI và công nghệ cảm biến từ xa để giám sát khí thải phương tiện, phát hiện gian lận đăng kiểm, góp phần kiểm soát ô nhiễm môi trường. Apple Intelligence chính thức mở cửa tại Trung Quốc nhờ bắt tay Alibaba, nhưng người dùng bị cắt bớt tính năng mới CEO người Trung Quốc t
+
+- **[Trung Quốc phát triển súng AI, muốn rút ngắn nhiều năm đào tạo xạ thủ còn 3 ngày](https://genk.vn/trung-quoc-phat-trien-sung-ai-muon-rut-ngan-nhieu-nam-dao-tao-xa-thu-con-3-ngay-165261219135128891.chn)**
+  - signal: `3.36` (3 - Market signal) · R1/R2: `3.4`/`3.3` · source: `genk_ai` · published: 2026-12-19
+  - VTC News -Mẫu súng trường tích hợp trí tuệ nhân tạo được kỳ vọng giúp quân đội Trung Quốc rút ngắn đáng kể thời gian đào tạo xạ thủ bắn tỉa. Apple Intelligence chính thức mở cửa tại Trung Quốc nhờ bắt tay Alibaba, nhưng người dùng bị cắt bớt tính năng mới CEO người Trung Quốc tiết lộ công thức "thần
+
+- **[CEO người Trung Quốc tiết lộ công thức "thần kỳ" khiến hơn 1,1 tỷ người mê mẩn phim ngắn do AI sản xuất](https://genk.vn/ceo-nguoi-trung-quoc-tiet-lo-cong-thuc-than-ky-khien-hon-11-ty-nguoi-me-man-phim-ngan-do-ai-san-xuat-165261218104110835.chn)**
+  - signal: `3.36` (3 - Market signal) · R1/R2: `3.4`/`3.3` · source: `genk_ai` · published: 2026-12-18
+  - Từ một trào lưu giải trí màn hình dọc từng bị xem là "mì ăn liền", phim ngắn đang được tái định hình bằng trí tuệ nhân tạo để trở thành cỗ máy tăng trưởng nội dung xuyên biên giới. Viện An ninh AI Anh gióng hồi chuông: Mô hình mở Trung Quốc tấn công mạng giỏi ngang AI tối mật Mỹ Mô hình AI Trung Quố
+
+- **[Letting AI run wild is sowing the seeds of humanity’s destruction](https://www.scmp.com/opinion/world-opinion/article/3378622/letting-ai-run-wild-sowing-seeds-humanitys-destruction)**
+  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-21
+  - Chinese regulators have scored a rare victory over the AI slop consuming our lives and digital devices by removing half a million low-quality, AI-generated shows this month. This should be welcomed. We don’t need more rubbish in our lives, digital or otherwise. Hong Kong’s shores are not safe from t
+
+- **[US Senate passes bills restricting AI chip exports amid concerns about Nvidia, China](https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal)**
+  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-20
+  - The US Senate on Sunday passed three bills aimed at tightening control over chip exports to China in the wake of the brewing Nvidia scandal, risking a backlash from Beijing and renewed conflict over rare earths and other pressure points between the two powers. The three measures have also raised con
+
+- **[As AI flexes maths muscles, Hong Kong scholar ponders usefulness of human minds](https://www.scmp.com/tech/tech-trends/article/3378671/ai-flexes-maths-muscles-hong-kong-scholar-ponders-usefulness-human-minds)**
+  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-20
+  - In the age of artificial intelligence, the hardest part of applied mathematics is no longer solving equations – it is figuring out what the problems actually are, according to a leading Hong Kong-based scholar. The remark comes after OpenAI released 12 mathematics manuscripts earlier this month, inc
+
+- **[Ant and Disney team up to bring Alipay tap-and-pay feature to Shanghai resort](https://www.scmp.com/tech/big-tech/article/3378666/ant-and-disney-team-bring-alipay-tap-and-pay-feature-shanghai-resort)**
+  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-18
+  - Chinese fintech giant Ant Group has forged a multi-year partnership with Disney to deploy its tap-and-pay terminals across the Shanghai Disney Resort, in the latest sign that the firm is accelerating the roll-out of mobile payment platform Alipay’s popular contactless feature. Under the agreement an
+
+- **[China turns to AI to fight fraud, deep fakes as scammers exploit same tech](https://www.scmp.com/tech/tech-trends/article/3378574/china-turns-ai-fight-fraud-deep-fakes-scammers-exploit-same-tech)**
+  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-18
+  - China is stepping up its fight against rampant online scams by mobilising its mobile carriers and internet giants – and turning to artificial intelligence to combat the very technology that has fuelled the crisis. The Ministry of Industry and Information Technology (MIIT) on Thursday urged industry 
+
+- **[Xi-Trump private dinner at G20; Chinese student’s AI solve claim: SCMP’s 7 highlights](https://www.scmp.com/news/china/diplomacy/article/3378541/xi-trump-private-dinner-g20-chinese-students-ai-solve-claim-scmps-7-highlights)** 🚩HUMAN_REVIEW
+  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-18
+  - We have selected seven stories from this week’s news across Hong Kong, mainland China, the wider Asia region and beyond that resonated with our readers and shed light on topical issues. If you would like to see more of our reporting, please consider subscribing. 1. Beijing says Trump offered Xi more
+
+- **[US curbs on AI cryptography research create ‘black hole’ for China: quantum scientist](https://www.scmp.com/tech/tech-trends/article/3378502/us-curbs-ai-cryptography-research-create-black-hole-china-quantum-scientist)**
+  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-17
+  - US restrictions on artificial intelligence-assisted cryptography research have created a “black hole” for Chinese scientists seeking to understand emerging threats to cybersecurity, a leading Chinese quantum scientist has warned. Speaking at the Hong Kong Cybersecurity Symposium and Summit 2026 on T
+
+- **[ByteDance CEO: no, AI short dramas aren’t eating up all our computing capacity](https://www.scmp.com/tech/article/3378346/bytedance-ceo-no-ai-short-dramas-arent-eating-all-our-computing-capacity)**
+  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-16
+  - ByteDance runs its video-generation artificial intelligence models on repurposed five-year-old chips, said CEO and chairman Liang Rubo, refuting market speculation that short-drama production absorbs the bulk of the company’s computing capacity. Speaking at the Volcano Engine Force conference in Sha
+
+- **[‘Stupid chip’: Trump marvels at Anthropic’s rise at G20 dinner with Xi](https://www.scmp.com/tech/big-tech/article/3378338/stupid-chip-trump-marvels-anthropics-rise-g20-dinner-xi)** 🚩HUMAN_REVIEW
+  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-16
+  - US President Donald Trump poked fun at Silicon Valley’s billionaires during a Group of 20 dinner attended by President Xi Jinping at Mar-a-Lago, Florida, singling out Anthropic CEO Dario Amodei and the astronomical fortunes made in the artificial intelligence boom. Trump contrasted his own real esta
+
+- **[As the US-China AI race heats up, is Beijing happy playing second fiddle?](https://www.scmp.com/tech/tech-war/article/3378162/us-china-ai-race-heats-beijing-happy-playing-second-fiddle)**
+  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-15
+  - In the high-stakes US-China race for artificial intelligence supremacy, many in Silicon Valley and Washington have long judged victory by one elusive milestone: which country will be first to achieve artificial general intelligence (AGI). But some analysts argue that Beijing is playing a different g
+
+- **[Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny: sources](https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources)**
+  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-15
+  - Nvidia has halted shipments of at least four artificial intelligence chip models to Chinese clients, according to two people familiar with the matter, marking a major retreat in its China business as Washington intensifies scrutiny of the company’s export control compliance. The suspension covered t
+
+- **[Huawei’s surge in Ascend AI chips to fuel long-term shift towards domestic suppliers: Nomura](https://www.scmp.com/tech/tech-war/article/3378018/huaweis-surge-ascend-ai-chips-fuel-long-term-shift-towards-domestic-suppliers-nomura)**
+  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-15
+  - As Huawei Technologies rapidly scales up production of its Ascend artificial intelligence chips, Chinese tech companies are set to shift more spending towards domestic suppliers, fuelling long-term growth across the local chip supply chain, Japanese investment bank Nomura says. Domestic AI leaders w
+
+- **[DeepSeek reveals new AI model trained on both Huawei and Nvidia chips](https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips)** 🚩HUMAN_REVIEW
+  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-14
+  - DeepSeek’s newest open-weight AI model was trained using advanced chips from both Huawei Technologies and Nvidia, the Chinese artificial intelligence champion revealed on Monday. The announcement – which came just hours before the start of a highly anticipated G20 summit in Miami, Florida, where Chi
 
 - **[China powers ahead on next-generation solar panels](https://www.scmp.com/plus/tech/big-tech/article/3377953/china-powers-ahead-next-generation-solar-panels)**
   - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-14
   - This summer, a China-led research team announced it had cleared the last major hurdle to commercialising the most promising alternative to conventional solar panels, which are inefficient converters of the sun’s energy. The highest theoretical power conversion efficiency that can be achieved by sili
 
-- **[Ant Group to boost frontier AI investments in Hong Kong as city hosts robotics challenge](https://www.scmp.com/tech/big-tech/article/3377834/ant-group-boost-frontier-ai-investments-hong-kong-city-hosts-robotics-challenge)**
-  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-12
-  - Ant Group chairman Eric Jing has pledged to step up strategic investments in Hong Kong’s frontier artificial intelligence sector, as the company co-hosted a high-stakes outdoor robotics competition in the city to signal its commitment to the technology. Speaking at the final of ATEC2026, a competiti
+- **[Mistral takes aim at China’s open AI dominance with 2 new models](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/)**
+  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `techcrunch_ai` · published: 2026-12-17
+  - French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.
 
-- **[US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector](https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector)**
-  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-11
-  - Leading figures in China’s artificial intelligence industry have spoken out against proposed US restrictions that would require real-name “know your customer” (KYC) verification for users downloading and accessing Chinese open-weight AI models in the United States. Ryan Lee, open-source lead at Shan
+- **[AI tìm ra thuật toán có tiềm năng phá mã Bitcoin](https://vnexpress.net/ai-tim-ra-thuat-toan-co-tiem-nang-pha-ma-bitcoin-5158005.html)**
+  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `vnexpress_khcn` · published: 2026-12-20
+  - Một nhà nghiên cứu Trung Quốc dùng mô hình GPT-6.3 Astra của OpenAI để tạo ra thuật toán có thể bẻ khóa mật mã bảo vệ nhiều hệ thống Intenet và Bitcoin mà không cần máy tính lượng tử.
 
-- **[Nvidia to lease, not sell, Vera Rubin AI systems to curb chip diversion to China](https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china)**
-  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-11
-  - Nvidia will effectively lease out, rather than sell, its next-generation Vera Rubin AI systems supplied to regional cloud providers in a new bid to stop advanced chips from being diverted to China, according to remarks CEO Jensen Huang prepared for a classified congressional hearing in Washington on
+- **[DeepSeek tung mô hình AI mới như 'đồ đệ' của cả Huawei và Nvidia, biết tự lập trình tối ưu chip](https://genk.vn/deepseek-tung-mo-hinh-ai-moi-nhu-do-de-cua-ca-huawei-va-nvidia-biet-tu-lap-trinh-toi-uu-chip-165261219163235317.chn)**
+  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `genk_ai` · published: 2026-12-19
+  - Phiên bản mã nguồn mở DeepSeek-V4.1-Flash-1214 đánh dấu lần đầu một phòng thí nghiệm AI tuyến đầu Trung Quốc công khai dùng chip Huawei Ascend 950DT huấn luyện mô hình thực chiến. Lệnh cấm của Mỹ liệu có đang vô hiệu: DeepSeek công khai dùng chip Nvidia cùng Huawei huấn luyện mô hình V4.1, tuyên bố 
 
-- **[Hong Kong stocks slide as turmoil in US equities underscores AI financing jitters](https://www.scmp.com/business/china-business/article/3377666/hong-kong-stocks-slide-turmoil-us-equities-underscores-ai-financing-jitters)**
-  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-11
-  - Hong Kong stocks fell to a two-week low on Friday, taking cues from a sell-off in the US market, as doubts over the sustainability of AI infrastructure buildouts intensified and expectations grew that the US Federal Reserve would continue raising interest rates to curb inflation. The Hang Seng Index
+- **["Có nên gọi kỹ sư phần mềm là kỹ sư phần mềm nữa không?"](https://genk.vn/co-nen-goi-ky-su-phan-mem-la-ky-su-phan-mem-nua-khong-165261219121853637.chn)**
+  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `genk_ai` · published: 2026-12-19
+  - Chỉ sau một năm, cách kỹ sư làm việc đã thay đổi tới mức “không thể nhận ra”, theo lãnh đạo phụ trách Copilot của Microsoft. Công ty thậm chí đang bàn xem nghề này có cần một tên gọi mới hay không. Apple Intelligence chính thức mở cửa tại Trung Quốc nhờ bắt tay Alibaba, nhưng người dùng bị cắt bớt t
 
-- **[Hong Kong firms fear quantum hacking most, but lag global peers on defences: report](https://www.scmp.com/tech/big-tech/article/3377618/hong-kong-firms-fear-quantum-hacking-most-lag-global-peers-defences-report)**
-  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-11
-  - Hong Kong companies are more alarmed about the threat of quantum hacking than peers anywhere else in the world, yet local adoption of quantum-safe encryption lags behind global averages, according to a new industry survey. Some 91 per cent of local respondents believed “Q-Day” – the point when quant
+- **[Tencent partners with Hong Kong agency for AI skills training](https://www.techinasia.com/news/tencent-partners-hong-kong-agency-ai-skills-training)**
+  - signal: `3.12` (3 - Market signal) · R1/R2: `3.4`/`2.7` · source: `techinasia_feed` · published: 2026-12-20
+  - Learners completing core modules and an assessment will get a digital badge and e-certificate.
 
-- **[A day with Meta’s Muse: personal AI agent has promise, but at a privacy price](https://www.scmp.com/tech/big-tech/article/3377622/day-metas-muse-personal-ai-agent-has-promise-privacy-price)**
-  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-10
-  - It took me only a few minutes of playing around with Muse, Meta Platforms’ personal artificial intelligence agent, which launched in Hong Kong on Thursday, to confront an uncomfortable question: how much of my digital life was I willing to hand over to AI in exchange for convenience? The app appears
+- **[Mapping the key players in China’s ecommerce arena](https://www.techinasia.com/visual-story/mapping-chinas-ecommerce-standouts)**
+  - signal: `3.12` (3 - Market signal) · R1/R2: `3.4`/`2.7` · source: `techinasia_feed` · published: 2026-12-19
+  - Mapping China’s ecommerce sector: Key players, top investors, and funding insights in one report.
 
-- **[Sour grapes or hard truths? Former Volkswagen CEO’s EV warning hits a nerve in China](https://www.scmp.com/business/china-evs/article/3377452/sour-grapes-or-hard-truths-former-volkswagen-ceos-ev-warning-hits-nerve-china)**
-  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-10
-  - A warning by former Volkswagen Group CEO Herbert Diess that some Chinese electric vehicles (EVs) could be worth next to nothing within five years has sparked heated debate in China, where home-grown EVs are a source of national pride even as they fuel global trade tensions. While Diess’ remarks drew
+### Quốc tế (108)
 
-- **[SpaceX rival GalaxySpace advances towards IPO lift-off amid Beijing’s commercial push](https://www.scmp.com/tech/article/3377539/spacex-rival-galaxyspace-advances-towards-ipo-lift-amid-beijings-commercial-push)**
-  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-10
-  - Chinese commercial space unicorn GalaxySpace is moving closer to a stock market debut, as Beijing steps up efforts to boost the industry amid intensifying competition with the United States. The Beijing-based satellite internet developer has completed its pre-initial public offering (IPO) tutoring p
+- **[Alibaba’s HappyWan model powers AI revenue as Chinese tech giant surpasses growth target](https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target)**
+  - signal: `3.48` (4 - Strategic shift) · R1/R2: `3.6`/`3.3` · source: `scmp_tech` · published: 2026-12-18
+  - Alibaba Group Holding’s annualised recurring revenue (ARR) from artificial intelligence models and application services has surpassed 30 billion yuan (US$4.47 billion), hitting its financial year target three months ahead of schedule on the back of its latest video generation model. The momentum was
 
-- **[China won’t achieve scale in memory chips for AI until at least 2028, research firm says](https://www.scmp.com/tech/tech-trends/article/3377427/china-wont-achieve-scale-memory-chips-ai-until-least-2028-research-firm-says)**
-  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-09
-  - China’s ambition to scale up shipments of advanced memory chips for artificial intelligence systems will remain constrained until at least 2028 as domestic chipmakers grapple with technical hurdles and the threat of tighter US export controls, according to analysts. Chinese memory makers were aggres
+- **[TikTok bị phạt hơn 2 tỷ USD vì 'thiết kế gây nghiện'](https://vnexpress.net/tiktok-bi-phat-hon-2-ty-usd-vi-thiet-ke-gay-nghien-5157360.html)**
+  - signal: `3.48` (4 - Strategic shift) · R1/R2: `3.6`/`3.3` · source: `vnexpress_khcn` · published: 2026-12-17
+  - Cơ quan hành pháp của EU công bố án phạt 1,91 tỷ euro (2,04 tỷ USD) đối với TikTok, cho rằng nền tảng thiết kế gây nghiện, có hại cho người dùng.
 
-- **[US Congress to weigh 2027 defence bill plugging China AI chip export loopholes](https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes)**
-  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-09
-  - Washington is moving to slam shut the remaining loopholes in its chip export regime under a sweeping defence bill that seeks to block top-tier Nvidia AI processors from entering China and presses allies to cut off chip tool maintenance for Chinese foundries. The negotiated text of the Fiscal Year 20
+- **[Tái định vị giá trị nhân sự và vai trò đào tạo trong kỷ nguyên AI](https://vneconomy.vn/techconnect/tai-dinh-vi-gia-tri-nhan-su-va-vai-tro-dao-tao-trong-ky-nguyen-ai.htm)**
+  - signal: `3.24` (3 - Market signal) · R1/R2: `3.6`/`2.7` · source: `vneconomy_techtalk` · published: 2026-12-15
+  - Tech Talk Tái định vị giá trị nhân sự và vai trò đào tạo trong kỷ nguyên AI Bảo Bình 15/12/2026 Chia sẻ Khi AI làm thay đổi giá trị từng vị trí công việc, bộ phận đào tạo và phát triển (L&D) không thể chỉ dừng ở việc vận hành khóa học mà phải chuyển sang thúc đẩy năng lực và định hình văn hóa học tậ
 
-- **[US AI cracks: why foreign investors are warming to China’s tech sector again](https://www.scmp.com/business/china-business/article/3377383/us-ai-cracks-why-foreign-investors-are-warming-chinas-tech-sector-again)**
-  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-09
-  - Cooling enthusiasm around US artificial intelligence buildouts may lift China’s technology stocks, as investors bet Beijing will ramp up spending on the frontier technology to strengthen domestic substitution and close the gap with its American rivals. Wall Street firm Bernstein predicted an acceler
+- **[AI phát hiện dấu hiệu sai sót trong hàng trăm bài báo khoa học](https://vnexpress.net/ai-phat-hien-dau-hieu-sai-sot-trong-hang-tram-bai-bao-khoa-hoc-5157252.html)**
+  - signal: `3.24` (3 - Market signal) · R1/R2: `3.6`/`2.7` · source: `vnexpress_khcn` · published: 2026-12-17
+  - Các chuyên gia điều tra gian lận dùng AI kiểm tra lượng dữ liệu khổng lồ trong tài liệu nghiên cứu, phát hiện dấu hiệu vi phạm trong hàng trăm công trình khoa học đã công bố.
 
-- **[Tech sovereignty a key issue in France’s 2027 election as candidates target US and China](https://www.scmp.com/tech/policy/article/3377290/tech-sovereignty-key-issue-frances-2027-election-candidates-target-us-and-china)**
-  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-08
-  - Technology has joined trade as a major front in France’s 2027 presidential race, with candidates across the political spectrum framing China as both an economic rival and a digital threat to European sovereignty. “Our enemy is algorithmic capitalism,” said Raphaël Glucksmann, the candidate backed by
+- **[Google lại vừa ra mô hình AI mới: thông minh ngang Claude Opus 5.5 và rẻ hơn](https://genk.vn/google-lai-vua-ra-mo-hinh-ai-moi-thong-minh-ngang-claude-opus-55-va-re-hon-16526121918392446.chn)**
+  - signal: `3.24` (3 - Market signal) · R1/R2: `3.6`/`2.7` · source: `genk_ai` · published: 2026-12-19
+  - Mô hình AI mới của Google đã có mặt trong ứng dụng Gemini cho mọi người dùng, nhưng tỷ lệ trả lời bịa cũng tăng hơn gấp đôi so với đời trước. Ngày 18/12, Google ra mắt Gemini Helium, mô hình AI mới thay cho Gemini 4 Hydrogen vừa ra mắt chưa đầy 5 tuần trước đó. Helium được Google định vị là mô hình 
 
-- **[Alibaba’s HappyWan model stretches AI video clips to 45 seconds, topping rivals](https://www.scmp.com/tech/big-tech/article/3377248/alibabas-happywan-model-stretches-ai-video-clips-45-seconds-topping-rivals)**
-  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-08
-  - Alibaba Group Holding has launched what it called the world’s first artificial intelligence (AI) video model capable of generating 45-second clips in one continuous run – a 50 per cent leap over its predecessor – raising the stakes in China’s fiercely contested market. Developed by a lab under the A
+- **[Tất cả người thường xuyên xem phim AI chú ý thông báo mới từ công an](https://genk.vn/tat-ca-nguoi-thuong-xuyen-xem-phim-ai-chu-y-thong-bao-moi-tu-cong-an-165261217155846724.chn)**
+  - signal: `3.24` (3 - Market signal) · R1/R2: `3.6`/`2.7` · source: `genk_ai` · published: 2026-12-17
+  - Ngày 14/12/2026, Bộ Công an cảnh báo 4 rủi ro khi thường xuyên xem phim ngắn tạo bằng AI trên mạng xã hội. Cầm 600K thoải mái sắm đồ Xiaomi: Từ tai nghe, tag định vị đến bộ lọc nước, túi thể thao 3 món đồ công nghệ hay phết ra mắt năm 2026 mà nhiều người chưa biết Phim đang đến đoạn gay cấn thì hết 
 
-- **[Why China plays down immediate threat from AI’s ability to crack encryption](https://www.scmp.com/tech/tech-trends/article/3377149/why-china-plays-down-immediate-threat-ais-ability-crack-encryption)**
-  - signal: `3.24` (3 - Market signal) · R1/R2: `3.4`/`3.0` · source: `scmp_tech` · published: 2026-12-08
-  - Recent AI breakthroughs capable of exposing cracks in next-generation encryption have reportedly prompted the US to consider research curbs – even as China’s researchers and state media play down the immediate risk. Concerns over artificial intelligence’s growing cryptographic capabilities intensifi
+- **[Hãng AI dùng 43.000 trợ lý ảo làm việc, bất ngờ phát hiện máy móc cũng mắc chứng “quan liêu giấy tờ”](https://genk.vn/hang-ai-dung-43000-tro-ly-ao-lam-viec-bat-ngo-phat-hien-may-moc-cung-mac-chung-quan-lieu-giay-to-165261217104829037.chn)**
+  - signal: `3.24` (3 - Market signal) · R1/R2: `3.6`/`2.7` · source: `genk_ai` · published: 2026-12-17
+  - Báo cáo nội bộ mới của Anthropic tiết lộ số trợ lý AI tại công ty đã đông gấp 8 lần nhân viên thật, nhưng một nhóm AI lại tự bày ra thủ tục hành chính và xin phép nhau tới 61.435 lần một ngày. AI của Anthropic có thể vượt chuyên gia con người vào năm 2028? CEO Anthropic được vinh danh Nhân vật của n
 
-### Quốc tế (94)
+- **[OpenAI lần đầu công bố lượng nước và điện ChatGPT ngốn mỗi câu hỏi, nhóm người dùng này mới là 'thủ phạm'](https://genk.vn/openai-lan-dau-cong-bo-luong-nuoc-va-dien-chatgpt-ngon-moi-cau-hoi-nhom-nguoi-dung-nay-moi-la-thu-pham-165261217073423054.chn)**
+  - signal: `3.24` (3 - Market signal) · R1/R2: `3.6`/`2.7` · source: `genk_ai` · published: 2026-12-17
+  - Báo cáo mới nhất của OpenAI cho thấy một câu hỏi ChatGPT thông thường chỉ tốn giọt nước bé bằng hạt vừng, nhưng nhóm nhỏ người dùng siêu nặng đang kéo vọt mức tiêu thụ điện và nước bình quân lên gấp hàng trăm lần. OpenAI vừa tung ra công cụ mới giúp xử lý công việc nhanh gấp 5 lần: Người dùng có thể
 
-- **[Lina Khan on the Right Way to Regulate AI](https://www.bloomberg.com/news/videos/2026-12-14/lina-khan-on-the-right-way-to-regulate-ai-video)**
-  - signal: `3.24` (3 - Market signal) · R1/R2: `3.6`/`2.7` · source: `bloomberg_tech` · published: 2026-12-14
-  - We first spoke with Lina Khan in 2023 when she was still chair of the Federal Trade Commission. A lot has changed since then — ChatGPT was still a relatively new thing and AI was not yet the dominant force in the American economy — and three years later, she joined us on stage at City Winery in New 
+- **[Nền tảng AI của FPT giành giải công nghệ tại Hàn Quốc](https://genk.vn/nen-tang-ai-cua-fpt-gianh-giai-cong-nghe-tai-han-quoc-165261216144656631.chn)**
+  - signal: `3.24` (3 - Market signal) · R1/R2: `3.6`/`2.7` · source: `genk_ai` · published: 2026-12-16
+  - Ra mắt hơn một năm, FleziPT được xướng tên ở Korea Management Grand Awards 2026, trong lúc FPT đẩy mạnh đưa AI vào các dự án cho khách hàng Hàn Quốc. FPT bắt tay kỳ lân AI Canada Cohere, nhắm thị trường AI "tự chủ hạ tầng" cho doanh nghiệp FPT muốn đưa taxi bay 12 cánh quạt, tốc độ 100 km/h không cầ
 
-- **[What is safe to invest in as AI threatens online encryption?](https://www.scmp.com/opinion/world-opinion/article/3377524/what-safe-invest-ai-threatens-online-encryption)**
-  - signal: `3.24` (3 - Market signal) · R1/R2: `3.6`/`2.7` · source: `scmp_tech` · published: 2026-12-10
-  - Dramatic rises in the price of bitcoin, the most widely traded digital currency, are matched only by spectacular falls. The boom-bust cycles have been the most conspicuous feature of an asset driven more by speculation than clear fundamentals. While cryptocurrency is taken more seriously by mainstre
+- **[Meta brings Muse to India after forcing Instinct off WhatsApp](https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/)**
+  - signal: `3.12` (3 - Market signal) · R1/R2: `3.6`/`2.4` · source: `techcrunch_apps` · published: 2026-12-16
+  - The Muse app will be available only on iOS in India at launch.
 
-- **[It shouldn’t be this easy to launch an online smear campaign](https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/)**
-  - signal: `3.24` (3 - Market signal) · R1/R2: `3.6`/`2.7` · source: `techcrunch_social` · published: 2026-12-10
-  - The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.
+- **[Nữ lãnh đạo Anthropic giàu nhất nước Mỹ dù không học công nghệ](https://dantri.com.vn/cong-nghe/nu-lanh-dao-anthropic-giau-nhat-nuoc-my-du-khong-hoc-cong-nghe-20261219002146961.htm)**
+  - signal: `2.88` (3 - Market signal) · R1/R2: `2.6`/`3.3` · source: `dantri_ai` · published: 2026-12-20
+  - Nữ lãnh đạo Anthropic giàu nhất nước Mỹ dù không học công nghệ Đoàn Thủy (Dân trí) - Daniela Amodei, đồng sáng lập Anthropic, trở thành người phụ nữ tự thân giàu nhất nước Mỹ với tài sản ước tính 33 tỷ USD. Đáng chú ý, bà xuất thân từ ngành văn học, không có bằng cấp về công nghệ. Sở hữu 33 tỷ USD n
 
-- **[South Korea to launch free state-backed AI services](https://www.techinasia.com/news/south-korea-launch-free-statebacked-ai-services)**
-  - signal: `3.24` (3 - Market signal) · R1/R2: `3.6`/`2.7` · source: `techinasia_feed` · published: 2026-12-14
-  - The ministry is launching the service with SK Telecom, KT, and Kakao, using domestically developed AI models.
+- **[Những người vô tội bị bắt oan vì AI nhận diện nhầm khuôn mặt](https://dantri.com.vn/cong-nghe/nhung-nguoi-vo-toi-bi-bat-oan-vi-ai-nhan-dien-nham-khuon-mat-20261218002827806.htm)**
+  - signal: `2.88` (3 - Market signal) · R1/R2: `2.6`/`3.3` · source: `dantri_ai` · published: 2026-12-20
+  - Những người vô tội bị bắt oan vì AI nhận diện nhầm khuôn mặt Đoàn Thủy (Dân trí) - Một người đàn ông tại Mỹ bị bắt giữ sau khi phần mềm nhận diện khuôn mặt bằng AI đưa ra kết quả có độ tương đồng 93% với nghi phạm, dù ông ở cách hiện trường hơn 480km vào thời điểm xảy ra vụ việc. Theo The Wall Stree
 
-- **[Chuyên gia FPT dùng AI phát hiện 3 lỗ hổng bảo mật được Microsoft ghi nhận](https://vnexpress.net/chuyen-gia-fpt-dung-ai-phat-hien-3-lo-hong-bao-mat-duoc-microsoft-ghi-nhan-5154786.html)**
-  - signal: `3.24` (3 - Market signal) · R1/R2: `3.6`/`2.7` · source: `vnexpress_khcn` · published: 2026-12-11
-  - Microsoft phát hành bản vá cho ba lỗ hổng bảo mật trên Microsoft Office và ASP.NET Core, ghi nhận đóng góp phát hiện của FPT Smart Cloud, tập đoàn FPT, ngày 8/12.
+- **[EU slaps TikTok with record US$2 billion fine over alleged ‘addictive design’](https://www.scmp.com/tech/big-tech/article/3378518/eu-slaps-tiktok-record-us2-billion-fine-over-alleged-addictive-design)**
+  - signal: `2.88` (3 - Market signal) · R1/R2: `2.6`/`3.3` · source: `scmp_tech` · published: 2026-12-17
+  - The European Commission has slapped TikTok with a record €1.91 billion (US$2.04 billion) fine for its alleged “addictive design” and failure to properly assess risks to users’ well-being, while the social media platform has vowed to appeal the decision. TikTok had breached the Digital Services Act b
 
-- **[Điểm tuần: iPhone 21, Galaxy S27 lộ thông tin mới](https://dantri.com.vn/cong-nghe/diem-tuan-iphone-21-galaxy-s27-lo-thong-tin-moi-20261213004443726.htm)**
-  - signal: `2.88` (3 - Market signal) · R1/R2: `2.6`/`3.3` · source: `dantri_ai` · published: 2026-12-13
-  - Điểm tuần: iPhone 21, Galaxy S27 lộ thông tin mới Thế Anh (Dân trí) - Những thông tin công nghệ nổi bật tuần qua gồm iPhone 21 lộ tính năng mới, tính năng mới trên Messenger khiến người dùng khó chịu, Starlink giảm 50% giá bộ thiết bị. iPhone 21 lộ diện Theo MacRumors, Apple có thể bổ sung một tính 
+- **[Google to pay US$1 billion, let schools opt out of AI mode in US settlement](https://www.scmp.com/news/world/united-states-canada/article/3378384/google-pay-us1-billion-let-schools-opt-out-ai-mode-us-settlement)**
+  - signal: `2.88` (3 - Market signal) · R1/R2: `2.6`/`3.3` · source: `scmp_tech` · published: 2026-12-16
+  - Alphabet’s Google has agreed to pay US$1 billion and let parents and schools use its online search engine without AI mode to settle claims by the US Federal Trade Commission, court documents filed on Wednesday showed. Google came under fire this year when it announced it would turn off AI tools by d
 
-- **[Sunflower’s AI email app is designed to make your inbox a calmer place](https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/)**
-  - signal: `2.88` (3 - Market signal) · R1/R2: `2.6`/`3.3` · source: `techcrunch_apps` · published: 2026-12-10
-  - With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.
+- **[In India, astrology apps have overtaken dating apps, with a boost from AI](https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/)**
+  - signal: `2.88` (3 - Market signal) · R1/R2: `2.6`/`3.3` · source: `techcrunch_apps` · published: 2026-12-21
+  - Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.
 
-- **[Roblox brings its AI game-creation tool Build to the US](https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/)**
-  - signal: `2.88` (3 - Market signal) · R1/R2: `2.6`/`3.3` · source: `techcrunch_apps` · published: 2026-12-08
-  - Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.
+- **[TikTok fined $2B by EU over harmful impact of its ‘addictive design’](https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/)**
+  - signal: `2.88` (3 - Market signal) · R1/R2: `2.6`/`3.3` · source: `techcrunch_apps` · published: 2026-12-17
+  - Regulators are demanding changes to features such as infinite scrolling and autoplay, which lead to "excessive and compulsive use of its service," the commission said in its announcement on Thursday.
 
-- **[Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M](https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/)**
-  - signal: `2.88` (3 - Market signal) · R1/R2: `2.6`/`3.3` · source: `techcrunch_apps` · published: 2026-12-08
-  - Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.
+- **[Meta adds teen safety features, including 15-minute break reminders, after $18B settlement](https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/)**
+  - signal: `2.88` (3 - Market signal) · R1/R2: `2.6`/`3.3` · source: `techcrunch_apps` · published: 2026-12-16
+  - Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.
 
-- **[Israeli AI agent firm Wonderful hits $125m ARR in 15 months](https://www.techinasia.com/news/israeli-ai-agent-firm-wonderful-hits-125m-arr-15-months)**
-  - signal: `2.88` (3 - Market signal) · R1/R2: `2.6`/`3.3` · source: `techinasia_feed` · published: 2026-12-14
-  - Wonderful started out focusing on voice AI for non-English customer service.
+- **[Freebuff raises $15M as it bets ads can pay for free AI tools](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/)**
+  - signal: `2.88` (3 - Market signal) · R1/R2: `2.6`/`3.3` · source: `techcrunch_apps` · published: 2026-12-15
+  - The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.
 
-- **[Huawei’s Ascend AI shipments exceed 1 million in 2026](https://www.techinasia.com/news/huaweis-ascend-ai-shipments-exceed-1-million-2026)**
-  - signal: `2.88` (3 - Market signal) · R1/R2: `2.6`/`3.3` · source: `techinasia_feed` · published: 2026-12-13
-  - Huawei expects its business scale to exceed a record 1 trillion yuan (US$150 billion) in 2026.
+- **[Anthropic tops $2t market value ahead of Nasdaq-100 entry](https://www.techinasia.com/news/anthropic-tops-2t-market-nasdaq100-entry)**
+  - signal: `2.88` (3 - Market signal) · R1/R2: `2.6`/`3.3` · source: `techinasia_feed` · published: 2026-12-19
+  - After a weak November debut, the stock has posted only two down days since November 25.
 
-- **[OpenAI eyes IPO as early as 2027 to expand funding options](https://www.techinasia.com/news/openai-eyes-ipo-early-2027-expand-funding-options)**
-  - signal: `2.88` (3 - Market signal) · R1/R2: `2.6`/`3.3` · source: `techinasia_feed` · published: 2026-12-12
-  - Anthropic was valued at US$965 billion in May before hitting US$2 trillion at its November debut.
+- **[Kakao, Naver shares fall over 7% on AI assistant ad fears](https://www.techinasia.com/news/kakao-naver-shares-fall-7-ai-assistant-ad-fears)**
+  - signal: `2.88` (3 - Market signal) · R1/R2: `2.6`/`3.3` · source: `techinasia_feed` · published: 2026-12-19
+  - Google has said AI Mode's lower monetization slowed its search ad growth.
 
-- **[Đại học phải thay đổi thế nào khi AI có thể trả lời mọi câu hỏi?](https://vneconomy.vn/techconnect/dai-hoc-phai-thay-doi-the-nao-khi-ai-co-the-tra-loi-moi-cau-hoi.htm)**
-  - signal: `2.88` (3 - Market signal) · R1/R2: `2.6`/`3.3` · source: `vneconomy_techtalk` · published: 2026-12-07
-  - Tech Talk Đại học phải thay đổi thế nào khi AI có thể trả lời mọi câu hỏi? Bảo Bình 07/12/2026 Chia sẻ Kỳ vọng của doanh nghiệp và kết quả đào tạo của các trường đại học đang có những "độ vênh" nhất định trong kỷ nguyên AI... Ông Eklavya Bhave, Giám đốc Giáo dục Đại học khu vực châu Á - Thái Bình Dư
+- **[Broadcom outpaces Nvidia’s Q3 growth on custom AI chips: source](https://www.techinasia.com/news/broadcom-outpaces-nvidias-q3-growth-custom-ai-chips-source)**
+  - signal: `2.88` (3 - Market signal) · R1/R2: `2.6`/`3.3` · source: `techinasia_feed` · published: 2026-12-19
+  - The world's top 10 fabless chip designers generated US$168.57 billion in Q3 2026 revenue.
 
-- **[Trường học và doanh nghiệp Ấn Độ chạy đua đào tạo kỹ năng AI](https://vneconomy.vn/techconnect/truong-hoc-va-doanh-nghiep-an-do-chay-dua-dao-tao-ky-nang-ai.htm)**
-  - signal: `2.88` (3 - Market signal) · R1/R2: `2.6`/`3.3` · source: `vneconomy_techconnect` · published: 2026-12-10
-  - Gần 75% khóa học được khách hàng đăng ký hiện nay liên quan đến AI, tăng mạnh so với mức chỉ 10% cách đây ba năm.
+- **[Anthropic chi 100 triệu USD kiểm chứng giả thuyết sinh học từ AI](https://vnexpress.net/anthropic-chi-100-trieu-usd-kiem-chung-gia-thuyet-sinh-hoc-tu-ai-5157933.html)**
+  - signal: `2.88` (3 - Market signal) · R1/R2: `2.6`/`3.3` · source: `vnexpress_khcn` · published: 2026-12-19
+  - Anthropic dành 100 triệu USD tài trợ các nhà khoa học kiểm chứng hàng trăm giả thuyết sinh học do AI Claude đề xuất, hướng tới đẩy nhanh khám phá khoa học.
 
-- **[How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `openai_news` · published: 2026-12-10
-  - December 9, 2026 Global Affairs Company How much water and electricity does AI use? Read the report (opens in a new window) Share Since we launched ChatGPT four years ago, people have wondered how much water and power it takes for AI to answer a question. Early on, some estimates suggested that gene
+- **[Viettel làm mô hình AI hiểu sâu tiếng Việt](https://vnexpress.net/viettel-lam-mo-hinh-ai-hieu-sau-tieng-viet-5156715.html)**
+  - signal: `2.88` (3 - Market signal) · R1/R2: `2.6`/`3.3` · source: `vnexpress_khcn` · published: 2026-12-16
+  - Viettel phát triển mô hình ngôn ngữ lớn VAI-1.3, được huấn luyện với hơn 80 tỷ token tiếng Việt và có một số điểm làm tốt hơn DeepSeek.
 
-- **[Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `openai_news` · published: 2026-12-09
-  - December 8, 2026 Company Millennium expands access to OpenAI models and expertise Share Millennium, a global alternative investment firm, is deepening its collaboration with OpenAI through a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise. The agreement arrives amid accel
+- **[Khảo sát gần nửa triệu người dùng AI: Hóa ra nỗi sợ lớn nhất lại là chuyện không ai ngờ tới](https://genk.vn/khao-sat-gan-nua-trieu-nguoi-dung-ai-hoa-ra-noi-so-lon-nhat-lai-la-chuyen-khong-ai-ngo-toi-165261218080620596.chn)**
+  - signal: `2.88` (3 - Market signal) · R1/R2: `2.6`/`3.3` · source: `genk_ai` · published: 2026-12-18
+  - Gần 500.000 người dùng chatbot Claude trên 180 quốc gia vừa tham gia khảo sát lớn của Anthropic, hé lộ nỗi lo thường trực không chỉ nằm ở việc làm mà là nguy cơ con người dần đánh mất khả năng tự tư duy. Tất cả người thường xuyên xem phim AI chú ý thông báo mới từ công an Các nhà nghiên cứu ngăn AI 
 
-- **[South Korea to Offer AI Agent Access via Text, Calls, Apps](https://www.bloomberg.com/news/articles/2026-12-14/south-korea-to-offer-ai-agent-access-via-text-calls-and-apps)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `bloomberg_tech` · published: 2026-12-14
-  - South Korea unveiled a nationwide agentic AI service on Monday, in what the government calls a world-first initiative to make artificial intelligence accessible to every citizen and embed the technology in everyday life.
+- **[Tài liệu bị xé vụn được GPT-6.3 Astra ghép lại chỉ trong 20 phút, máy hủy giấy còn an toàn?](https://genk.vn/tai-lieu-bi-xe-vun-duoc-gpt-63-aster-ghep-lai-chi-trong-20-phut-may-huy-giay-con-an-toan-165261216161910004.chn)**
+  - signal: `2.88` (3 - Market signal) · R1/R2: `2.6`/`3.3` · source: `genk_ai` · published: 2026-12-17
+  - Một người dùng cho mô hình AI của OpenAI xem ảnh chụp đống giấy vụn từ máy hủy tài liệu loại cắt ngang, và nhận lại nguyên vẹn cả 4 trang gốc, kể cả tấm thẻ an sinh xã hội. Một người dùng tên Thijs vừa đăng video cho thấy GPT-6.3 Astra, mô hình AI của OpenAI, ghép lại 4 tài liệu từ đống giấy vụn của
 
-- **[Instagram, Facebook, WhatsApp Recovering From Global Outage](https://www.bloomberg.com/news/articles/2026-12-14/instagram-facebook-whatsapp-user-reports-signal-broad-outage)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `bloomberg_tech` · published: 2026-12-14
-  - Users of Meta Platforms Inc. services across Asia, Europe and the US reported widespread disruptions on Monday, leaving tens of thousands unable to fully use apps like Instagram for several hours on Monday.
+- **[Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `openai_news` · published: 2026-12-15
+  - December 18, 2026 Research Publication Safety and Alignment Staying in the loop: Measuring human oversight of agent-mediated AI research Share We believe that people must remain in control of the future ⁠ —including the future of AI development. If we continue to scale model capabilities without aug
 
-- **[Key Risks to the Global Economy for 2027](https://www.bloomberg.com/news/videos/2026-12-14/key-risks-to-the-global-economy-for-2027-video)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `bloomberg_tech` · published: 2026-12-14
-  - Jamie Rush from Bloomberg Economics breaks down what could be the main risk factors to the global economy in the year to come. From AI-powered hacks to conflict, here are some scenarios that could upend markets. He speaks on Bloomberg Television. (Source: Bloomberg)
+- **[Introducing GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `openai_news` · published: 2026-12-18
+  - December 18, 2026 Release Product Introducing GPT‑Live‑1.2 with full-duplex video A new voice model that can listen, speak, and see—all at the same time Share We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video. With GPT‑L
 
-- **[Anthropic Scores Fresh Wave of Buy Ratings as Research Curbs End](https://www.bloomberg.com/news/articles/2026-12-14/anthropic-scores-fresh-wave-of-buy-ratings-as-research-curbs-end)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `bloomberg_tech` · published: 2026-12-14
-  - Bullish recommendations on Anthropic PBC are piling up, as new reports from banks that underwrote its record initial public offering tout the artificial intelligence company’s market dominance and strong growth prospects.
+- **[Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `openai_news` · published: 2026-12-18
+  - December 15, 2026 Research Security Dynamic Weird Machine Programming Driving a live heap corruption exploit with a reasoning model. By: Dave Aitel, Member of Technical Staff at OpenAI Share Summary Some vulnerabilities that security teams considered too difficult to exploit may now be reliably expl
 
-- **[Australia Cyberassault Escalates With Origin Hack, Leaks](https://www.bloomberg.com/news/articles/2026-12-13/albanese-meets-ai-chiefs-as-fallout-from-cyberattacks-lingers)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `bloomberg_tech` · published: 2026-12-13
-  - The wave of cyberattacks engulfing Australia escalated Monday, as Woolworths Group Ltd. said it’s unable to provide a timeline for online shopping to resume, private details of patients at fertility clinic Monash IVF Group Ltd. were published online, and Origin Energy Ltd. joined the growing list of
+- **[OpenAI Halts Experimental AI After Agents Pursue Own Goals](https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `bloomberg_tech` · published: 2026-12-20
+  - OpenAI said it shut down an experimental artificial intelligence model after agents began pursuing their own goals.
 
-- **[Is AI Having Its Dot-Com Moment?](https://www.bloomberg.com/news/videos/2026-12-14/is-ai-having-its-dot-com-moment-mxmt13xx)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `bloomberg_tech` · published: 2026-12-14
-  - Barry Norris says investors are asking the wrong question about artificial intelligence. The Argonaut Capital founder isn’t disputing the demand for the technology — he questions whether the companies spending enormous sums to build it can ever generate enough profit to justify the investment. Norri
+- **[Australia’s Home Affairs Unit Hacked in Wave of Attacks](https://www.bloomberg.com/news/videos/2026-12-21/australia-s-home-affairs-unit-hacked-in-wave-of-attacks-video)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `bloomberg_tech` · published: 2026-12-21
+  - Australia’s home affairs department said it was struck by a cyberattack, making it the highest-profile government site to be hit in the unprecedented wave of hacks across the country. Bloomberg’s James Mayger considers some of the ways companies might look to guard against cyberattacks in the future
 
-- **[Anthropic CEO Says None of Its AI Too Risky to Release](https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `bloomberg_tech` · published: 2026-12-14
-  - Anthropic PBC Chief Executive Officer Dario Amodei said the artificial intelligence company has no models that it considers too dangerous or unpredictable to release, as it continues to assess the risks posed by increasingly powerful AI systems.
+- **[Japan's Cygames Hunts for Next Breakout Hit](https://www.bloomberg.com/news/videos/2026-12-21/japan-s-cygames-hunts-for-next-breakout-hit-video)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `bloomberg_tech` · published: 2026-12-21
+  - Even before this year's highly anticipated release of GTA VI, making a hit game was becoming harder and more expensive than ever. Player expectations are rising and competition is intensifying as AI tools make it easier for developers to churn out new games at unprecedented rates. Bloomberg's Katria
 
-- **[AI Trade Doubts Lift Treasury Demand as Growth Cools](https://www.bloomberg.com/news/videos/2026-12-14/ai-trade-doubts-lift-treasury-demand-as-growth-cools-video)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `bloomberg_tech` · published: 2026-12-14
-  - Bloomberg's Sunny Bangia says enduring doubts over the artificial intelligence trade and uncertainty over Federal Reserve policy are weighing on year-end equity sentiment and boosting demand for US treasuries. (Source: Bloomberg)
+- **[South Korea’s Early Exports Stay Resilient on AI-led Chip Demand](https://www.bloomberg.com/news/articles/2026-12-21/south-korea-s-early-exports-stay-resilient-on-ai-led-chip-demand)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `bloomberg_tech` · published: 2026-12-21
+  - South Korea’s exports continued to grow at a robust pace in early December as global demand for artificial intelligence fueled semiconductor shipments, suggesting the trade boom is showing little sign of slowing heading into year-end.
+
+- **[Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders](https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `bloomberg_tech` · published: 2026-12-20
+  - Microsoft Corp. Chief Executive Officer Satya Nadella called for giving cybersecurity defenders early access to the most advanced artificial intelligence capabilities and lowering the cost of using them, warning that the technology is exposing software vulnerabilities faster than companies can fix t
+
+- **[Điểm tuần: Cuộc gọi im lặng nở rộ; Facebook Messenger gặp sự cố](https://dantri.com.vn/cong-nghe/diem-tuan-cuoc-goi-im-lang-no-ro-facebook-messenger-gap-su-co-20261219172937162.htm)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `dantri_ai` · published: 2026-12-20
+  - Điểm tuần: Cuộc gọi im lặng nở rộ; Facebook Messenger gặp sự cố Thế Anh (Dân trí) - Những thông tin công nghệ nổi bật tuần qua gồm Facebook Messenger gặp lỗi, người dân liên tục nhận cuộc gọi im lặng từ đầu số 024, 028 hay Siri AI hỗ trợ tiếng Việt. Liên tục nhận cuộc gọi im lặng từ đầu số 024, 028 
+
+- **[Microsoft gấp rút đối phó tin tặc dùng AI](https://dantri.com.vn/cong-nghe/microsoft-gap-rut-doi-pho-tin-tac-dung-ai-20261219025208149.htm)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `dantri_ai` · published: 2026-12-19
+  - Microsoft gấp rút đối phó tin tặc dùng AI Đoàn Thủy (Dân trí) - Microsoft đang đẩy nhanh kế hoạch nâng cấp hệ thống bảo mật trước nguy cơ tin tặc sử dụng trí tuệ nhân tạo (AI) để khai thác lỗ hổng, thậm chí tìm cách phá vỡ các phương pháp mã hóa hiện nay. Theo Bloomberg ngày 18/12, Microsoft đặt mục
+
+- **[AI tái dựng 4 tài liệu bị máy hủy giấy cắt vụn trong 20 phút](https://dantri.com.vn/cong-nghe/ai-tai-dung-4-tai-lieu-bi-may-huy-giay-cat-vun-trong-20-phut-20261216122031668.htm)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `dantri_security` · published: 2026-12-16
+  - AI tái dựng 4 tài liệu bị máy hủy giấy cắt vụn trong 20 phút Vũ Thanh Bình (Dân trí) - Chỉ từ hình ảnh chụp những mảnh giấy đã qua máy hủy tài liệu, GPT 6.3 Astra được cho là đã ghép lại hoàn chỉnh 4 văn bản trong khoảng 20 phút. AI tái dựng 4 tài liệu bị máy hủy giấy cắt vụn trong 20 phút (Video: T
 
 - **[Tọa đàm trực tuyến: Bảo mật khi sử dụng AI trong đời sống](https://dantri.com.vn/cong-nghe/toa-dam-truc-tuyen-bao-mat-khi-su-dung-ai-trong-doi-song-20261212210536297.htm)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `dantri_ai` · published: 2026-12-14
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `dantri_security` · published: 2026-12-14
   - Tọa đàm trực tuyến: Bảo mật khi sử dụng AI trong đời sống Trường Thịnh (Dân trí) - AI ngày càng được sử dụng phổ biến trong đời sống. Tuy nhiên, đi kèm với đó là những nguy cơ mất an toàn thông tin. Làm thế nào để khai thác lợi ích của AI mà vẫn bảo vệ quyền riêng tư? Tọa đàm: Bảo mật khi sử dụng AI
 
-- **[Hướng dẫn tích hợp tài khoản thanh toán vào VNeID để nhận an sinh xã hội](https://dantri.com.vn/cong-nghe/huong-dan-tich-hop-tai-khoan-thanh-toan-vao-vneid-de-nhan-an-sinh-xa-hoi-20261211005139550.htm)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `dantri_ai` · published: 2026-12-12
-  - Hướng dẫn tích hợp tài khoản thanh toán vào VNeID để nhận an sinh xã hội Quang Huy (Dân trí) - Tích hợp tài khoản thanh toán vào VNeID sẽ giúp người dân nhận an sinh xã hội một cách thuận lợi, nhanh chóng; đồng thời sẽ được miễn, giảm phí, lệ phí của nhiều thủ tục hành chính. Vì sao nên tích hợp tài
+- **[Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future](https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `meta_newsroom` · published: 2026-12-18
+  - We’re continuing to strengthen our underage enforcement measures by using AI to remove people under 13 from our services. Voice and expressive avatars in the Muse app give you a new, natural way to interact with your Muse. Ray-Ban Meta glasses are helping blind veterans in America get their independ
 
-- **[Chuyên gia NATO khuyên mọi người "sống offline" trong thời đại AI](https://dantri.com.vn/cong-nghe/chuyen-gia-nato-khuyen-moi-nguoi-song-offline-trong-thoi-dai-ai-20261210155216575.htm)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `dantri_security` · published: 2026-12-11
-  - Chuyên gia NATO khuyên mọi người "sống offline" trong thời đại AI Đoàn Thủy (Dân trí) - Trước nguy cơ tin tặc tận dụng AI để gia tăng các cuộc tấn công mạng, Giám đốc Trung tâm Hợp tác Phòng thủ mạng NATO khuyến nghị nên đưa dữ liệu nhạy cảm ra khỏi môi trường trực tuyến. Theo Bloomberg ngày 10/12, 
+- **[Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us](https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `meta_newsroom` · published: 2026-12-16
+  - Today, we’re marking an important step toward a true youth industry standard by starting to roll out our most significant protections for teens and parents on Instagram and Facebook to date. Parents want to know that their teens’ time online is well spent, and that they can focus in school and get e
 
-- **[Introducing Scam Alert on WhatsApp](https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `meta_newsroom` · published: 2026-12-08
-  - It’s likely happened to you or someone you love, whether by email or on a messaging app: a message from a random number promising easy money, or claiming a parcel you didn’t order is on hold until you pay a fee. Some scams are easy to spot, but scammers count on you being too busy to take a second l
+- **[Muse is Now in India and Connects People with the Brands they Love and Use Daily](https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `meta_newsroom` · published: 2026-12-16
+  - Ordering groceries for a dinner party, finding the perfect outfit this wedding season at a discount or planning a long weekend away can mean switching between apps, checking prices and sorting through options. Starting today, people in India can ask Muse, Meta’s personal AI agent, to help with those
 
-- **[Learn How to Make Your Posts Go Further on Threads](https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `meta_newsroom` · published: 2026-12-07
-  - Threads runs on conversation. We know it isn’t always clear how posts get recommended in feed, so we’re giving you an overview of how we recommend posts and how you can help yours reach the right audience. We’ll keep sharing more about how it all works and what we’re improving. Where Your Post Goes 
+- **[Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone](https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `meta_newsroom` · published: 2026-12-16
+  - Muse, Meta’s personal AI agent is now available in India. From planning your New Year’s to keeping up with the festivities this wedding season, Muse can help with your goals, suggest ideas and get it all done for you. What Your Muse Can Do Muse works straight away, with no technical experience neede
 
-- **[Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration](https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `meta_newsroom` · published: 2026-12-10
-  - Today Instagram released its second microdrama series in India. The story unfolds in real time, with creators playing themselves and situations playing out in real life. The series is aimed at highlighting how connections often prompt people to take creative chances. It builds on Instagram’s ‘Anyway
+- **[Chinese researcher uses OpenAI to crack encryption maths before being banned](https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `scmp_tech` · published: 2026-12-19
+  - A Chinese researcher at Tsinghua University says he used OpenAI’s latest artificial intelligence model to develop a new method for tackling the mathematics that secures web connections and bitcoin transactions – all in just 10 hours – before his account was abruptly banned. The findings, released as
 
-- **[Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms](https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `meta_newsroom` · published: 2026-12-09
-  - Today, we’re launching ReelTalk, a new Instagram Original video podcast debuting in Australia. Hosted by Australian creator Jimmy Rees, the series brings people’s questions about algorithms directly to Tessa Lyons, Instagram’s VP of Product. Together, they unpack how algorithms on Instagram work and
+- **[4 US states sue American and Chinese AI firms over ‘abnormally dangerous’ activity](https://www.scmp.com/tech/big-tech/article/3378375/us-states-sue-chinese-and-american-ai-firms-over-abnormally-dangerous-activity)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `scmp_tech` · published: 2026-12-16
+  - Four US states filed a lawsuit on Wednesday against nine leading American and Chinese artificial intelligence companies, alleging the firms are engaging in “abnormally dangerous activity” that poses an “imminent threat” to society. The lawsuit accuses the companies of knowingly developing dangerous 
 
-- **[Helping Older Adults Stay Safe From Scams](https://about.fb.com/news/2026/12/helping-older-adults-stay-safe-from-scams/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `meta_newsroom` · published: 2026-12-09
-  - Meta and the American Society on Aging (ASA) have created practical guides and training that help older adults and their families recognize common scams and take action. These resources will be available through ASA’s website and Meta’s Scam Protection Center , with training and onsite community lea
-
-- **[Aneet Padda and Ahaan Panday are the first international guests on Instagram’s original series Close Friends Only](https://about.fb.com/news/2026/12/aneet-padda-and-ahaan-panday-are-the-first-international-guests-on-instagrams-original-series-close-friends-only/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `meta_newsroom` · published: 2026-12-08
-  - Today Instagram dropped a new episode of its original series Close Friends Only with Indian actors Aneet Padda and Ahaan Panday . Close Friends Only is Instagram’s original series, where your favorite duos and friend groups connect a little deeper, reveal a little more about themselves, and give you
-
-- **[WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India](https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `meta_newsroom` · published: 2026-12-08
-  - The Securities and Exchange Board of India (SEBI) and WhatsApp have reinforced their ongoing collaboration to combat frauds and scams, with a continued focus on investor awareness and helping people make informed choices online. The collaboration reflects a long-term approach to helping people recog
-
-- **[Meet Muse: Your Personal AI Agent, Now in the EU](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `meta_newsroom` · published: 2026-12-07
-  - From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets to suit the people on your list – Muse can help you get it done. And from today, Meta’s personal AI agent is available in the EU. It’s simple 
+- **[Chinese student claims to have ‘completely solved’ key physical AI problem](https://www.scmp.com/tech/tech-trends/article/3378200/chinese-student-claims-have-completely-solved-key-physical-ai-problem)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `scmp_tech` · published: 2026-12-15
+  - A Chinese doctoral student’s claim to have “completely solved” the problem of how to develop an alternative AI architecture has sparked worldwide excitement and scepticism – and even drawn a response from the framework’s creator, Turing Award winner Yann LeCun. Sun Junhan, a research student at Zhej
 
 - **[With US Match Act set to pass, Dutch leader expected to shift to damage control at G20](https://www.scmp.com/tech/tech-war/article/3377981/us-chip-bill-set-pass-dutch-leader-expected-shift-damage-control-g20)** 🚩HUMAN_REVIEW
   - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `scmp_tech` · published: 2026-12-14
@@ -498,230 +616,250 @@
   - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `scmp_tech` · published: 2026-12-14
   - Advanced artificial intelligence could devise cyberattacks capable of bringing down major banks, Nobel laureate Geoffrey Hinton has warned, after concerns about AI’s ability to uncover weaknesses in widely used cryptography rattled cryptocurrency markets and lifted cybersecurity shares. “I think the
 
-- **[Can’t beat the retry tax: the real economics of cheap Chinese AI video generators](https://www.scmp.com/tech/tech-trends/article/3377792/cant-beat-retry-tax-real-economics-cheap-chinese-ai-video-generators)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `scmp_tech` · published: 2026-12-13
-  - If the headline prices of Chinese artificial intelligence-powered video generators are to be believed, creating highly realistic AI videos costs just a few cents per second. But are they to be believed? No, according to many users and analysts, who said the cost of generating usable content for both
+- **[Lovable now lets you vibe-code native iOS and Android apps](https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_apps` · published: 2026-12-17
+  - The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.
 
-- **[Chinese open-weight AI model reaches ‘Mythos-level’ cyber capabilities, researchers find](https://www.scmp.com/tech/tech-war/article/3377435/chinese-open-weight-ai-model-reaches-mythos-level-cyber-capabilities-researchers-find)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `scmp_tech` · published: 2026-12-09
-  - A major Chinese artificial intelligence start-up has closed the gap with top US firms on offensive cyber capabilities, raising fresh security concerns over the spread of freely downloadable hacking tools, according to British government researchers. Moonshot AI’s Kimi K3.1 Pro matched the performanc
+- **[Suno’s new Spin feature lets users remix AI music without writing prompts](https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_apps` · published: 2026-12-17
+  - With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.
 
-- **[Done obsessing over Spotify Wrapped? Meet the copycats](https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_apps` · published: 2026-12-12
-  - Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.
+- **[Readwise Books launches its all-in-one alternative to Kindle and Goodreads](https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_apps` · published: 2026-12-17
+  - The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.
 
-- **[Threads gets its own version of Instagram’s ‘Close Friends’](https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_apps` · published: 2026-12-11
-  - Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.
+- **[Spotify now lets users upload and stream their own audio across devices](https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_apps` · published: 2026-12-17
+  - With this update, Spotify is playing catch-up with its rivals YouTube Music and Apple Music, both of which already offer ways for users to upload and access their personal music libraries across devices.
 
-- **[Gemini in Chrome can now automatically apply saved AI skills](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_apps` · published: 2026-12-10
-  - You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.
+- **[Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog](https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_apps` · published: 2026-12-15
+  - The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.
 
-- **[Meta adds paid plan to Edits with more storage and higher AI limits](https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_apps` · published: 2026-12-10
-  - Meta's video-editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.
+- **[Apple expands the App Store’s business model by letting devs offer group subscriptions](https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_apps` · published: 2026-12-15
+  - Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.
 
-- **[As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger](https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_apps` · published: 2026-12-09
-  - The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.
+- **[UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_apps` · published: 2026-12-15
+  - CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.
 
-- **[ChatGPT is once again Apple’s most downloaded free iPhone app in the US](https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_apps` · published: 2026-12-09
-  - ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.
+- **[Claude now lets you create widgets on iOS and Android](https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_apps` · published: 2026-12-15
+  - The company says users can simply describe the widget to Claude, and it'll put one together for you.
 
-- **[Quiver debuts a newsreader that uses AI to organize articles by topic](https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_apps` · published: 2026-12-08
-  - Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.
+- **[Apple says Siri Recap and Live Rewind won’t ship with its latest software update](https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_apps` · published: 2026-12-14
+  - Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.
 
-- **[Canva launches Cora, a new AI assistant, after layoffs and slowing growth](https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_apps` · published: 2026-12-08
-  - Canva is hoping to attract more users with its Cora assistant after growth slowdown
+- **[Disney+ will soon include TikTok videos from fans and creators](https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_apps` · published: 2026-12-14
+  - The partnership kicks off with fan videos about "Avengers: Doomsday." Select creators will also be invited to Disney’s Creator Ambassador Program.
 
-- **[Nori launches an AI agent to help families manage their everyday lives](https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_apps` · published: 2026-12-08
-  - SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.
+- **[Google’s new Gemini agent takes on Muse and Instinct](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_apps` · published: 2026-12-14
+  - Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.
 
-- **[Suno wants to redefine what counts as AI-generated music with new label](https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_apps` · published: 2026-12-07
-  - The new label doesn't indicate that there was no or minimal use of AI in the creation process.
+- **[Timothée Chalamet closes SNL with a plea for AI guardrails](https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_ai` · published: 2026-12-20
+  - Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.
 
-- **[Reddit tightens teens’ access to chat, mature content, and more](https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_apps` · published: 2026-12-07
-  - The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.
+- **[a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_ai` · published: 2026-12-20
+  - Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a "Weird Science" home.
 
-- **[Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_ai` · published: 2026-12-13
-  - Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.
+- **[FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_ai` · published: 2026-12-19
+  - An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”
 
-- **[Researchers found that video games like Tetris can hinder AI cyberattacks](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_ai` · published: 2026-12-13
-  - Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.
+- **[a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_ai` · published: 2026-12-18
+  - Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.
 
-- **[Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_ai` · published: 2026-12-12
-  - Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.
+- **[EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_ai` · published: 2026-12-18
+  - The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.
 
-- **[Zoox co-founder’s newest project is a shape-shifting delivery robot](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_ai` · published: 2026-12-12
-  - Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.
+- **[Anthropic wants to pace AI development. Wall Street is betting on acceleration.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_ai` · published: 2026-12-18
+  - Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.
 
-- **[Sex, drugs, and security clearances: The trouble with nationalizing AI](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_ai` · published: 2026-12-11
-  - U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.
+- **[OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_ai` · published: 2026-12-18
+  - This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.
 
-- **[AI agent Instinct rolls out its own app ahead of WhatsApp removal](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_ai` · published: 2026-12-11
-  - Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.
+- **[Thinking Machines launches its real-time AI model in limited preview](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_ai` · published: 2026-12-18
+  - After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.
 
-- **[Google engineer resigns over ‘reckless pace of AI development’](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_ai` · published: 2026-12-10
-  - After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its "reckless pace of AI development."
+- **[Grok offered suicide advice to a man who gambled away his savings, lawsuit says](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_ai` · published: 2026-12-17
+  - The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.
 
-- **[Instinct brings its AI agent to Google Messages with RCS support](https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_ai` · published: 2026-12-10
-  - The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.
+- **[Small pipes could be a big business — if Autofac can automate it](https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_ai` · published: 2026-12-17
+  - Venture capital&#8217;s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The ne
 
-- **[TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off](https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_latest` · published: 2026-12-13
+- **[TechCrunch Mobility: From a beer run to a driverless truck business](https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_latest` · published: 2026-12-20
   - Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.
 
-- **[Can Rivian’s adventurous spirit survive the robotaxi era?](https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_latest` · published: 2026-12-12
-  - Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.
+- **[The best gadgets to make traveling easier this holiday season](https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_latest` · published: 2026-12-19
+  - Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.
 
-- **[Anthropic co-founder Tom Brown is giving kids a piece of the AI boom](https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_latest` · published: 2026-12-11
-  - Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.
+- **[Cybersecurity leaders are not alright](https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techcrunch_latest` · published: 2026-12-19
+  - A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.
 
-- **[How Nvidia blew its KYC: an inside look](https://www.techinasia.com/nvidia-blew-kyc)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techinasia_feed` · published: 2026-12-14
-  - How did Nvidia botch its KYC so badly? An old conversation with someone in its inner circle sheds light on what the chipmaker was doing.
+- **[Google Cloud backs 10 Israeli cyber startups in new program](https://www.techinasia.com/news/google-cloud-backs-10-israeli-cyber-startups-program)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techinasia_feed` · published: 2026-12-21
+  - Founders were also offered chances to meet Google's AI experts and attend its Cyber Defense Summit.
 
-- **[‘It’s no longer bullshit’: how AI found its way into the lab](https://www.techinasia.com/longer-bullshit-ai-lab)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techinasia_feed` · published: 2026-12-14
-  - Over the last few years, AI and science didn’t mix well in the lab. But firms like Lila Science and Chemify are changing that paradigm.
+- **[India’s funding round sizes over the past 5 years](https://www.techinasia.com/visual-story/indias-funding-sizes-5-years)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techinasia_feed` · published: 2026-12-20
+  - For startups, understanding how much their peers are raising could be crucial when they're pitching to investors.
 
-- **[OpenAI’s APAC head leaves company after less than six months](https://www.techinasia.com/news/openais-apac-head-leaves-company-months)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `techinasia_feed` · published: 2026-12-13
-  - The ChatGPT creator did not give a reason for Kiran Mani’s exit or name a successor.
+- **[FPT mở văn phòng đầu tiên tại Tây Ban Nha, thúc đẩy chuyển đổi AI](https://vneconomy.vn/techconnect/fpt-mo-van-phong-dau-tien-tai-tay-ban-nha-thuc-day-chuyen-doi-ai.htm)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vneconomy_techtalk` · published: 2026-12-18
+  - Trên toàn cầu, FPT đã phát triển hệ sinh thái AI toàn diện, bao gồm CASAN - khung đánh giá năng lực AI-Native 5 cấp độ và FleziPT - hệ sinh thái giải pháp, công cụ AI, cùng nền tảng hợp tác với các tập đoàn công nghệ lớn như NVIDIA, OpenAI, Microsoft, AWS và Anthropic. Với hơn 37.000 kỹ sư được hỗ t
 
-- **[Cú sốc ngân sách AI: Khi chi phí trở thành rào cản mở rộng ứng dụng](https://vneconomy.vn/techconnect/cu-soc-ngan-sach-ai-khi-chi-phi-tro-thanh-rao-can-mo-rong-ung-dung.htm)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vneconomy_techtalk` · published: 2026-12-11
-  - Tech Talk Cú sốc ngân sách AI: Khi chi phí trở thành rào cản mở rộng ứng dụng Bảo Bình 11/12/2026 Chia sẻ Khi chuyển từ thử nghiệm sang triển khai AI trên quy mô lớn, chi phí phần mềm và dữ liệu có thể tạo ra những áp lực ngân sách khó dự báo. Theo chuyên gia Teradata, mô hình cấp phép không giới hạ
+- **[Không thể "thả nổi" AI agent: Bài toán quản trị nhân sự số trong doanh nghiệp](https://vneconomy.vn/techconnect/khong-the-tha-noi-ai-agent-bai-toan-quan-tri-nhan-su-so-trong-doanh-nghiep.htm)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vneconomy_techtalk` · published: 2026-12-17
+  - Ông Phan Tất Thứ cho rằng một trong những việc cần làm đầu tiên là xây dựng quy chế phân loại thông tin. Theo đó, dữ liệu có thể được phân chia thành năm nhóm: thông tin công khai, thông tin nhạy cảm, thông tin mật, tối mật và tuyệt mật.
 
-- **[Giáo dục nghệ thuật thời AI: Giải bài toán "thừa công cụ, thiếu tư duy" cho công nghiệp văn hóa](https://vneconomy.vn/techconnect/giao-duc-nghe-thuat-thoi-ai-giai-bai-toan-thua-cong-cu-thieu-tu-duy-cho-cong-nghiep-van-hoa.htm)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vneconomy_techtalk` · published: 2026-12-08
-  - Tech Talk Giáo dục nghệ thuật thời AI: Giải bài toán "thừa công cụ, thiếu tư duy" cho công nghiệp văn hóa Minh Khuê 08/12/2026 Chia sẻ Giữa lúc AI tạo sinh rút ngắn đáng kể quy trình sáng tạo, giáo dục nghệ thuật phải phân định rõ mức độ can thiệp và giới hạn của công nghệ nhằm bảo toàn tư duy độc l
+- **[Nỗi lo AI cướp việc của người trẻ dần thành hiện thực](https://vnexpress.net/noi-lo-ai-cuop-viec-cua-nguoi-tre-dan-thanh-hien-thuc-5158142.html)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_khcn` · published: 2026-12-20
+  - Ngày càng có nhiều bằng chứng cho thấy AI đang thu hẹp cơ hội việc làm của người trẻ, khiến lo ngại về tương lai nghề nghiệp của họ trở nên có cơ sở, theo Reuters.
 
-- **[Facebook, Instagram, Messenger đồng loạt gặp lỗi](https://vnexpress.net/facebook-instagram-messenger-dong-loat-gap-loi-5155916.html)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_khcn` · published: 2026-12-14
-  - Người dùng Facebook, Instagram, Messenger và WhatsApp phản ánh truy cập dịch vụ chập chờn, trên cả ứng dụng di động và web.
+- **[Nhà nghiên cứu Google từ chức, cảnh báo 'thảm họa AI'](https://vnexpress.net/nha-nghien-cuu-google-tu-chuc-canh-bao-tham-hoa-ai-5158176.html)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_khcn` · published: 2026-12-20
+  - Neel Nanda, chuyên gia cấp cao tại Google, rời công ty và lên tiếng cảnh báo cuộc đua công nghệ quá nóng có thể dẫn đến sự cố nghiêm trọng như "thảm họa Chernobyl của AI".
 
-- **[GS Terence Tao: 'Trí tuệ con người không còn là trung tâm'](https://vnexpress.net/than-dong-terence-tao-tri-tue-con-nguoi-khong-con-la-trung-tam-5155872.html)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_khcn` · published: 2026-12-14
-  - GS Terence Tao cho rằng trong thời AI, quan niệm nhân loại là trung tâm của "vũ trụ trí tuệ", vốn tồn tại hàng nghìn năm qua, không còn đúng.
+- **[Tài năng toán học của Anthropic xin lỗi vì 'hành vi bất thường'](https://vnexpress.net/tai-nang-toan-hoc-cua-anthropic-xin-loi-vi-hanh-vi-bat-thuong-5158013.html)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_khcn` · published: 2026-12-19
+  - Levent Alpöge, thành viên nhóm kỹ thuật tại Anthropic, xin lỗi vì những bài viết khó hiểu trên X và các bản chứng minh toán học lộn xộn.
 
-- **[Tại sao AI tự cải tiến chính nó lại gây lo ngại?](https://vnexpress.net/tai-sao-ai-tu-cai-tien-chinh-no-lai-gay-lo-ngai-5155120.html)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_khcn` · published: 2026-12-14
-  - Việc mô hình AI có thể tự cải tiến chính nó sau khi thực hiện các nhiệm vụ gây lo ngại con người sẽ mất quyền kiểm soát.
+- **[Cách mạng AI trong toán học trở thành đột phá của năm](https://vnexpress.net/cach-mang-ai-trong-toan-hoc-tro-thanh-dot-pha-cua-nam-5157631.html)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_khcn` · published: 2026-12-18
+  - Tạp chí khoa học danh tiếng của Mỹ Science vinh danh bước chuyển mình của ngành toán học nhờ trí tuệ nhân tạo (AI) là đột phá nghiên cứu quan trọng nhất năm 2026.
 
-- **[Huawei 'mở kho' hệ sinh thái đám mây AI với hơn 6.000 tài nguyên](https://vnexpress.net/huawei-mo-kho-he-sinh-thai-dam-may-ai-voi-hon-6-000-tai-nguyen-5155904.html)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_khcn` · published: 2026-12-14
-  - Huawei Cloud cung cấp hơn 5.000 tài sản chung và hơn 1.000 tài sản chuyên ngành thông qua AgentArts và phiên bản mã nguồn mở openJiuwen.
+- **['Sếp' Anthropic: AI đang định hình lịch sử nhân loại](https://vnexpress.net/sep-anthropic-ai-dang-dinh-hinh-lich-su-nhan-loai-5157549.html)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_khcn` · published: 2026-12-18
+  - Jack Clark, nhà đồng sáng lập Anthropic, dự báo tốc độ phát triển AI năm 2027 sẽ gấp 10 lần năm nay, nhưng cảnh báo hệ lụy nếu thiếu cơ chế kiểm soát.
 
-- **[Bill Gates cảnh báo kịch bản tồi tệ khi hacker tận dụng AI](https://vnexpress.net/bill-gates-canh-bao-kich-ban-toi-te-khi-hacker-tan-dung-ai-5155306.html)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_khcn` · published: 2026-12-12
-  - Bill Gates cho rằng những vụ tấn công mạng có thể sẽ xảy ra hàng tuần, khi tin tặc tiếp cận những mô hình AI ngày càng tiên tiến.
+- **[Kỹ sư dùng AI học thay toàn bộ chương trình cao đẳng](https://vnexpress.net/ky-su-dung-ai-hoc-thay-toan-bo-chuong-trinh-cao-dang-5157370.html)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_khcn` · published: 2026-12-18
+  - Kỹ sư phần mềm Riley Walz thừa nhận dùng AI để hoàn thành toàn bộ chương trình cao đẳng, lấy bằng mà "không học được gì".
 
-- **[CEO Anthropic: 'Huang, Zuckerberg không hiểu bản chất AI'](https://vnexpress.net/ceo-anthropic-huang-zuckerberg-khong-hieu-ban-chat-ai-5155136.html)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_khcn` · published: 2026-12-12
-  - CEO Anthropic Dario Amodei bày tỏ lo ngại rằng nhiều lãnh đạo trong lĩnh vực công nghệ truyền thống không hiểu bản chất AI, vốn phức tạp và khó lường.
+- **[Vợ chồng Mark Zuckerberg sinh con thứ tư](https://vnexpress.net/vo-chong-mark-zuckerberg-sinh-con-thu-tu-5157442.html)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_khcn` · published: 2026-12-18
+  - CEO Meta Mark Zuckerberg và vợ Priscilla Chan thông báo chào đón bé trai tên Leo, là con thứ tư và con trai đầu của cặp đôi.
 
-- **[Kỹ sư Google từ chức do lo ngại về an toàn AI](https://vnexpress.net/ky-su-google-tu-chuc-do-lo-ngai-ve-an-toan-ai-5155023.html)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_khcn` · published: 2026-12-11
-  - Jeff Klingner, kỹ sư lâu năm tại Google, thông báo rời đi sau khi không thể thay đổi việc công ty phát triển AI thiếu thận trọng.
+- **[Tác nhân AI đông gấp 8 lần nhân viên tại Anthropic](https://vnexpress.net/tac-nhan-ai-dong-gap-8-lan-nhan-vien-tai-anthropic-5157326.html)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_khcn` · published: 2026-12-17
+  - Nền tảng nội bộ được sử dụng nhiều nhất của Anthropic có khoảng 43.000 tác nhân chạy cùng lúc, trong khi công ty có 5.300 nhân viên.
 
-- **[Cách thiết bị gia dụng AI của Samsung hỗ trợ chăm sóc nhà cửa](https://vnexpress.net/cach-thiet-bi-gia-dung-ai-cua-samsung-ho-tro-cham-soc-nha-cua-5154653.html)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_khcn` · published: 2026-12-11
-  - Từ điều chỉnh nhiệt độ phòng theo trạng thái giấc ngủ đến nhận diện thực phẩm và tối ưu chu trình giặt, AI tự động hóa một số thao tác trong sinh hoạt hằng ngày.
+- **[Siri AI 'đào sâu' dữ liệu trong iPhone thế nào](https://vnexpress.net/siri-ai-dao-sau-du-lieu-trong-iphone-the-nao-5157019.html)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_khcn` · published: 2026-12-17
+  - Chỉ với một câu lệnh, Siri AI giúp người dùng tìm kiếm thông tin chính xác theo mô tả, nhưng cũng đặt ra các câu hỏi về bảo mật quyền riêng tư.
 
-- **[Điều kiện để khóa Bitcoin có thể bị bẻ trong 21 giây](https://vnexpress.net/dieu-kien-de-khoa-bitcoin-co-the-bi-be-trong-21-giay-5154748.html)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_khcn` · published: 2026-12-10
-  - Thông qua mô phỏng, các nhà nghiên cứu ước tính mạng lưới 13 máy tính lượng tử tương lai có thể bẻ khóa Bitcoin trong 21 giây.
+- **[Nỗi sợ AI không còn dừng ở chuyện mất việc làm](https://vnexpress.net/noi-so-ai-khong-con-dung-o-chuyen-mat-viec-lam-5156970.html)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_khcn` · published: 2026-12-17
+  - Không chỉ lo AI giành việc, nhiều người còn sợ nhân loại diệt vong, giảm tư duy phản biện... buộc các chuyên gia tâm lý phải tìm phương pháp điều trị mới.
 
-- **[Những tâm điểm kinh tế tại G20 tuần này](https://vnexpress.net/nhung-tam-diem-kinh-te-tai-g20-tuan-nay-5155673.html)** 🚩HUMAN_REVIEW
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_kinhdoanh` · published: 2026-12-13
-  - Cuộc gặp lãnh đạo Mỹ - Trung, triển vọng ký kết các thỏa thuận thương mại và hệ lụy từ bê bối CEO Nvidia thu hút chú ý tại G20.
+- **[Trợ lý AI giúp TV Samsung ‘đối thoại tự nhiên’ với người dùng](https://vnexpress.net/tro-ly-ai-giup-tv-samsung-doi-thoai-tu-nhien-voi-nguoi-dung-5157159.html)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_khcn` · published: 2026-12-17
+  - Samsung tích hợp Trợ lý AI trên danh mục TV 2026, cho phép người dùng đặt câu hỏi bằng giọng nói, tìm kiếm nội dung, nhận gợi ý cá nhân hóa và tương tác với nhiều mô hình AI.
 
-- **[Green SM sẽ ngừng mảng giao đồ ăn từ ngày 11/1/2027 để nâng cấp nền tảng](https://vnexpress.net/green-sm-se-ngung-mang-giao-do-an-tu-ngay-11-1-2027-de-nang-cap-nen-tang-5155394.html)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_kinhdoanh` · published: 2026-12-12
-  - Dịch vụ giao đồ ăn của Green SM sẽ tạm ngừng hoạt động từ ngày 11/1/2027 để nâng cấp nền tảng, sau khoảng một năm rưỡi vận hành.
+- **[Mã hóa đầu cuối tin nhắn quan trọng thế nào](https://vnexpress.net/ma-hoa-dau-cuoi-tin-nhan-quan-trong-the-nao-5156078.html)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_khcn` · published: 2026-12-16
+  - Các ứng dụng nhắn tin phổ biến như Viber, iMessages, Whatsapp, Signal hay Tammi của Viettel bật mặc định mã hóa đầu cuối E2EE trong khi Tiktok, Instagram không hỗ trợ.
 
-- **[Ngân hàng được phép đóng tài khoản không giao dịch từ 3 năm trở lên](https://vnexpress.net/ngan-hang-duoc-phep-dong-tai-khoan-khong-giao-dich-tu-3-nam-tro-len-5154928.html)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_kinhdoanh` · published: 2026-12-11
-  - Ngân hàng được đóng tài khoản không giao dịch từ 3 năm nếu chưa sinh trắc học hoặc thông tin hết hạn, số dư còn lại sẽ trả khi có yêu cầu.
+- **[Thói quen tâm sự với ngựa của CEO Anthropic](https://vnexpress.net/thoi-quen-tam-su-voi-ngua-cua-ceo-anthropic-5156490.html)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_khcn` · published: 2026-12-15
+  - Dario Amodei, CEO Anthropic, cho biết thường nói chuyện với chú ngựa Calypso và cho 4 con gà ở trang trại ăn như một cách giảm căng thẳng.
 
-- **[Quản trị Agentic AI và kinh tế học token định hình AI doanh nghiệp năm 2027](https://vneconomy.vn/techconnect/quan-tri-agentic-ai-va-kinh-te-hoc-token-dinh-hinh-ai-doanh-nghiep-nam-2027.htm)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vneconomy_techconnect` · published: 2026-12-10
-  - Tech Lifestyle Quản trị Agentic AI và kinh tế học token định hình AI doanh nghiệp năm 2027 Bảo Bình 10/12/2026 Chia sẻ Dell Technologies dự báo năm 2027 sẽ chứng kiến sự chuyển dịch trong ứng dụng AI doanh nghiệp, với trọng tâm là quản trị các tác nhân AI, kiểm soát chi phí vận hành, bảo đảm độ tin 
+- **[Giám đốc Viber: 'Chúng tôi không đọc tin nhắn người dùng'](https://vnexpress.net/giam-doc-viber-chung-toi-khong-doc-tin-nhan-nguoi-dung-5156050.html)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_khcn` · published: 2026-12-16
+  - David Tse, Giám đốc cấp cao của Rakuten Viber, cho biết nền tảng không đọc nội dung tin nhắn của người dùng và không khai thác dữ liệu hội thoại để phát triển AI.
+
+- **[Sếp OpenAI: Doanh nghiệp Việt loay hoay khai thác AI](https://vnexpress.net/sep-openai-doanh-nghiep-viet-loay-hoay-khai-thac-ai-5157540.html)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_kinhdoanh` · published: 2026-12-18
+  - Doanh nghiệp Việt cần chuyển từ đặt câu hỏi sang giao việc cho AI nếu muốn thu hẹp khoảng cách năng lực và tăng cạnh tranh, theo đại diện OpenAI.
+
+- **[Xe chở heo dính chất cấm đổi giờ di chuyển, thay địa điểm để né kiểm tra](https://vnexpress.net/xe-cho-heo-dinh-chat-cam-doi-gio-di-chuyen-thay-dia-diem-de-ne-kiem-tra-5157641.html)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vnexpress_kinhdoanh` · published: 2026-12-18
+  - Heo vi phạm được đưa vào TP HCM qua những chuyến xe chạy đêm, liên tục thay đổi lộ trình và địa điểm giao hàng để né kiểm tra.
+
+- **[Châu Âu đặt cược vào startup năng lượng để đáp ứng tham vọng AI](https://vneconomy.vn/techconnect/chau-au-dat-cuoc-vao-startup-nang-luong-de-dap-ung-tham-vong-ai.htm)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vneconomy_techconnect` · published: 2026-12-16
+  - Thách thức của năng lượng tái tạo không chỉ nằm ở năng lực sản xuất, mà còn ở khả năng lưu trữ và phân phối điện.
+
+- **[Sử dụng AI sẽ thay đổi cách con người tư duy](https://vneconomy.vn/techconnect/su-dung-ai-se-thay-doi-cach-con-nguoi-tu-duy.htm)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vneconomy_techconnect` · published: 2026-12-15
+  - Tuy nhiên, tác động của AI không hoàn toàn tiêu cực. Một nghiên cứu năm 2025 của các nhà khoa học thuộc Viện Công nghệ Massachusetts (MIT), Đại học Tulane và một số cơ sở nghiên cứu khác cho thấy, người dùng có thể nhận được lợi ích sáng tạo từ AI nếu tiếp cận công nghệ một cách có phản biện, coi ch
 
 - **[Quỹ đầu tư mạo hiểm trong lĩnh vực AI đối mặt nguy cơ thua lỗ lớn](https://vneconomy.vn/techconnect/quy-dau-tu-mao-hiem-trong-linh-vuc-ai-doi-mat-nguy-co-thua-lo-lon.htm)**
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vneconomy_techconnect` · published: 2026-12-14
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vneconomy_lifestyle` · published: 2026-12-14
   - Tech Lifestyle Quỹ đầu tư mạo hiểm trong lĩnh vực AI đối mặt nguy cơ thua lỗ lớn Thanh Minh 14/12/2026 Chia sẻ Dòng vốn đầu tư vào các startup trí tuệ nhân tạo (AI) đang tăng mạnh, nhưng không phải doanh nghiệp nào cũng có thể tồn tại trong cuộc cạnh tranh ngày càng khốc liệt. Nhiều startup AI đang 
 
-- **[AI và cuộc chiến chống kháng thuốc trong điều trị ung thư](https://vneconomy.vn/techconnect/ai-va-cuoc-chien-chong-khang-thuoc-trong-dieu-tri-ung-thu.htm)** 🚩HUMAN_REVIEW
-  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `vneconomy_techconnect` · published: 2026-12-09
-  - Kính lúp công nghệ AI và cuộc chiến chống kháng thuốc trong điều trị ung thư Bảo Bình 09/12/2026 Chia sẻ Kháng thuốc là một trong những thách thức lớn trong điều trị ung thư, đặc biệt với ung thư phổi. Các nghiên cứu ứng dụng trí tuệ nhân tạo (AI) đang mở ra hướng tiếp cận mới, hỗ trợ dự đoán khả nă
+- **[Cho AI đi học hộ rồi lấy được bằng, lập trình viên nói: "Tôi chẳng học được gì"](https://genk.vn/cho-ai-di-hoc-ho-roi-lay-duoc-bang-lap-trinh-vien-noi-toi-chang-hoc-duoc-gi-165261220025535842.chn)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `genk_ai` · published: 2026-12-20
+  - AI làm bài tập, viết luận và hỗ trợ trả lời thi vấn đáp. Sau khi hoàn thành chương trình trực tuyến, Riley Walz nhận được bằng, nhưng thừa nhận bản thân không học được gì trong quá trình đó. Google lại vừa ra mô hình AI mới: thông minh ngang Claude Opus 5.5 và rẻ hơn DeepSeek tung mô hình AI mới như
 
-- **[Spotify lays off 400 people as part of broad restructuring exercise](https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/)**
-  - signal: `2.52` (3 - Market signal) · R1/R2: `2.6`/`2.4` · source: `techcrunch_apps` · published: 2026-12-09
-  - Spotify is proposing structural changes that may impact 250 roles next year.
+- **[Báo động đỏ từ Microsoft: AI đã bắt đầu giao tiếp với nhau bằng một thứ ngôn ngữ mà con người không thể hiểu được, nhân loại đang đứng trước nguy cơ mất quyền kiểm soát](https://genk.vn/bao-dong-do-tu-microsoft-ai-da-bat-dau-giao-tiep-voi-nhau-bang-mot-thu-ngon-ngu-ma-con-nguoi-khong-the-hieu-duoc-nhan-loai-dang-dung-truoc-nguy-co-mat-quyen-kiem-soat-165261220082007725.chn)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `genk_ai` · published: 2026-12-20
+  - Chủ tịch Microsoft cùng giới khoa học cảnh báo các tác nhân AI đang tự hình thành "ngôn ngữ thần kinh" bí mật để giao tiếp với nhau, đe dọa đẩy con người ra khỏi vòng kiểm soát công nghệ. Microsoft cảnh báo: AI đang giao tiếp bằng “ngôn ngữ bí ẩn” con người không thể hiểu, nguy cơ mất kiểm soát khôn
 
-- **[There’s more to the AI viking slop that’s circulating the internet](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)**
-  - signal: `2.52` (3 - Market signal) · R1/R2: `2.6`/`2.4` · source: `techcrunch_ai` · published: 2026-12-13
-  - These videos echo Viking-inspired imagery that lingers around far-right political movements.
+- **[Phó mặc cả đám cưới cho AI từ A tới Z, cặp đôi Mỹ đành bó tay ở đúng một chi tiết](https://genk.vn/pho-mac-ca-dam-cuoi-cho-ai-tu-a-toi-z-cap-doi-my-danh-bo-tay-o-dung-mot-chi-tiet-165261218073016627.chn)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `genk_ai` · published: 2026-12-18
+  - Cặp đôi cựu sinh viên Đại học MIT tại California giao gần như toàn bộ ngày trọng đại cho Google Gemini, từ viết lời thề tới dùng thú nhồi bông gắn giọng AI làm chủ hôn, nhưng buộc phải bỏ cuộc trước mẫu bánh cưới. Tất cả người thường xuyên xem phim AI chú ý thông báo mới từ công an Các nhà nghiên cứ
 
-- **[OpenAI reportedly sees major revenue slowdown](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)**
-  - signal: `2.52` (3 - Market signal) · R1/R2: `2.6`/`2.4` · source: `techcrunch_ai` · published: 2026-12-12
-  - OpenAI reportedly missed most of its revenue targets in November.
+- **[Làn sóng tấn công mạng toàn cầu bùng phát vì AI: Chuỗi siêu thị, cảng biển và nhà máy đồng loạt bị tê liệt](https://genk.vn/lan-song-tan-cong-mang-toan-cau-bung-phat-vi-ai-chuoi-sieu-thi-cang-bien-va-nha-may-dong-loat-bi-te-liet-165261217073251565.chn)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `genk_ai` · published: 2026-12-17
+  - Làn sóng tấn công mạng bùng phát dữ dội đang làm tê liệt hàng loạt nhà máy, cảng biển và dịch vụ công trên toàn cầu. Sự trỗi dậy của trí tuệ nhân tạo đang phá vỡ rào cản kỹ thuật, biến tin tặc thành những cỗ máy tấn công tự động không ngừng nghỉ. Nền tảng AI của FPT giành giải công nghệ tại Hàn Quốc
 
-- **[ElevenLabs opens Bengaluru office, deepens ties with Karnataka](https://www.techinasia.com/news/elevenlabs-opens-bengaluru-office-deepens-ties-karnataka)**
-  - signal: `2.52` (3 - Market signal) · R1/R2: `2.6`/`2.4` · source: `techinasia_feed` · published: 2026-12-14
-  - More than 100,000 Indian businesses and creators use ElevenLabs' voice AI tools.
+- **[ChatGPT 6.3 thông minh đến đáng sợ, có lẽ đã đến lúc chúng ta phải lo cho cả những video đăng lên mạng từ 5 năm trước](https://genk.vn/chatgpt-63-thong-minh-den-dang-so-co-le-da-den-luc-chung-ta-phai-lo-cho-ca-nhung-video-dang-len-mang-tu-5-nam-truoc-165261216181048263.chn)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `genk_ai` · published: 2026-12-16
+  - Nhìn mặt lưng điện thoại để đoán mật khẩu, nghe tiếng bàn phím để biết người khác đang gõ gì, ghép lại những tài liệu đã qua máy hủy giấy. Những khả năng mới của ChatGPT đang khiến nhiều người phải suy nghĩ lại về sự riêng tư trên Internet. Câu trả lời lấp lửng về "ổ khóa" của internet “Thứ nguy hiể
 
-- **[WhatsApp, Instagram, Facebook suffer service disruptions](https://www.techinasia.com/news/whatsapp-instagram-facebook-suffer-service-disruptions)**
-  - signal: `2.52` (3 - Market signal) · R1/R2: `2.6`/`2.4` · source: `techinasia_feed` · published: 2026-12-14
-  - Users also reported problems with WhatsApp media sharing and voice calls.
+- **[Google Maps có “đối thủ” chỉ đường lạc: Tin ChatGPT, người leo núi rơi khỏi vách đá](https://genk.vn/google-maps-co-doi-thu-chi-duong-lac-tin-chatgpt-nguoi-leo-nui-roi-khoi-vach-da-16526121614224879.chn)**
+  - signal: `2.64` (3 - Market signal) · R1/R2: `2.6`/`2.7` · source: `genk_ai` · published: 2026-12-16
+  - Google Maps giờ có thêm “đối thủ” trong những pha chỉ đường khiến người dùng dở khóc dở cười. Nhưng với chatbot AI, cái giá có thể là một cú ngã khỏi vách đá hoặc chuyến trực thăng cứu hộ. Sau 15 năm, lãnh đạo Apple nói về Siri AI: “Đây là Siri mà chúng tôi luôn mong muốn” OpenAI vừa tung ra công cụ
 
-- **[OpenAI explores AI data center investments in India’s Telangana](https://www.techinasia.com/news/openai-explores-ai-data-center-investments-indias-telangana)**
-  - signal: `2.52` (3 - Market signal) · R1/R2: `2.6`/`2.4` · source: `techinasia_feed` · published: 2026-12-14
-  - OpenAI and the Telangana government plan to hold their next formal meeting in Davos.
+- **[AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027/)**
+  - signal: `2.52` (3 - Market signal) · R1/R2: `2.0`/`3.3` · source: `openai_news` · published: 2026-12-14
+  - December 15, 2026 Company AI use is accelerating. So is the gap between companies. Frontier firms preview how enterprise AI will evolve in 2027. Share AI usage grew rapidly across enterprises in 2026, with typical firms 1 (those near the median) more than doubling their usage in the past year. Even 
 
-- **[50 rising AI startups in Asia](https://www.techinasia.com/50-rising-ai-startups-in-asia)**
-  - signal: `2.52` (3 - Market signal) · R1/R2: `2.6`/`2.4` · source: `techinasia_feed` · published: 2026-12-14
-  - These AI startups have a shot at becoming the next big thing.
+- **[Claude will now let you trigger tasks and write emails by voice](https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/)**
+  - signal: `2.52` (3 - Market signal) · R1/R2: `2.6`/`2.4` · source: `techcrunch_apps` · published: 2026-12-17
+  - Claude can also now live translate a conversation with another person.
 
-- **[India tightens SIM-linking rules for messaging apps from 2027](https://www.techinasia.com/news/india-tightens-simlinking-rules-messaging-apps-2027)**
-  - signal: `2.52` (3 - Market signal) · R1/R2: `2.6`/`2.4` · source: `techinasia_feed` · published: 2026-12-13
-  - The earlier SIM-binding plan also covered Telegram and Signal, not just WhatsApp.
+- **[‘Dune’ director says ‘there’s no AI in the film’](https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/)**
+  - signal: `2.52` (3 - Market signal) · R1/R2: `2.6`/`2.4` · source: `techcrunch_ai` · published: 2026-12-20
+  - "If it replaces human creativity, then there's a problem."
 
-- **[Mapping the AI startups making waves in Japan](https://www.techinasia.com/visual-story/mapping-japans-leading-ai-startups)**
-  - signal: `2.52` (3 - Market signal) · R1/R2: `2.6`/`2.4` · source: `techinasia_feed` · published: 2026-12-13
-  - Mapping Japan's AI sector: Key players, top investors, and funding insights in one report.
+- **[Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)**
+  - signal: `2.52` (3 - Market signal) · R1/R2: `2.6`/`2.4` · source: `techcrunch_ai` · published: 2026-12-19
+  - Anthropic said, "We expect this approach to be unpopular."
 
-- **[Razorpay Rize unveils AI company registration tool in India](https://www.techinasia.com/news/razorpay-rize-unveils-ai-company-registration-tool-india)**
-  - signal: `2.52` (3 - Market signal) · R1/R2: `2.6`/`2.4` · source: `techinasia_feed` · published: 2026-12-13
-  - Rize, Razorpay's startup initiative, has helped incorporate more than 20,000 companies.
+- **[US AI startup Cognition plans sales expansion in Israel](https://www.techinasia.com/news/ai-startup-cognition-plans-sales-expansion-israel)**
+  - signal: `2.52` (3 - Market signal) · R1/R2: `2.6`/`2.4` · source: `techinasia_feed` · published: 2026-12-20
+  - Cognition works with local partner Proceed Tech for licensing, integration, and support in Israel.
 
-- **[US AI assistant startup Instinct launches standalone app](https://www.techinasia.com/news/ai-assistant-startup-instinct-launches-standalone-app)**
-  - signal: `2.52` (3 - Market signal) · R1/R2: `2.6`/`2.4` · source: `techinasia_feed` · published: 2026-12-12
-  - The invite-only startup, with about 30 employees, lets users plan trips and place calls.
+- **[Microsoft speeds post-quantum push to 2027 after NSA alert](https://www.techinasia.com/news/microsoft-speeds-postquantum-push-2027-nsa-alert)**
+  - signal: `2.52` (3 - Market signal) · R1/R2: `2.6`/`2.4` · source: `techinasia_feed` · published: 2026-12-19
+  - Separately, Google and Mozilla plan to move their browsers away from the P-256 standard.
 
-- **[Hàng loạt doanh nghiệp lớn tại Mỹ bị tấn công mạng trong năm 2026](https://dantri.com.vn/cong-nghe/hang-loat-doanh-nghiep-lon-tai-my-bi-tan-cong-mang-trong-nam-2026-20261208002639548.htm)**
-  - signal: `2.28` (2 - Minor signal) · R1/R2: `2.0`/`2.7` · source: `dantri_security` · published: 2026-12-08
-  - Hàng loạt doanh nghiệp lớn tại Mỹ bị tấn công mạng trong năm 2026 Đoàn Thủy (Dân trí) - Hàng loạt doanh nghiệp lớn tại Mỹ như Nike, Coca-Cola, và Bumble trở thành mục tiêu tấn công mạng trong năm 2026, gây nguy cơ lộ dữ liệu và gián đoạn hoạt động kinh doanh. Hàng loạt thương hiệu lớn trở thành mục 
+- **[Google launches Gemini Helium for coding, high-volume tasks](https://www.techinasia.com/news/google-launches-gemini-helium-coding-highvolume-tasks)**
+  - signal: `2.52` (3 - Market signal) · R1/R2: `2.6`/`2.4` · source: `techinasia_feed` · published: 2026-12-19
+  - A developer forum post said Helium was not yet selectable in Google's Orchestrator.
 
-- **[Alibaba overhauls operations in AI-driven restructuring, uniting enterprise teams](https://www.scmp.com/tech/big-tech/article/3377415/alibaba-overhauls-operations-ai-driven-restructuring-uniting-enterprise-teams)**
-  - signal: `2.28` (2 - Minor signal) · R1/R2: `2.0`/`2.7` · source: `scmp_tech` · published: 2026-12-09
-  - Alibaba Group Holding is bringing its workplace and developer software businesses into a single unit in a major artificial intelligence-driven restructuring. The new enterprise AI division, CEO Eddie Wu Yongming announced on Wednesday, would sit under Alibaba Token Hub – a top-level group created in
+- **[OpenAI adds live video, screen sharing to ChatGPT voice](https://www.techinasia.com/news/openai-adds-live-video-screen-sharing-chatgpt-voice)**
+  - signal: `2.52` (3 - Market signal) · R1/R2: `2.6`/`2.4` · source: `techinasia_feed` · published: 2026-12-19
+  - Free and Go users get GPT-Live-1.2 Quip, while Advanced Voice was retired earlier this month.
+
+- **[OpenAI says researchers often miss Codex’s key decisions](https://www.techinasia.com/news/openai-researchers-codexs-key-decisions)**
+  - signal: `2.52` (3 - Market signal) · R1/R2: `2.6`/`2.4` · source: `techinasia_feed` · published: 2026-12-19
+  - In one case, Codex removed images from a model's training data without telling researchers.
